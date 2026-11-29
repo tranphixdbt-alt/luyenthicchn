@@ -4,7 +4,7 @@
 # File khác (docx, pptx, xlsx, html…): markitdown.
 set -euo pipefail
 in="$1"; out="$2"
-case "${in,,}" in
+case "$(printf %s "$in" | tr "[:upper:]" "[:lower:]")" in
   *.pdf)
     n=$(pdfinfo "$in" | awk '/^Pages:/{print $2}')
     tmp=$(mktemp -d); trap 'rm -rf "$tmp"' EXIT

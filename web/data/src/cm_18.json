@@ -1,0 +1,202 @@
+[
+ {
+  "id": "C18-001",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Tổng quan về phân tích và đầu tư",
+  "level": 1,
+  "q": "Khi bỏ vốn hôm nay để nhận các khoản thanh toán trong tương lai, tỷ suất sinh lời mà nhà đầu tư yêu cầu phải bù đắp cho những yếu tố nào?",
+  "o": [
+   "Chi phí giao dịch, thuế thu nhập và phí lưu ký phát sinh trong thời gian nắm giữ",
+   "Tốc độ tăng trưởng GDP, tỷ giá hối đoái và mức thâm hụt ngân sách của nhà nước",
+   "Thời gian bỏ vốn, lạm phát kỳ vọng và mức độ không chắc chắn của các khoản thu",
+   "Quy mô vốn điều lệ, thị phần và tốc độ tăng doanh thu của tổ chức phát hành"
+  ],
+  "a": 2,
+  "e": "Đầu tư là hy sinh tiêu dùng hiện tại để nhận thanh toán trong tương lai, nên nhà đầu tư đòi bù đắp cho: (1) thời gian vốn bị giữ (giá trị thời gian của tiền), (2) lạm phát kỳ vọng làm giảm sức mua, (3) rủi ro – mức không chắc chắn của các khoản thu tương lai. Các phương án khác là chi phí hoặc biến số vĩ mô, doanh nghiệp, không phải ba thành phần cơ bản của lợi suất yêu cầu.",
+  "basis": "Giáo trình Phân tích và đầu tư chứng khoán – Khái niệm đầu tư: thời gian, lạm phát kỳ vọng, mức độ không chắc chắn (bài giảng Tổng quan về phân tích đầu tư)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-11"
+ },
+ {
+  "id": "C18-002",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Tổng quan về phân tích và đầu tư",
+  "level": 2,
+  "q": "So với đầu tư vào tài sản thực (bất động sản, máy móc, hàng hóa), đầu tư vào tài sản tài chính như cổ phiếu, trái phiếu niêm yết thường có đặc điểm nào?",
+  "o": [
+   "Không có rủi ro mất vốn vì quyền lợi của nhà đầu tư được pháp luật bảo đảm",
+   "Thanh khoản cao hơn, dễ chia nhỏ khoản đầu tư và mua bán nhanh trên thị trường",
+   "Mức sinh lời luôn cố định và được tổ chức phát hành cam kết ngay từ đầu",
+   "Nhà đầu tư trực tiếp sở hữu và vận hành tài sản tạo ra thu nhập cho mình"
+  ],
+  "a": 1,
+  "e": "Tài sản tài chính là quyền đòi đối với thu nhập do tài sản thực tạo ra; nhờ được chuẩn hóa và giao dịch tập trung nên thường thanh khoản cao, chia nhỏ được. Chúng vẫn có rủi ro; mức sinh lời không phải lúc nào cũng cố định (cổ tức, giá cổ phiếu không được cam kết); người nắm cổ phiếu không trực tiếp vận hành tài sản. Bài giảng so sánh hai loại theo sản phẩm, trách nhiệm bên phát hành, mức không chắc chắn của sinh lời và thanh khoản.",
+  "basis": "Giáo trình Phân tích và đầu tư chứng khoán – Phân biệt đầu tư tài chính và đầu tư tài sản thực (bài giảng Tổng quan về phân tích đầu tư)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-11"
+ },
+ {
+  "id": "C18-003",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Tổng quan về phân tích và đầu tư",
+  "level": 2,
+  "q": "Nhận định nào sau đây phân biệt đúng hoạt động đầu cơ với hoạt động đầu tư chứng khoán?",
+  "o": [
+   "Đầu cơ dựa chủ yếu vào phân tích giá trị nội tại và nắm giữ tài sản trong dài hạn",
+   "Đầu cơ chủ yếu nhằm nhận cổ tức, trái tức đều đặn hơn là hưởng chênh lệch giá",
+   "Đầu cơ là giao dịch bị pháp luật cấm nên không có trên thị trường chứng khoán",
+   "Đầu cơ nắm giữ ngắn, tìm lợi nhuận từ chênh lệch giá và chấp nhận rủi ro cao hơn"
+  ],
+  "a": 3,
+  "e": "Hai hoạt động khác nhau ở mục tiêu, phương pháp, thời gian và lợi thế: nhà đầu tư dựa vào phân tích giá trị, nắm giữ dài hơn, lợi nhuận gồm thu nhập và tăng giá; nhà đầu cơ nắm giữ ngắn, khai thác biến động giá, chấp nhận rủi ro cao. Đầu cơ không phải hành vi bị cấm (khác với thao túng giá, giao dịch nội gián).",
+  "basis": "Giáo trình Phân tích và đầu tư chứng khoán – Đầu tư và đầu cơ (bài giảng Tổng quan về phân tích đầu tư: mục tiêu, phương pháp, thời gian, lợi thế)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-11"
+ },
+ {
+  "id": "C18-004",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Tổng quan về phân tích và đầu tư",
+  "level": 2,
+  "q": "Trong các nhà đầu tư tổ chức sau, loại nào thường có nhu cầu thanh khoản cao nhất và thời hạn đầu tư ngắn nhất do nguồn vốn chủ yếu là tiền gửi?",
+  "o": [
+   "Ngân hàng thương mại",
+   "Quỹ hưu trí",
+   "Công ty bảo hiểm nhân thọ",
+   "Quỹ đầu tư cổ phiếu dạng đóng"
+  ],
+  "a": 0,
+  "e": "Ngân hàng huy động chủ yếu bằng tiền gửi có thể bị rút bất cứ lúc nào, nên danh mục chứng khoán ưu tiên thanh khoản, kỳ hạn ngắn. Quỹ hưu trí và bảo hiểm nhân thọ có nghĩa vụ chi trả dài hạn, dự báo được nên đầu tư dài; quỹ đóng không phải mua lại chứng chỉ quỹ nên nhu cầu thanh khoản thấp.",
+  "basis": "Giáo trình Phân tích và đầu tư chứng khoán – Nhà đầu tư tổ chức (quỹ hưu trí, bảo hiểm nhân thọ, ngân hàng thương mại, quỹ đại chúng) và ràng buộc thanh khoản, thời hạn",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-11"
+ },
+ {
+  "id": "C18-005",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Tổng quan về phân tích và đầu tư",
+  "level": 1,
+  "q": "Theo vòng đời tài chính của nhà đầu tư cá nhân, thứ tự các giai đoạn nào sau đây là đúng?",
+  "o": [
+   "Củng cố → tích lũy → cho tặng → chi tiêu",
+   "Tích lũy → chi tiêu → củng cố → cho tặng",
+   "Tích lũy → củng cố → chi tiêu → cho tặng",
+   "Chi tiêu → tích lũy → củng cố → cho tặng"
+  ],
+  "a": 2,
+  "e": "Đầu đời làm việc nhà đầu tư tích lũy tài sản; giữa và cuối sự nghiệp thu nhập vượt chi tiêu nên củng cố tài sản; khi nghỉ hưu chuyển sang chi tiêu từ tài sản đã có; giai đoạn cho tặng (để lại tài sản) thường diễn ra song song hoặc sau giai đoạn chi tiêu khi tài sản vượt nhu cầu.",
+  "basis": "Giáo trình Phân tích và đầu tư chứng khoán – Các giai đoạn trong vòng đời tài chính của nhà đầu tư cá nhân (bài giảng Tổng quan về phân tích đầu tư)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-11"
+ },
+ {
+  "id": "C18-006",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Tổng quan về phân tích và đầu tư",
+  "level": 2,
+  "q": "Đặc điểm tài chính điển hình của nhà đầu tư cá nhân ở giai đoạn tích lũy là gì?",
+  "o": [
+   "Tài sản ròng ở mức cao nhất, đã trả hết nợ và sống bằng thu nhập từ danh mục",
+   "Thu nhập vượt xa chi tiêu, nợ đã giảm nhiều và bắt đầu lo kế hoạch hưu trí",
+   "Tài sản vượt nhu cầu cá nhân, mục tiêu chính là để lại cho con cháu, từ thiện",
+   "Tài sản ròng còn nhỏ, nợ khá lớn (vay mua nhà, xe), thời gian đầu tư còn dài"
+  ],
+  "a": 3,
+  "e": "Giai đoạn tích lũy (những năm đầu sự nghiệp) có tài sản ròng nhỏ, thường vay để mua nhà, xe (mục tiêu ngắn hạn) và bắt đầu tích lũy cho hưu trí, học đại học của con (mục tiêu dài hạn); thời gian dài nên chịu được rủi ro cao hơn. Các phương án còn lại mô tả giai đoạn chi tiêu, củng cố và cho tặng.",
+  "basis": "Giáo trình Phân tích và đầu tư chứng khoán – Vòng đời tài chính của nhà đầu tư cá nhân: giai đoạn tích lũy (bài giảng Tổng quan về phân tích đầu tư)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-11"
+ },
+ {
+  "id": "C18-007",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Tổng quan về phân tích và đầu tư",
+  "level": 2,
+  "q": "Ông K, 52 tuổi, thu nhập đã vượt xa chi tiêu, khoản vay mua nhà gần trả xong, còn khoảng 10 năm nữa nghỉ hưu. Ông đang ở giai đoạn nào của vòng đời tài chính và định hướng danh mục nào là hợp lý?",
+  "o": [
+   "Giai đoạn tích lũy: dồn phần lớn tài sản vào cổ phiếu tăng trưởng rủi ro cao",
+   "Giai đoạn củng cố: cân bằng giữa tăng trưởng vốn và giảm dần rủi ro danh mục",
+   "Giai đoạn chi tiêu: rút vốn đều đặn từ danh mục để trang trải sinh hoạt phí",
+   "Giai đoạn cho tặng: chuyển phần lớn tài sản cho con cháu và quỹ từ thiện"
+  ],
+  "a": 1,
+  "e": "Giai đoạn củng cố (từ giữa đến cuối sự nghiệp) có thu nhập vượt chi tiêu, nợ giảm, mục tiêu dài hạn là tài khoản hưu trí; thời gian đầu tư vẫn còn đáng kể nên vẫn giữ phần tăng trưởng nhưng bắt đầu giảm rủi ro để bảo vệ tài sản đã có. Ông K chưa nghỉ hưu nên chưa ở giai đoạn chi tiêu.",
+  "basis": "Giáo trình Phân tích và đầu tư chứng khoán – Vòng đời tài chính của nhà đầu tư cá nhân: giai đoạn củng cố (bài giảng Tổng quan về phân tích đầu tư)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-11"
+ },
+ {
+  "id": "C18-008",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Tổng quan về phân tích và đầu tư",
+  "level": 1,
+  "q": "Giai đoạn cho tặng trong vòng đời tài chính của nhà đầu tư cá nhân có đặc điểm nào sau đây?",
+  "o": [
+   "Diễn ra khi tài sản vượt nhu cầu chi tiêu, thường song song với giai đoạn chi tiêu",
+   "Diễn ra ngay đầu sự nghiệp, khi nhà đầu tư nhận tài sản thừa kế từ cha mẹ",
+   "Diễn ra trước giai đoạn củng cố, khi thu nhập bắt đầu vượt mức chi tiêu",
+   "Chỉ áp dụng cho nhà đầu tư tổ chức như quỹ hưu trí, công ty bảo hiểm"
+  ],
+  "a": 0,
+  "e": "Khi nhà đầu tư nhận thấy tài sản nhiều hơn mức cần cho chi tiêu suốt quãng đời còn lại, họ dùng phần dư để cho tặng: để lại cho gia đình, làm từ thiện (mục tiêu dài hạn là kế hoạch để lại tài sản). Giai đoạn này thường diễn ra cùng lúc với giai đoạn chi tiêu, sau tuổi nghỉ hưu.",
+  "basis": "Giáo trình Phân tích và đầu tư chứng khoán – Vòng đời tài chính của nhà đầu tư cá nhân: giai đoạn chi tiêu và cho tặng (bài giảng Tổng quan về phân tích đầu tư)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-11"
+ },
+ {
+  "id": "C18-009",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Tổng quan về phân tích và đầu tư",
+  "level": 1,
+  "q": "Theo mô hình vòng đời tài chính của nhà đầu tư cá nhân, giá trị tài sản ròng thường đạt mức cao nhất vào thời điểm nào?",
+  "o": [
+   "Đầu giai đoạn tích lũy, khi nhà đầu tư vừa có thu nhập ổn định đầu tiên",
+   "Giữa giai đoạn tích lũy, khi nhà đầu tư vay vốn để mua nhà và mua xe",
+   "Cuối giai đoạn cho tặng, sau khi đã chuyển giao tài sản cho người thừa kế",
+   "Quanh tuổi nghỉ hưu, khi chuyển từ giai đoạn củng cố sang giai đoạn chi tiêu"
+  ],
+  "a": 3,
+  "e": "Tài sản tăng dần qua tích lũy và củng cố, đạt đỉnh quanh tuổi nghỉ hưu; sau đó giảm vì nhà đầu tư chi tiêu từ tài sản và cho tặng.",
+  "basis": "Giáo trình Phân tích và đầu tư chứng khoán – Vòng đời tài chính của nhà đầu tư cá nhân (biểu đồ giá trị tài sản theo tuổi, bài giảng Tổng quan về phân tích đầu tư)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-11"
+ },
+ {
+  "id": "C18-010",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Tổng quan về phân tích và đầu tư",
+  "level": 1,
+  "q": "Khi phân nhóm các nhân tố ảnh hưởng đến giá chứng khoán, cách xếp nào sau đây là đúng?",
+  "o": [
+   "Quan hệ cung – cầu chứng khoán: nhóm nhân tố phi kinh tế",
+   "Lãi suất thị trường, thu nhập doanh nghiệp: nhóm nhân tố thị trường",
+   "Thay đổi điều kiện chính trị, thiên tai: nhóm nhân tố phi kinh tế",
+   "Tâm lý đầu tư theo phong trào: nhóm nhân tố kinh tế"
+  ],
+  "a": 2,
+  "e": "Nhân tố kinh tế: thu nhập doanh nghiệp, lãi suất thị trường, xu hướng kinh doanh. Nhân tố phi kinh tế: chính trị, cơ cấu quản lý hành chính, điều kiện tự nhiên, văn hóa. Nhân tố thị trường: biến động thị trường, quan hệ cung – cầu. Tâm lý đám đông, hành vi tiêu cực trên thị trường được xếp vào nhóm nhân tố khác.",
+  "basis": "Giáo trình Phân tích và đầu tư chứng khoán – Các nhân tố ảnh hưởng đến giá chứng khoán (bài giảng Tổng quan về phân tích đầu tư)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-11"
+ }
+]

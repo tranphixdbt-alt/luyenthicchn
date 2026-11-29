@@ -1,0 +1,242 @@
+[
+  {
+    "id": "L7-001",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "Công ty đại chúng",
+    "level": 2,
+    "q": "Ngày 10/3/2026, vốn chủ sở hữu của công ty đại chúng H (trở thành công ty đại chúng theo điểm a khoản 1 Điều 32 Luật Chứng khoán) xuống dưới 30 tỷ đồng. Theo Điều 38 Luật Chứng khoán (sửa đổi bởi Luật 56/2024/QH15), H phải làm gì?",
+    "o": [
+      "Báo cáo UBCKNN trong 15 ngày; nếu sau 01 năm vẫn không đáp ứng thì gửi hồ sơ hủy tư cách công ty đại chúng",
+      "Bị UBCKNN hủy tư cách công ty đại chúng ngay khi vốn chủ sở hữu xuống dưới 30 tỷ đồng",
+      "Báo cáo UBCKNN trong 30 ngày; nếu sau 06 tháng vẫn không đáp ứng thì bị hủy tư cách công ty đại chúng",
+      "Không phải báo cáo; chỉ bị hủy tư cách nếu 02 năm liên tục không công bố BCTC năm được kiểm toán"
+    ],
+    "a": 0,
+    "e": "Khoản 2 Điều 38: trong 15 ngày kể từ ngày không còn đáp ứng một trong các điều kiện tại điểm a khoản 1 Điều 32 (vốn điều lệ đã góp và vốn chủ sở hữu từ 30 tỷ đồng, cơ cấu cổ đông), công ty phải báo cáo UBCKNN; sau 01 năm vẫn không đáp ứng thì phải gửi hồ sơ hủy tư cách để UBCKNN xem xét. Không có chuyện hủy ngay. Trong thời gian chờ, công ty vẫn thực hiện đầy đủ nghĩa vụ của công ty đại chúng (khoản 3). Mốc 02 năm không công bố BCTC là một căn cứ hủy khác (điểm b khoản 1).",
+    "basis": "Khoản 2, khoản 3 Điều 38 và điểm a khoản 1 Điều 32 Luật Chứng khoán 2019 (sửa đổi bởi Luật 56/2024/QH15; VBHN 102/VBHN-VPQH năm 2026)",
+    "quote": "Sau 01 năm kể từ ngày không còn đáp ứng quy định tại điểm a khoản 1 Điều 32 của Luật này mà công ty vẫn không đáp ứng được điều kiện là công ty đại chúng, công ty phải gửi hồ sơ hủy tư cách công ty đại chúng đến Ủy ban Chứng khoán Nhà nước",
+    "src": "VBHN_102_VBHN-VPQH_2026_Luat_Chung_khoan_hop_nhat.txt",
+    "as_of": "2026-11"
+  },
+  {
+    "id": "L7-002",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "Chào bán chứng khoán ra công chúng",
+    "level": 2,
+    "q": "So sánh điều kiện về kết quả kinh doanh khi chào bán cổ phiếu lần đầu ra công chúng (IPO) và khi công ty đại chúng chào bán thêm cổ phiếu ra công chúng theo Điều 15 Luật Chứng khoán, nhận định nào đúng?",
+    "o": [
+      "Cả hai đều yêu cầu 02 năm liên tục liền trước năm đăng ký chào bán có lãi, không có lỗ lũy kế",
+      "IPO cần 02 năm liền trước có lãi; chào bán thêm chỉ cần năm liền trước có lãi; đều không có lỗ lũy kế",
+      "IPO yêu cầu 03 năm liền trước có lãi; chào bán thêm yêu cầu 02 năm liền trước có lãi",
+      "Chào bán thêm không có điều kiện về kết quả kinh doanh vì công ty đã là công ty đại chúng"
+    ],
+    "a": 1,
+    "e": "Điểm b khoản 1 Điều 15: IPO cổ phiếu cần 02 năm liên tục liền trước năm đăng ký có lãi và không có lỗ lũy kế. Điểm b khoản 2 Điều 15: chào bán thêm cổ phiếu ra công chúng chỉ cần năm liền trước có lãi và không có lỗ lũy kế. Chào bán thêm vẫn phải đáp ứng vốn điều lệ đã góp từ 30 tỷ đồng (điểm a khoản 2 dẫn chiếu điểm a khoản 1) nhưng không áp dụng tỷ lệ 15%/100 nhà đầu tư và cam kết nắm giữ 20%/01 năm của IPO.",
+    "basis": "Điểm b khoản 1, điểm a và b khoản 2 Điều 15 Luật Chứng khoán 2019 (sửa đổi bởi Luật 56/2024/QH15; VBHN 102/VBHN-VPQH năm 2026)",
+    "quote": "b) Hoạt động kinh doanh của năm liền trước năm đăng ký chào bán phải có lãi, đồng thời không có lỗ lũy kế tính đến năm đăng ký chào bán;",
+    "src": "VBHN_102_VBHN-VPQH_2026_Luat_Chung_khoan_hop_nhat.txt",
+    "as_of": "2026-11"
+  },
+  {
+    "id": "L7-003",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "Chào bán trái phiếu",
+    "level": 1,
+    "q": "Theo Nghị định 200/2026/NĐ-CP về chào bán, giao dịch trái phiếu doanh nghiệp riêng lẻ, trái phiếu doanh nghiệp là loại chứng khoán có kỳ hạn:",
+    "o": [
+      "Trên 01 năm do doanh nghiệp phát hành",
+      "Từ 03 năm trở lên do doanh nghiệp phát hành",
+      "Từ 01 năm trở lên do doanh nghiệp phát hành",
+      "Bất kỳ, miễn là xác nhận một phần nợ của doanh nghiệp"
+    ],
+    "a": 2,
+    "e": "Khoản 1 Điều 4 NĐ 200/2026: trái phiếu doanh nghiệp có kỳ hạn từ 01 năm trở lên (gồm cả đúng 01 năm). Lưu ý: định nghĩa trái phiếu tại khoản 3 Điều 4 Luật Chứng khoán chỉ nêu là chứng khoán xác nhận quyền, lợi ích đối với một phần nợ của tổ chức phát hành, không ghi kỳ hạn; mốc 01 năm nằm ở nghị định (NĐ 200/2026 cho trái phiếu riêng lẻ; khoản 6 Điều 3 NĐ 155/2020 cũng định nghĩa trái phiếu có kỳ hạn từ 01 năm trở lên).",
+    "basis": "Khoản 1 Điều 4 Nghị định 200/2026/NĐ-CP; khoản 3 Điều 4 Luật Chứng khoán 2019 (VBHN 102/VBHN-VPQH năm 2026)",
+    "quote": "1. Trái phiếu doanh nghiệp là loại chứng khoán có kỳ hạn từ 01 năm trở lên do doanh nghiệp phát hành",
+    "src": "ND_200_2026_ND-CP_trai_phieu_rieng_le_Cong_bao_so_342_2026.txt",
+    "as_of": "2026-11"
+  },
+  {
+    "id": "L7-004",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "Niêm yết & hủy niêm yết",
+    "level": 2,
+    "q": "Ngày 02/11/2026, Sở giao dịch chứng khoán ban hành quyết định chấp thuận niêm yết cổ phiếu của công ty K. Theo Nghị định 155/2020/NĐ-CP (Điều 111a bổ sung bởi Nghị định 245/2025/NĐ-CP), K phải đăng ký ngày giao dịch đầu tiên như thế nào?",
+    "o": [
+      "Trong 10 ngày làm việc; ngày giao dịch không quá 90 ngày kể từ ngày có quyết định chấp thuận",
+      "Trong 05 ngày làm việc; ngày giao dịch không quá 60 ngày kể từ ngày có quyết định chấp thuận",
+      "Trong 30 ngày; ngày giao dịch do Sở tự ấn định, không phụ thuộc đề nghị của K",
+      "Trong 05 ngày làm việc; ngày giao dịch không quá 30 ngày kể từ ngày có quyết định chấp thuận"
+    ],
+    "a": 3,
+    "e": "Khoản 6 Điều 111a (NĐ 245/2025): trong 05 ngày làm việc kể từ ngày có quyết định chấp thuận niêm yết, tổ chức niêm yết phải đăng ký ngày giao dịch đầu tiên; ngày giao dịch phải sau ít nhất 06 ngày làm việc kể từ ngày Sở nhận văn bản đề nghị nhưng không quá 30 ngày kể từ ngày có quyết định chấp thuận. Mốc này áp dụng cả cho niêm yết thông thường (khoản 2 Điều 111 dẫn chiếu khoản 6 Điều 111a). Nếu cổ phiếu không được đưa vào giao dịch trong 30 ngày kể từ ngày chấp thuận thì thuộc diện hủy niêm yết bắt buộc (điểm đ khoản 1 Điều 120, trước đây là 90 ngày).",
+    "basis": "Khoản 6 Điều 111a, khoản 2 Điều 111, điểm đ khoản 1 Điều 120 Nghị định 155/2020/NĐ-CP (sửa đổi, bổ sung bởi Nghị định 245/2025/NĐ-CP)",
+    "quote": "Trong thời hạn 05 ngày làm việc kể từ ngày Sở giao dịch chứng khoán ban hành quyết định chấp thuận niêm yết cổ phiếu, tổ chức đăng ký niêm yết phải đăng ký ngày giao dịch đầu tiên cho cổ phiếu niêm yết",
+    "src": "ND_245_2025_ND-CP_Cong_bao_so_1403-1408_2025.txt",
+    "as_of": "2026-11"
+  },
+  {
+    "id": "L7-005",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "Hạn chế tài chính CTCK",
+    "level": 3,
+    "q": "Công ty chứng khoán Q bảo lãnh phát hành theo hình thức cam kết chắc chắn và phải mua số cổ phiếu chưa phân phối hết, khiến Q nắm 24% tổng số cổ phiếu đang lưu hành của tổ chức niêm yết R. Theo Thông tư 121/2020/TT-BTC, nhận định nào đúng?",
+    "o": [
+      "Q vi phạm ngay hạn mức 20% và bị buộc bán phần vượt trong 05 ngày làm việc",
+      "Q phải áp dụng biện pháp cần thiết để đưa tỷ lệ về trong hạn mức 20% tối đa trong 01 năm",
+      "Q được nắm giữ phần vượt vô thời hạn vì đây là nghĩa vụ bảo lãnh phát hành",
+      "Hạn mức với tổ chức niêm yết là 30% nên Q chưa vượt hạn mức"
+    ],
+    "a": 1,
+    "e": "Điểm c khoản 4 Điều 28: CTCK không được đầu tư quá 20% tổng số cổ phiếu, chứng chỉ quỹ đang lưu hành của một tổ chức niêm yết (15% với tổ chức chưa niêm yết). Khoản 6 Điều 28: nếu vượt hạn mức do bảo lãnh phát hành cam kết chắc chắn, do hợp nhất, sáp nhập hoặc do biến động tài sản, vốn chủ sở hữu, CTCK phải áp dụng biện pháp để tuân thủ hạn mức tối đa trong 01 năm. Đây là thời gian khắc phục, không phải miễn trừ vĩnh viễn.",
+    "basis": "Điểm c khoản 4, khoản 6 Điều 28 Thông tư 121/2020/TT-BTC (VBHN 09/VBHN-BTC năm 2026)",
+    "quote": "công ty chứng khoán phải áp dụng các biện pháp cần thiết để tuân thủ hạn mức đầu tư theo quy định tại Khoản 2, 3 và 4 Điều này tối đa trong thời hạn 01 năm",
+    "src": "VBHN_09_VBHN-BTC_2026_TT121_68_08_hop_nhat.txt",
+    "as_of": "2026-11"
+  },
+  {
+    "id": "L7-006",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "Đăng ký, lưu ký, bù trừ & thanh toán",
+    "level": 1,
+    "q": "Theo Luật Chứng khoán, tổ chức nào cấp mã chứng khoán trong nước và mã số định danh chứng khoán quốc tế (ISIN) cho chứng khoán đăng ký tập trung?",
+    "o": [
+      "Tổng công ty lưu ký và bù trừ chứng khoán Việt Nam",
+      "Sở giao dịch chứng khoán Việt Nam",
+      "Ủy ban Chứng khoán Nhà nước",
+      "Công ty chứng khoán là thành viên lưu ký"
+    ],
+    "a": 0,
+    "e": "Điểm c khoản 1 Điều 55: VSDC có quyền cấp mã chứng khoán trong nước và mã số định danh chứng khoán quốc tế cho các loại chứng khoán đăng ký tập trung tại VSDC. Sở giao dịch tổ chức thị trường giao dịch; UBCKNN quản lý, giám sát; thành viên lưu ký chỉ lưu ký cho khách hàng.",
+    "basis": "Điểm c khoản 1 Điều 55 Luật Chứng khoán 2019 (VBHN 102/VBHN-VPQH năm 2026)",
+    "quote": "c) Thực hiện cấp mã chứng khoán trong nước và mã số định danh chứng khoán quốc tế cho các loại chứng khoán đăng ký tập trung tại Tổng công ty lưu ký và bù trừ chứng khoán Việt Nam;",
+    "src": "VBHN_102_VBHN-VPQH_2026_Luat_Chung_khoan_hop_nhat.txt",
+    "as_of": "2026-11"
+  },
+  {
+    "id": "L7-007",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "Quỹ đầu tư",
+    "level": 2,
+    "q": "Theo Thông tư 98/2020/TT-BTC (VBHN 04/VBHN-BTC năm 2026), quỹ đầu tư bất động sản phải đầu tư tối thiểu bao nhiêu vào bất động sản ở Việt Nam (để cho thuê, khai thác thu lợi tức ổn định) và chứng khoán của tổ chức kinh doanh bất động sản?",
+    "o": [
+      "50% tổng giá trị tài sản của quỹ",
+      "65% tổng giá trị tài sản của quỹ",
+      "70% giá trị tài sản ròng của quỹ",
+      "65% giá trị tài sản ròng của quỹ"
+    ],
+    "a": 3,
+    "e": "Điểm a khoản 3 Điều 51: tối thiểu 65% giá trị tài sản ròng (NAV, không phải tổng tài sản) vào bất động sản ở Việt Nam để cho thuê/khai thác và chứng khoán của tổ chức kinh doanh bất động sản (doanh thu từ bất động sản tối thiểu 65% tổng doanh thu); nếu chỉ đầu tư chứng khoán thì phải vào ít nhất 03 tổ chức phát hành. Phân biệt: quỹ đóng thông thường chỉ được đầu tư tối đa 10% tổng tài sản vào bất động sản, quỹ mở không được đầu tư (điểm d khoản 1 Điều 110 Luật Chứng khoán).",
+    "basis": "Điểm a khoản 3 Điều 51 Thông tư 98/2020/TT-BTC (VBHN 04/VBHN-BTC năm 2026); điểm d khoản 1 Điều 110 Luật Chứng khoán",
+    "quote": "a) Đầu tư tối thiểu 65% giá trị tài sản ròng của quỹ vào các bất động sản ở Việt Nam với mục đích cho thuê hoặc khai thác để thu lợi tức ổn định",
+    "src": "VBHN_04_VBHN-BTC_2026_TT98_136_hop_nhat.txt",
+    "as_of": "2026-11"
+  },
+  {
+    "id": "L7-008",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "Quỹ đầu tư",
+    "level": 3,
+    "q": "Quỹ ETF E mô phỏng chỉ số VN30; tổng tỷ trọng các cổ phiếu cơ cấu thuộc cùng một nhóm công ty mẹ – con trong chỉ số là 33%. Theo Thông tư 98/2020/TT-BTC (VBHN 04/VBHN-BTC năm 2026), nhận định nào đúng?",
+    "o": [
+      "E bắt buộc giảm tỷ trọng nhóm này xuống 30% tổng giá trị tài sản dù làm tăng sai lệch so với chỉ số",
+      "E được miễn mọi hạn mức đầu tư vì là quỹ mô phỏng chỉ số",
+      "E được vượt 30% với chứng khoán cơ cấu của chỉ số nhưng vẫn chịu hạn mức 10% và 20% cho mỗi tổ chức phát hành",
+      "E được vượt 30% nhưng phải xin chấp thuận của UBCKNN trước mỗi kỳ cơ cấu danh mục"
+    ],
+    "a": 2,
+    "e": "Điểm c khoản 3 Điều 45: giới hạn 30% tổng giá trị tài sản vào một nhóm công ty có quan hệ sở hữu không áp dụng với chứng khoán cơ cấu nằm trong danh mục chỉ số tham chiếu. Các hạn mức khác vẫn áp dụng: không quá 10% tổng giá trị chứng khoán đang lưu hành của một tổ chức phát hành (điểm a) và không quá 20% tổng giá trị tài sản vào một tổ chức phát hành (điểm b), trừ công cụ nợ Chính phủ. Pháp luật không đặt thủ tục xin UBCKNN chấp thuận cho ngoại lệ này.",
+    "basis": "Điểm a, b, c khoản 3 Điều 45 Thông tư 98/2020/TT-BTC (VBHN 04/VBHN-BTC năm 2026)",
+    "quote": "c) Trừ trường hợp là chứng khoán cơ cấu nằm trong danh mục chỉ số tham chiếu, không đầu tư quá 30% tổng giá trị tài sản của quỹ vào các tài sản quy định",
+    "src": "VBHN_04_VBHN-BTC_2026_TT98_136_hop_nhat.txt",
+    "as_of": "2026-11"
+  },
+  {
+    "id": "L7-009",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "Công bố thông tin",
+    "level": 1,
+    "q": "Theo Thông tư 96/2020/TT-BTC, công ty đại chúng phải công bố báo cáo tình hình quản trị công ty trong thời hạn nào?",
+    "o": [
+      "30 ngày kể từ ngày kết thúc 06 tháng đầu năm và kết thúc năm dương lịch",
+      "45 ngày kể từ ngày kết thúc 06 tháng đầu năm và kết thúc năm tài chính",
+      "20 ngày kể từ ngày kết thúc mỗi quý của năm tài chính",
+      "Cùng thời hạn với báo cáo thường niên, không quá 110 ngày kể từ ngày kết thúc năm tài chính"
+    ],
+    "a": 0,
+    "e": "Khoản 4 Điều 10: báo cáo tình hình quản trị công ty (mẫu Phụ lục V) công bố trong 30 ngày kể từ ngày kết thúc 06 tháng đầu năm và kết thúc năm dương lịch. Không nhầm với BCTC bán niên đã soát xét (tối đa 45 ngày với tổ chức niêm yết, công ty đại chúng quy mô lớn), BCTC quý (20 ngày) hay báo cáo thường niên (20 ngày sau khi công bố BCTC năm kiểm toán, không quá 110 ngày).",
+    "basis": "Khoản 4 Điều 10 Thông tư 96/2020/TT-BTC",
+    "quote": "phải công bố thông tin về báo cáo tình hình quản trị công ty theo mẫu quy định tại Phụ lục V ban hành kèm theo Thông tư này trong thời hạn 30 ngày, kể từ ngày kết thúc 06 tháng đầu năm và kết thúc năm dương lịch.",
+    "src": "TT_96_2020_TT-BTC_Cong_bao.txt",
+    "as_of": "2026-11"
+  },
+  {
+    "id": "L7-010",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "Hoạt động CTCK",
+    "level": 2,
+    "q": "Công ty chứng khoán P hiện chỉ được cấp phép nghiệp vụ tư vấn đầu tư chứng khoán và muốn được cấp phép nghiệp vụ tự doanh chứng khoán. Theo Điều 72 Luật Chứng khoán, P phải:",
+    "o": [
+      "Được cấp phép nghiệp vụ bảo lãnh phát hành chứng khoán trước",
+      "Được cấp phép nghiệp vụ môi giới chứng khoán (trước hoặc đồng thời)",
+      "Không cần thêm nghiệp vụ nào, chỉ cần đủ vốn điều lệ 50 tỷ đồng",
+      "Chuyển đổi thành công ty quản lý quỹ đầu tư chứng khoán"
+    ],
+    "a": 1,
+    "e": "Khoản 2 Điều 72: CTCK chỉ được cấp phép tự doanh khi được cấp phép môi giới; khoản 3: chỉ được cấp phép bảo lãnh phát hành khi được cấp phép tự doanh. Chuỗi phụ thuộc: môi giới → tự doanh → bảo lãnh phát hành. Vốn điều lệ tối thiểu được cộng theo từng nghiệp vụ (môi giới 25, tự doanh 50, bảo lãnh 165, tư vấn 10 tỷ đồng – Điều 175 NĐ 155/2020), nên P (tư vấn + môi giới + tự doanh) cần tối thiểu 85 tỷ đồng.",
+    "basis": "Khoản 2, khoản 3 Điều 72 Luật Chứng khoán 2019 (VBHN 102/VBHN-VPQH năm 2026); Điều 175 Nghị định 155/2020/NĐ-CP",
+    "quote": "2. Công ty chứng khoán chỉ được cấp phép thực hiện nghiệp vụ tự doanh chứng khoán khi được cấp phép thực hiện nghiệp vụ môi giới chứng khoán.",
+    "src": "VBHN_102_VBHN-VPQH_2026_Luat_Chung_khoan_hop_nhat.txt",
+    "as_of": "2026-11"
+  },
+  {
+    "id": "L7-011",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "Niêm yết & hủy niêm yết",
+    "level": 2,
+    "q": "Theo Nghị định 155/2020/NĐ-CP (Điều 119a bổ sung bởi Nghị định 245/2025/NĐ-CP), sau khi nhận được văn bản của UBCKNN thông báo đã nhận báo cáo kết quả chào bán chứng quyền có bảo đảm và hồ sơ đăng ký niêm yết hợp lệ, Sở giao dịch chứng khoán quyết định chấp thuận niêm yết chứng quyền trong thời hạn:",
+    "o": [
+      "05 ngày làm việc",
+      "30 ngày",
+      "03 ngày làm việc",
+      "15 ngày"
+    ],
+    "a": 2,
+    "e": "Điểm b khoản 2 Điều 119a: Sở chấp thuận niêm yết chứng quyền trong 03 ngày làm việc. Tổ chức phát hành nộp đồng thời báo cáo kết quả chào bán cho UBCKNN, hồ sơ niêm yết cho Sở và hồ sơ đăng ký lưu ký cho VSDC (điểm a). Trong 02 ngày làm việc kể từ khi có văn bản của VSDC về việc chứng quyền đã đăng ký, Sở có văn bản về việc giao dịch; chứng quyền giao dịch vào ngày làm việc thứ hai kể từ ngày có văn bản đó (điểm c).",
+    "basis": "Điểm a, b, c khoản 2 Điều 119a Nghị định 155/2020/NĐ-CP (bổ sung bởi khoản 46 Điều 1 Nghị định 245/2025/NĐ-CP)",
+    "quote": "Trong thời hạn 03 ngày làm việc kể từ ngày nhận được văn bản của Ủy ban Chứng khoán Nhà nước thông báo về việc nhận được báo cáo kết quả chào bán chứng quyền và hồ sơ đăng ký niêm yết hợp lệ, Sở giao dịch chứng khoán có quyết định chấp thuận niêm yết chứng quyền",
+    "src": "ND_245_2025_ND-CP_Cong_bao_so_1403-1408_2025.txt",
+    "as_of": "2026-11"
+  },
+  {
+    "id": "L7-012",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "Tổ chức & hoạt động CTCK",
+    "level": 1,
+    "q": "Theo Luật Chứng khoán, công ty chứng khoán và công ty quản lý quỹ đầu tư chứng khoán được tổ chức dưới loại hình doanh nghiệp nào?",
+    "o": [
+      "Chỉ công ty cổ phần, vì phải công khai cơ cấu cổ đông",
+      "Công ty trách nhiệm hữu hạn hoặc công ty hợp danh",
+      "Doanh nghiệp tư nhân hoặc công ty cổ phần",
+      "Công ty trách nhiệm hữu hạn hoặc công ty cổ phần"
+    ],
+    "a": 3,
+    "e": "Khoản 2 Điều 71: công ty chứng khoán, công ty quản lý quỹ đầu tư chứng khoán được tổ chức dưới hình thức công ty trách nhiệm hữu hạn hoặc công ty cổ phần theo Luật Doanh nghiệp. Theo khoản 1 Điều 71, doanh nghiệp chỉ đăng ký doanh nghiệp sau khi được UBCKNN cấp Giấy phép thành lập và hoạt động kinh doanh chứng khoán. Không có loại hình doanh nghiệp tư nhân hay công ty hợp danh.",
+    "basis": "Khoản 1, khoản 2 Điều 71 Luật Chứng khoán 2019 (VBHN 102/VBHN-VPQH năm 2026)",
+    "quote": "2. Công ty chứng khoán, công ty quản lý quỹ đầu tư chứng khoán được tổ chức dưới hình thức công ty trách nhiệm hữu hạn hoặc công ty cổ phần theo quy định của Luật Doanh nghiệp.",
+    "src": "VBHN_102_VBHN-VPQH_2026_Luat_Chung_khoan_hop_nhat.txt",
+    "as_of": "2026-11"
+  }
+]
