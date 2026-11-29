@@ -1,0 +1,62 @@
+[
+  {
+    "id": "C19-001",
+    "part": "CM",
+    "subject": "CB",
+    "topic": "Hệ thống đăng ký, lưu ký, bù trừ và thanh toán chứng khoán",
+    "level": 3,
+    "q": "Theo Thông tư 145/2026/TT-BTC, công ty chứng khoán X đang là thành viên lưu ký, có số dư đóng góp quỹ hỗ trợ thanh toán 12 tỷ đồng (không có khoản nào đã sử dụng mà chưa hoàn trả). Trước ngày chính thức triển khai cơ chế đối tác bù trừ trung tâm, X đăng ký làm thành viên bù trừ chung. Số tiền tối thiểu X phải đóng góp thêm vào quỹ bù trừ để đáp ứng mức đóng góp tối thiểu ban đầu là:",
+    "o": [
+      "8 tỷ đồng",
+      "18 tỷ đồng",
+      "30 tỷ đồng",
+      "0 đồng"
+    ],
+    "a": 1,
+    "e": "Mức đóng góp tối thiểu ban đầu vào quỹ bù trừ của thành viên bù trừ chung là 30 tỷ đồng (khoản 2 Điều 56). Giá trị đóng góp quỹ hỗ trợ thanh toán của X (12 tỷ đồng) thấp hơn mức này, nên X phải đóng góp tối thiểu phần chênh lệch: 30 − 12 = 18 tỷ đồng (điểm b khoản 2 Điều 55). Sau khi hoàn tất thanh toán các giao dịch thực hiện trước ngày triển khai, VSDC chuyển số dư đóng góp quỹ hỗ trợ thanh toán của X sang Công ty Bù trừ Chứng khoán Việt Nam thành số dư đóng góp quỹ bù trừ (điểm c). Nhầm thường gặp: dùng mức 20 tỷ đồng của thành viên bù trừ trực tiếp (ra 8 tỷ đồng) hoặc bỏ qua khoản đã đóng góp (ra 30 tỷ đồng).",
+    "basis": "Điểm b, c khoản 2 Điều 55; khoản 2 Điều 56 Thông tư 145/2026/TT-BTC (hiệu lực 16/11/2026, thay thế Thông tư 119/2020/TT-BTC)",
+    "quote": "Số tiền đóng góp trong trường hợp này tối thiểu phải bằng chênh lệch giữa mức đóng góp tối thiểu ban đầu quỹ bù trừ và giá trị đóng góp quỹ hỗ trợ thanh toán còn lại",
+    "src": "TT_145_2026_TT-BTC.txt",
+    "as_of": "2026-11"
+  },
+  {
+    "id": "C19-002",
+    "part": "CM",
+    "subject": "CB",
+    "topic": "Hệ thống đăng ký, lưu ký, bù trừ và thanh toán chứng khoán",
+    "level": 3,
+    "q": "Theo Thông tư 145/2026/TT-BTC (trước khi triển khai cơ chế đối tác bù trừ trung tâm), công ty chứng khoán Y có nghiệp vụ môi giới và tự doanh, đã đóng góp lũy kế vào quỹ hỗ trợ thanh toán 19 tỷ đồng. Năm liền trước, tổng giá trị giao dịch được thanh toán của Y đối với cổ phiếu, chứng chỉ quỹ, chứng quyền có bảo đảm, trái phiếu doanh nghiệp niêm yết trên hệ thống giao dịch là 24.000 tỷ đồng, trong đó giao dịch tự doanh 6.000 tỷ đồng. Mức Y phải đóng góp vào quỹ năm nay là:",
+    "o": [
+      "1,8 tỷ đồng",
+      "2,4 tỷ đồng",
+      "2,5 tỷ đồng",
+      "1 tỷ đồng"
+    ],
+    "a": 3,
+    "e": "Mức hằng năm = 0,01% × giá trị giao dịch được thanh toán năm liền trước, không gồm tự doanh = 0,01% × (24.000 − 6.000) = 1,8 tỷ đồng, dưới trần 2,5 tỷ đồng/năm (điểm b khoản 2 Điều 53). Nhưng mức đóng góp lũy kế tối đa của CTCK có môi giới và tự doanh là 20 tỷ đồng (điểm c), Y đã góp 19 tỷ đồng nên chỉ còn phải góp 20 − 19 = 1 tỷ đồng. Nhầm thường gặp: bỏ qua trần lũy kế (1,8 tỷ đồng), tính cả tự doanh (0,01% × 24.000 = 2,4 tỷ đồng) hoặc lấy trần năm (2,5 tỷ đồng).",
+    "basis": "Điểm b, c khoản 2 Điều 53 Thông tư 145/2026/TT-BTC (hiệu lực 16/11/2026, thay thế Thông tư 119/2020/TT-BTC)",
+    "quote": "Mức đóng góp hàng năm bằng 0,01% tổng giá trị giao dịch được thanh toán trong năm liền trước của thành viên lưu ký (không bao gồm giao dịch tự doanh)",
+    "src": "TT_145_2026_TT-BTC.txt",
+    "as_of": "2026-11"
+  },
+  {
+    "id": "C19-003",
+    "part": "CM",
+    "subject": "CB",
+    "topic": "Hệ thống đăng ký, lưu ký, bù trừ và thanh toán chứng khoán",
+    "level": 3,
+    "q": "Giả định đã triển khai cơ chế đối tác bù trừ trung tâm. Theo Thông tư 145/2026/TT-BTC, công ty chứng khoán Z là thành viên bù trừ có: vốn chủ sở hữu theo báo cáo tài chính quý gần nhất 1.500 tỷ đồng; dư nợ cho vay giao dịch ký quỹ 2.200 tỷ đồng; tổng các khoản có khả năng chuyển đổi thành tiền (tiền mặt, tiền gửi chưa dùng để bảo đảm, hạn mức thấu chi khả dụng…) 1.100 tỷ đồng. Hiện tổng giá trị giao dịch mua bù trừ qua Z là 5.000 tỷ đồng, tổng giá trị ký quỹ bù trừ của nhà đầu tư cho các giao dịch này là 4.300 tỷ đồng. Biết hiệu số phải đồng thời không vượt quá cả hai giới hạn trên, hiệu số giữa giá trị mua và giá trị ký quỹ bù trừ còn được tăng thêm tối đa bao nhiêu?",
+    "o": [
+      "400 tỷ đồng",
+      "800 tỷ đồng",
+      "100 tỷ đồng",
+      "2.300 tỷ đồng"
+    ],
+    "a": 2,
+    "e": "Khoản 8 Điều 32: hiệu số giữa tổng giá trị giao dịch mua bù trừ qua thành viên bù trừ và tổng giá trị ký quỹ bù trừ của nhà đầu tư không được vượt quá (a) tổng các khoản có khả năng chuyển đổi thành tiền = 1.100 tỷ đồng và (b) 2 × vốn chủ sở hữu − dư nợ cho vay ký quỹ = 2 × 1.500 − 2.200 = 800 tỷ đồng; phải thỏa cả hai nên giới hạn là 800 tỷ đồng. Hiệu số hiện tại = 5.000 − 4.300 = 700 tỷ đồng, còn được tăng thêm 800 − 700 = 100 tỷ đồng. Nhầm thường gặp: chỉ xét giới hạn (a) (1.100 − 700 = 400), lấy nguyên giới hạn mà không trừ hiệu số hiện tại (800), hoặc dùng 2 lần vốn chủ sở hữu mà quên trừ dư nợ ký quỹ (3.000 − 700 = 2.300). Thành viên bù trừ phải tính toán, lưu hồ sơ việc đáp ứng quy định này hằng ngày (khoản 9).",
+    "basis": "Khoản 8, khoản 9 Điều 32 Thông tư 145/2026/TT-BTC (hiệu lực 16/11/2026, thay thế Thông tư 119/2020/TT-BTC)",
+    "quote": "b) Hiệu số giữa 2 lần vốn chủ sở hữu của thành viên bù trừ và dư nợ cho vay giao dịch ký quỹ chứng khoán, trong đó vốn chủ sở hữu của thành viên bù trừ được xác định căn cứ theo báo cáo tài chính quý được lập tại kỳ gần nhất trước thời điểm tính toán.",
+    "src": "TT_145_2026_TT-BTC.txt",
+    "as_of": "2026-11"
+  }
+]

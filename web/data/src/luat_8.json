@@ -1,0 +1,242 @@
+[
+ {
+  "id": "L8-001",
+  "part": "LUAT",
+  "subject": "LU",
+  "topic": "Đăng ký, lưu ký, bù trừ & thanh toán",
+  "level": 1,
+  "q": "Giả định đã chính thức triển khai cơ chế đối tác bù trừ trung tâm cho giao dịch cổ phiếu, chứng chỉ quỹ, chứng quyền có bảo đảm. Theo Thông tư 145/2026/TT-BTC, tổ chức nào thực hiện bù trừ đa phương cho các giao dịch này, căn cứ vào kết quả giao dịch do Sở giao dịch chứng khoán cung cấp?",
+  "o": [
+   "Công ty Bù trừ Chứng khoán Việt Nam, công ty con của Tổng công ty lưu ký và bù trừ chứng khoán Việt Nam",
+   "Sở giao dịch chứng khoán Việt Nam, đơn vị cung cấp kết quả giao dịch và thế vị cho các bên giao dịch",
+   "Ngân hàng thanh toán, nơi các thành viên bù trừ mở tài khoản tiền gửi thanh toán giao dịch chứng khoán",
+   "Thành viên bù trừ chung, bên nhận ủy thác bù trừ, thanh toán của các thành viên giao dịch không bù trừ"
+  ],
+  "a": 0,
+  "e": "Khoản 2 Điều 31: khi triển khai cơ chế đối tác bù trừ trung tâm, Công ty Bù trừ Chứng khoán Việt Nam thực hiện bù trừ đa phương căn cứ kết quả giao dịch do Sở giao dịch chứng khoán cung cấp; điểm a khoản 4 Điều 1 gọi công ty con của VSDC là Công ty Bù trừ Chứng khoán Việt Nam. Thanh toán chứng khoán vẫn làm tại VSDC, thanh toán tiền tại ngân hàng thanh toán, trên cơ sở nghĩa vụ thanh toán do Công ty Bù trừ xác định (khoản 10 Điều 31). Trước khi triển khai cơ chế này, chính VSDC bù trừ đa phương (khoản 1 Điều 21, Chương IV). Thông tư quy định cả hai giai đoạn; đề bài giả định đã triển khai.",
+  "basis": "Khoản 2, khoản 10 Điều 31; điểm a khoản 4 Điều 1; khoản 1 Điều 21 Thông tư 145/2026/TT-BTC (hiệu lực 16/11/2026, thay thế Thông tư 119/2020/TT-BTC)",
+  "quote": "Công ty Bù trừ Chứng khoán Việt Nam thực hiện bù trừ đa phương cho các giao dịch chứng khoán đã được xác lập trên hệ thống giao dịch chứng khoán căn cứ vào kết quả giao dịch do Sở giao dịch chứng khoán cung cấp.",
+  "src": "TT_145_2026_TT-BTC.txt",
+  "as_of": "2026-11"
+ },
+ {
+  "id": "L8-002",
+  "part": "LUAT",
+  "subject": "LU",
+  "topic": "Đăng ký, lưu ký, bù trừ & thanh toán",
+  "level": 1,
+  "q": "Theo Thông tư 145/2026/TT-BTC, trong hoạt động bù trừ, thanh toán theo cơ chế đối tác bù trừ trung tâm, điểm khác nhau giữa thành viên bù trừ trực tiếp và thành viên bù trừ chung là gì?",
+  "o": [
+   "Chỉ thành viên bù trừ chung được cung cấp dịch vụ bù trừ, thanh toán cho thành viên giao dịch không bù trừ và khách hàng của họ",
+   "Thành viên bù trừ trực tiếp chỉ bù trừ cho giao dịch của chính mình, không được bù trừ cho giao dịch của khách hàng",
+   "Thành viên bù trừ chung chỉ bù trừ cho khách hàng, không được bù trừ cho giao dịch tự doanh của chính mình",
+   "Thành viên bù trừ trực tiếp bù trừ cho thành viên giao dịch không bù trừ mà không cần hợp đồng ủy thác"
+  ],
+  "a": 0,
+  "e": "Khoản 1 Điều 32: thành viên bù trừ trực tiếp bù trừ, thanh toán giao dịch của chính mình và khách hàng của mình; thành viên bù trừ chung làm được như vậy và còn cung cấp dịch vụ bù trừ, thanh toán cho thành viên giao dịch không bù trừ và khách hàng của họ theo hợp đồng ủy thác bù trừ thanh toán. Hai loại thành viên có mức đóng góp tối thiểu ban đầu vào quỹ bù trừ khác nhau: 20 tỷ đồng và 30 tỷ đồng (khoản 2 Điều 56).",
+  "basis": "Khoản 1 Điều 32; khoản 2 Điều 56 Thông tư 145/2026/TT-BTC (hiệu lực 16/11/2026, thay thế Thông tư 119/2020/TT-BTC)",
+  "quote": "Thành viên bù trừ trực tiếp được thực hiện bù trừ, thanh toán giao dịch chứng khoán của chính thành viên đó và khách hàng của mình. Thành viên bù trừ chung được thực hiện bù trừ, thanh toán giao dịch chứng khoán của chính thành viên đó, khách hàng của mình và cung cấp dịch vụ bù trừ",
+  "src": "TT_145_2026_TT-BTC.txt",
+  "as_of": "2026-11"
+ },
+ {
+  "id": "L8-003",
+  "part": "LUAT",
+  "subject": "LU",
+  "topic": "Đăng ký, lưu ký, bù trừ & thanh toán",
+  "level": 2,
+  "q": "Giả định đã chính thức triển khai cơ chế đối tác bù trừ trung tâm cho giao dịch cổ phiếu, chứng chỉ quỹ, chứng quyền có bảo đảm. Công ty chứng khoán K là thành viên giao dịch nhưng không là thành viên bù trừ. Theo Thông tư 145/2026/TT-BTC, nhận định nào sau đây ĐÚNG?",
+  "o": [
+   "K được ủy thác bù trừ cho nhiều thành viên bù trừ chung, mỗi thành viên phụ trách một nhóm khách hàng",
+   "K ủy thác cho một thành viên bù trừ chung và chỉ đặt lệnh cho nhà đầu tư sau khi thành viên đó xác nhận",
+   "K tự quản lý tiền ký quỹ bù trừ của khách hàng, thành viên bù trừ chung chỉ thực hiện thanh toán tiền",
+   "K được ủy thác bù trừ cho thành viên bù trừ trực tiếp hoặc thành viên bù trừ chung tùy K lựa chọn"
+  ],
+  "a": 1,
+  "e": "Điểm a khoản 3 Điều 32: mỗi thành viên giao dịch không bù trừ ủy thác bù trừ, thanh toán cho một thành viên bù trừ chung (muốn đổi phải chấm dứt ủy thác cũ trước). Điểm b, c: ký quỹ bù trừ và thanh toán thực hiện trên tài khoản của nhà đầu tư mở tại thành viên bù trừ chung; thành viên bù trừ chung đánh giá tín nhiệm, kiểm tra số dư chứng khoán, tài sản ký quỹ ban đầu, và K chỉ được đặt lệnh sau khi có xác nhận của thành viên bù trừ chung. Điểm d: thành viên bù trừ chung theo dõi, quản lý tài sản ký quỹ của K và khách hàng của K. Thành viên bù trừ trực tiếp không được cung cấp dịch vụ này (khoản 1 Điều 32).",
+  "basis": "Điểm a, b, c, d khoản 3, khoản 1 Điều 32 Thông tư 145/2026/TT-BTC (hiệu lực 16/11/2026, thay thế Thông tư 119/2020/TT-BTC)",
+  "quote": "Thành viên giao dịch không bù trừ chỉ được đặt lệnh giao dịch cho nhà đầu tư sau khi có xác nhận của thành viên bù trừ chung",
+  "src": "TT_145_2026_TT-BTC.txt",
+  "as_of": "2026-11"
+ },
+ {
+  "id": "L8-004",
+  "part": "LUAT",
+  "subject": "LU",
+  "topic": "Đăng ký, lưu ký, bù trừ & thanh toán",
+  "level": 1,
+  "q": "Theo Thông tư 145/2026/TT-BTC, \"ngân hàng lưu ký thanh toán giao dịch chứng khoán\" (ngân hàng lưu ký thanh toán) là:",
+  "o": [
+   "Ngân hàng thương mại được chỉ định để các thành viên bù trừ mở tài khoản tiền gửi thanh toán bù trừ",
+   "Ngân hàng lưu ký là thành viên bù trừ trực tiếp, chỉ bù trừ, thanh toán cho khách hàng lưu ký tại mình",
+   "Ngân hàng lưu ký không là thành viên bù trừ, có thỏa thuận phối hợp với thành viên bù trừ chung là CTCK",
+   "Ngân hàng giám sát của quỹ đầu tư, thực hiện thanh toán giao dịch chứng khoán thay công ty quản lý quỹ"
+  ],
+  "a": 2,
+  "e": "Khoản 11 Điều 2: ngân hàng lưu ký thanh toán là ngân hàng lưu ký không là thành viên bù trừ, có thỏa thuận với công ty chứng khoán là thành viên bù trừ chung để phối hợp bù trừ, thanh toán giao dịch cổ phiếu, chứng chỉ quỹ, chứng quyền có bảo đảm theo cơ chế đối tác bù trừ trung tâm. Khoản 1, 2 Điều 33: ngân hàng lưu ký không làm thành viên bù trừ muốn trực tiếp cung cấp dịch vụ thanh toán cho khách hàng lưu ký tại mình phải đăng ký làm ngân hàng lưu ký thanh toán với Công ty Bù trừ Chứng khoán Việt Nam và có thỏa thuận phối hợp với CTCK là thành viên bù trừ chung nơi nhà đầu tư dự kiến đặt lệnh. Ngân hàng thanh toán là tổ chức khác: nơi mở tài khoản tiền để thanh toán (khoản 3 Điều 31).",
+  "basis": "Khoản 11 Điều 2; khoản 1, 2 Điều 33; khoản 3 Điều 31 Thông tư 145/2026/TT-BTC (hiệu lực 16/11/2026, thay thế Thông tư 119/2020/TT-BTC)",
+  "quote": "là ngân hàng lưu ký không là thành viên bù trừ, có thỏa thuận với công ty chứng khoán là thành viên bù trừ chung để phối hợp thực hiện hoạt động bù trừ, thanh toán giao dịch cổ phiếu, chứng chỉ quỹ, chứng quyền có bảo đảm theo cơ chế đối tác bù trừ trung tâm.",
+  "src": "TT_145_2026_TT-BTC.txt",
+  "as_of": "2026-11"
+ },
+ {
+  "id": "L8-005",
+  "part": "LUAT",
+  "subject": "LU",
+  "topic": "Đăng ký, lưu ký, bù trừ & thanh toán",
+  "level": 2,
+  "q": "Giả định đã chính thức triển khai cơ chế đối tác bù trừ trung tâm cho giao dịch cổ phiếu, chứng chỉ quỹ, chứng quyền có bảo đảm. Theo Thông tư 145/2026/TT-BTC, đối với lệnh mua thông thường (không phải giao dịch ký quỹ theo Điều 9 Thông tư 120/2020/TT-BTC), trường hợp nào thành viên bù trừ được tự đánh giá và quyết định mức tiền ký quỹ bù trừ ban đầu?",
+  "o": [
+   "Nhà đầu tư cá nhân trong nước mua cổ phiếu niêm yết trên Sở giao dịch chứng khoán",
+   "Quỹ đầu tư chứng khoán thành lập tại Việt Nam mua chứng quyền có bảo đảm",
+   "Nhà đầu tư nước ngoài là tổ chức mua cổ phiếu niêm yết trên Sở giao dịch chứng khoán",
+   "Nhà đầu tư cá nhân nước ngoài mua chứng chỉ quỹ ETF niêm yết trên Sở giao dịch"
+  ],
+  "a": 2,
+  "e": "Khoản 2 Điều 35: thành viên bù trừ tự đánh giá, quyết định mức tiền ký quỹ bù trừ ban đầu đối với giao dịch mua cổ phiếu, chứng chỉ quỹ của nhà đầu tư nước ngoài là tổ chức và một số tổ chức chuyên nghiệp (CTCK với giao dịch tự doanh, công ty quản lý quỹ với giao dịch của chính mình, công ty đầu tư chứng khoán, tổ chức kinh doanh bảo hiểm, ngân hàng thương mại, chi nhánh ngân hàng nước ngoài, quỹ đầu tư chứng khoán, quỹ hưu trí tự nguyện, quỹ bảo hiểm hưu trí bổ sung). Khoản 3: mua chứng quyền có bảo đảm (của mọi nhà đầu tư) và mua cổ phiếu, chứng chỉ quỹ của nhà đầu tư không thuộc khoản 2 (như cá nhân trong nước, cá nhân nước ngoài) phải ký quỹ ban đầu 100% giá trị mua dự kiến, trừ giao dịch ký quỹ theo Điều 9 Thông tư 120/2020/TT-BTC.",
+  "basis": "Khoản 2, khoản 3 Điều 35 Thông tư 145/2026/TT-BTC (hiệu lực 16/11/2026, thay thế Thông tư 119/2020/TT-BTC)",
+  "quote": "Nhà đầu tư phải có đủ mức tiền ký quỹ bù trừ ban đầu là 100% giá trị giao dịch mua chứng khoán dự kiến thực hiện ngoại trừ giao dịch ký quỹ theo quy định tại Điều 9 Thông tư số 120/2020/TT-BTC đối với giao dịch sau: a) Giao dịch mua chứng quyền có bảo đảm;",
+  "src": "TT_145_2026_TT-BTC.txt",
+  "as_of": "2026-11"
+ },
+ {
+  "id": "L8-006",
+  "part": "LUAT",
+  "subject": "LU",
+  "topic": "Đăng ký, lưu ký, bù trừ & thanh toán",
+  "level": 2,
+  "q": "Giả định đã chính thức triển khai cơ chế đối tác bù trừ trung tâm cho giao dịch cổ phiếu, chứng chỉ quỹ, chứng quyền có bảo đảm. Doanh nghiệp bảo hiểm B được thành viên bù trừ M tự quyết định mức ký quỹ bù trừ ban đầu khi mua cổ phiếu. Trong vòng 30 ngày giao dịch liên tục, B phát sinh vi phạm nghĩa vụ ký quỹ bù trừ lần thứ ba. Theo Thông tư 145/2026/TT-BTC, B phải ký quỹ bù trừ ban đầu như thế nào?",
+  "o": [
+   "100% giá trị giao dịch mua dự kiến trong 07 ngày giao dịch liên tục kể từ ngày vi phạm lần thứ ba",
+   "100% giá trị giao dịch mua dự kiến trong 180 ngày liên tục kể từ ngày vi phạm lần thứ ba",
+   "100% giá trị giao dịch mua dự kiến trong 30 ngày giao dịch liên tục kể từ ngày vi phạm lần thứ ba",
+   "Vẫn theo mức M tự quyết định, nhưng M phải báo cáo vi phạm cho Công ty Bù trừ Chứng khoán Việt Nam"
+  ],
+  "a": 1,
+  "e": "Khoản 5 Điều 35 áp dụng cho nhà đầu tư thuộc khoản 2 (tổ chức được thành viên bù trừ tự quyết định mức ký quỹ ban đầu): vi phạm thì phải ký quỹ ban đầu 100% giá trị mua dự kiến trong 07 ngày giao dịch liên tục kể từ ngày vi phạm (điểm a); trong vòng 30 ngày giao dịch liên tục có ngày vi phạm lần thứ ba thì phải ký quỹ 100% trong 180 ngày liên tục kể từ ngày vi phạm lần thứ ba (điểm b). Ngay trong ngày nhà đầu tư vi phạm, thành viên bù trừ báo cáo Công ty Bù trừ Chứng khoán Việt Nam để thông báo cho các thành viên bù trừ, ngân hàng lưu ký thanh toán cùng giám sát (điểm c).",
+  "basis": "Điểm a, b, c khoản 5, khoản 2 Điều 35 Thông tư 145/2026/TT-BTC (hiệu lực 16/11/2026, thay thế Thông tư 119/2020/TT-BTC)",
+  "quote": "Trong vòng 30 ngày giao dịch liên tục, nhà đầu tư có ngày phát sinh vi phạm lần thứ ba, nhà đầu tư phải ký quỹ bù trừ ban đầu là 100% giá trị giao dịch mua chứng khoán dự kiến trong thời hạn 180 ngày liên tục kể từ ngày nhà đầu tư phát sinh vi phạm lần thứ ba;",
+  "src": "TT_145_2026_TT-BTC.txt",
+  "as_of": "2026-11"
+ },
+ {
+  "id": "L8-007",
+  "part": "LUAT",
+  "subject": "LU",
+  "topic": "Đăng ký, lưu ký, bù trừ & thanh toán",
+  "level": 2,
+  "q": "Khi bù trừ, thanh toán theo cơ chế đối tác bù trừ trung tâm (giả định đã triển khai), nhà đầu tư N nộp tiền ký quỹ bù trừ tại công ty chứng khoán A là thành viên bù trừ. Theo Thông tư 145/2026/TT-BTC, phát biểu nào về khoản tiền ký quỹ này là ĐÚNG?",
+  "o": [
+   "Tiền ký quỹ bù trừ thuộc sở hữu của N; nếu A phá sản, khoản này không được chia cho các chủ nợ của A",
+   "Tiền ký quỹ bù trừ thuộc sở hữu của A cho đến khi các giao dịch của N được hoàn tất thanh toán",
+   "A được dùng tiền ký quỹ của N để thanh toán cho giao dịch của khách hàng khác đang thiếu tiền",
+   "N được ký quỹ bù trừ bằng tiền hoặc bằng chứng khoán niêm yết thuộc danh mục do A chấp nhận"
+  ],
+  "a": 0,
+  "e": "Khoản 8 Điều 35: tiền ký quỹ bù trừ của nhà đầu tư thuộc sở hữu của nhà đầu tư, không thuộc sở hữu của thành viên bù trừ; thành viên bù trừ chỉ được dùng theo khoản 2, 4 Điều 38 và điểm a khoản 2 Điều 44, tức là để bảo đảm, thanh toán cho giao dịch của chính nhà đầu tư đó (khoản 2 Điều 38). Khoản 3 Điều 38: khi thành viên bù trừ giải thể, phá sản, tài sản ký quỹ bù trừ của nhà đầu tư không bị xử lý theo pháp luật giải thể, phá sản, không chia cho chủ nợ, cổ đông. Khoản 4 Điều 31: tài sản ký quỹ bù trừ là tiền, nên không ký quỹ bằng chứng khoán.",
+  "basis": "Khoản 8 Điều 35; khoản 2, 3 Điều 38; khoản 4 Điều 31 Thông tư 145/2026/TT-BTC (hiệu lực 16/11/2026, thay thế Thông tư 119/2020/TT-BTC)",
+  "quote": "Tiền ký quỹ bù trừ của nhà đầu tư tại thành viên bù trừ, ngân hàng lưu ký thanh toán thuộc sở hữu của nhà đầu tư, không thuộc sở hữu của thành viên bù trừ, ngân hàng lưu ký thanh toán.",
+  "src": "TT_145_2026_TT-BTC.txt",
+  "as_of": "2026-11"
+ },
+ {
+  "id": "L8-008",
+  "part": "LUAT",
+  "subject": "LU",
+  "topic": "Đăng ký, lưu ký, bù trừ & thanh toán",
+  "level": 2,
+  "q": "Giả định đã chính thức triển khai cơ chế đối tác bù trừ trung tâm cho giao dịch cổ phiếu, chứng chỉ quỹ, chứng quyền có bảo đảm. Thành viên bù trừ T không kịp thời thực hiện nghĩa vụ thanh toán tiền giao dịch chứng khoán. Theo Thông tư 145/2026/TT-BTC, Công ty Bù trừ Chứng khoán Việt Nam sử dụng các nguồn đảm bảo thanh toán theo trình tự nào (dùng hết nguồn trước mới dùng nguồn sau)?",
+  "o": [
+   "Ký quỹ bù trừ của T → đóng góp quỹ bù trừ của T → đóng góp quỹ bù trừ của thành viên khác → quỹ phòng ngừa rủi ro nghiệp vụ, vốn vay",
+   "Đóng góp quỹ bù trừ của T → ký quỹ bù trừ của T → quỹ phòng ngừa rủi ro nghiệp vụ → đóng góp quỹ bù trừ của thành viên khác",
+   "Ký quỹ bù trừ của T → quỹ phòng ngừa rủi ro nghiệp vụ → đóng góp quỹ bù trừ của T → đóng góp quỹ bù trừ của thành viên khác",
+   "Ký quỹ bù trừ của T → đóng góp quỹ bù trừ của T → vốn vay → quỹ phòng ngừa rủi ro nghiệp vụ, đóng góp của thành viên khác"
+  ],
+  "a": 0,
+  "e": "Khoản 4 Điều 43 (thành viên bù trừ mất khả năng thanh toán tiền theo điểm b khoản 1): (a) tiền ký quỹ bù trừ của chính thành viên đó; (b) khoản đóng góp quỹ bù trừ của chính thành viên đó; (c) khoản đóng góp quỹ bù trừ của thành viên bù trừ khác; (d) nguồn vốn hợp pháp của Công ty Bù trừ theo trình tự quỹ phòng ngừa rủi ro nghiệp vụ rồi vốn vay. Vào ngày làm việc liền sau, T phải hoàn trả số tiền đã sử dụng (khoản 1 Điều 45). Trước khi triển khai cơ chế đối tác bù trừ trung tâm, VSDC dùng quỹ hỗ trợ thanh toán (Điều 54).",
+  "basis": "Khoản 4 Điều 43; khoản 1 Điều 45 Thông tư 145/2026/TT-BTC (hiệu lực 16/11/2026, thay thế Thông tư 119/2020/TT-BTC)",
+  "quote": "c) Sử dụng khoản đóng góp quỹ bù trừ của thành viên bù trừ khác theo quy chế của Tổng công ty lưu ký và bù trừ chứng khoán Việt Nam; d) Sử dụng nguồn vốn hợp pháp của Công ty Bù trừ Chứng khoán Việt Nam theo trình tự: Quỹ phòng ngừa rủi ro nghiệp vụ, vốn vay.",
+  "src": "TT_145_2026_TT-BTC.txt",
+  "as_of": "2026-11"
+ },
+ {
+  "id": "L8-009",
+  "part": "LUAT",
+  "subject": "LU",
+  "topic": "Đăng ký, lưu ký, bù trừ & thanh toán",
+  "level": 1,
+  "q": "Theo Thông tư 145/2026/TT-BTC, mức đóng góp tối thiểu ban đầu vào quỹ bù trừ (dùng để đảm bảo thanh toán giao dịch cổ phiếu, chứng chỉ quỹ, chứng quyền có bảo đảm theo cơ chế đối tác bù trừ trung tâm) là:",
+  "o": [
+   "15 tỷ đồng với thành viên bù trừ trực tiếp; 20 tỷ đồng với thành viên bù trừ chung",
+   "20 tỷ đồng với thành viên bù trừ trực tiếp; 30 tỷ đồng với thành viên bù trừ chung",
+   "120 triệu đồng với mọi thành viên bù trừ; sau đó hằng năm 0,01% giá trị thanh toán",
+   "30 tỷ đồng với thành viên bù trừ trực tiếp; 20 tỷ đồng với thành viên bù trừ chung"
+  ],
+  "a": 1,
+  "e": "Khoản 2 Điều 56: 20 tỷ đồng với thành viên bù trừ trực tiếp, 30 tỷ đồng với thành viên bù trừ chung. Ngoài mức tối thiểu ban đầu còn có đóng góp định kỳ (Công ty Bù trừ đánh giá lại hằng tháng, nghĩa vụ không thấp hơn mức tối thiểu ban đầu) và đóng góp bổ sung bất thường (khoản 1, 3, 4). Tiền đóng góp thuộc sở hữu thành viên bù trừ, được Công ty Bù trừ quản lý tách biệt (khoản 1 Điều 57). Các mức 120 triệu đồng, 0,01%/năm và trần lũy kế 15 hoặc 20 tỷ đồng là của quỹ hỗ trợ thanh toán (Điều 53); quỹ này được thay bằng quỹ bù trừ khi triển khai cơ chế đối tác bù trừ trung tâm (khoản 1 Điều 55).",
+  "basis": "Khoản 1, 2, 3 Điều 56; khoản 1 Điều 57; Điều 53; khoản 1 Điều 55 Thông tư 145/2026/TT-BTC (hiệu lực 16/11/2026, thay thế Thông tư 119/2020/TT-BTC)",
+  "quote": "Mức đóng góp tối thiểu ban đầu là 20 tỷ đồng đối với thành viên bù trừ trực tiếp và 30 tỷ đồng đối với thành viên bù trừ chung.",
+  "src": "TT_145_2026_TT-BTC.txt",
+  "as_of": "2026-11"
+ },
+ {
+  "id": "L8-010",
+  "part": "LUAT",
+  "subject": "LU",
+  "topic": "Đăng ký, lưu ký, bù trừ & thanh toán",
+  "level": 1,
+  "q": "Theo Thông tư 145/2026/TT-BTC, mức đóng góp lũy kế tối đa vào quỹ hỗ trợ thanh toán của thành viên lưu ký là công ty chứng khoán có cả nghiệp vụ môi giới và tự doanh là:",
+  "o": [
+   "15 tỷ đồng",
+   "20 tỷ đồng",
+   "30 tỷ đồng",
+   "2,5 tỷ đồng"
+  ],
+  "a": 1,
+  "e": "Điểm c khoản 2 Điều 53: 15 tỷ đồng với ngân hàng thương mại, chi nhánh ngân hàng nước ngoài, công ty chứng khoán có môi giới nhưng không có tự doanh; 20 tỷ đồng với công ty chứng khoán có môi giới và tự doanh. Điểm a, b: đóng góp cố định ban đầu 120 triệu đồng; hằng năm 0,01% tổng giá trị giao dịch được thanh toán năm liền trước (không gồm tự doanh) đối với cổ phiếu, chứng chỉ quỹ, chứng quyền có bảo đảm, trái phiếu doanh nghiệp niêm yết, tối đa 2,5 tỷ đồng/năm. 30 tỷ đồng là mức tối thiểu ban đầu vào quỹ bù trừ của thành viên bù trừ chung (khoản 2 Điều 56). Quỹ hỗ trợ thanh toán được dùng trước khi triển khai cơ chế đối tác bù trừ trung tâm.",
+  "basis": "Điểm a, b, c khoản 2 Điều 53 Thông tư 145/2026/TT-BTC (hiệu lực 16/11/2026, thay thế Thông tư 119/2020/TT-BTC)",
+  "quote": "c) Mức đóng góp lũy kế tối đa là 15 tỷ đồng đối với thành viên lưu ký là ngân hàng thương mại, chi nhánh ngân hàng nước ngoài, công ty chứng khoán có nghiệp vụ môi giới và không có nghiệp vụ tự doanh; 20 tỷ đồng đối với thành viên lưu ký là công ty chứng khoán có nghiệp vụ môi giới và tự doanh.",
+  "src": "TT_145_2026_TT-BTC.txt",
+  "as_of": "2026-11"
+ },
+ {
+  "id": "L8-011",
+  "part": "LUAT",
+  "subject": "LU",
+  "topic": "Đăng ký, lưu ký, bù trừ & thanh toán",
+  "level": 2,
+  "q": "Theo Thông tư 145/2026/TT-BTC, nhân viên của Tổng công ty lưu ký và bù trừ chứng khoán Việt Nam (VSDC) có lỗi trong quá trình xử lý nghiệp vụ, gây thiệt hại cho khách hàng. Việc bồi thường được xử lý như thế nào?",
+  "o": [
+   "Nhân viên có lỗi bồi thường trực tiếp cho bên bị thiệt hại; quỹ phòng ngừa rủi ro nghiệp vụ chỉ chi phần còn thiếu",
+   "Chi từ quỹ phòng ngừa rủi ro nghiệp vụ để bồi thường trước; nhân viên có lỗi hoàn trả vào quỹ sau theo mức được xác định",
+   "Chi từ quỹ hỗ trợ thanh toán do các thành viên lưu ký đóng góp, sau đó VSDC thu hồi lại của nhân viên có lỗi",
+   "VSDC không chịu trách nhiệm do thiệt hại phát sinh từ lỗi cá nhân; bên bị thiệt hại khởi kiện nhân viên có lỗi"
+  ],
+  "a": 1,
+  "e": "Khoản 1 Điều 59: quỹ phòng ngừa rủi ro nghiệp vụ của VSDC dùng để bồi thường thiệt hại do sự cố kỹ thuật hoặc lỗi phát sinh trong quá trình xử lý nghiệp vụ của VSDC. Khoản 4: với lỗi của cá nhân, chi từ quỹ để bồi thường trước, cá nhân có lỗi hoàn trả sau (điểm a); VSDC thành lập Hội đồng xem xét trách nhiệm hoàn trả để xác định số tiền (điểm b). Khoản 5: trong 02 ngày làm việc sau khi hoàn tất sử dụng quỹ, VSDC báo cáo Bộ Tài chính, UBCKNN. Quỹ được trích lập hằng quý, hạch toán tách biệt, số dư chưa dùng hết chuyển sang năm sau (khoản 3, 4 Điều 58). Công ty Bù trừ Chứng khoán Việt Nam trích lập quỹ riêng kể từ ngày chính thức triển khai cơ chế đối tác bù trừ trung tâm (khoản 2 Điều 58).",
+  "basis": "Khoản 1, 4, 5 Điều 59; khoản 2, 3, 4 Điều 58 Thông tư 145/2026/TT-BTC (hiệu lực 16/11/2026, thay thế Thông tư 119/2020/TT-BTC)",
+  "quote": "Việc bồi thường các thiệt hại phát sinh do lỗi của cá nhân trong quá trình xử lý nghiệp vụ được xử lý theo nguyên tắc chi từ quỹ phòng ngừa rủi ro nghiệp vụ để bồi thường thiệt hại trước, cá nhân có lỗi gây thiệt hại hoàn trả sau;",
+  "src": "TT_145_2026_TT-BTC.txt",
+  "as_of": "2026-11"
+ },
+ {
+  "id": "L8-012",
+  "part": "LUAT",
+  "subject": "LU",
+  "topic": "Đăng ký, lưu ký, bù trừ & thanh toán",
+  "level": 2,
+  "q": "Giả định đã chính thức triển khai cơ chế đối tác bù trừ trung tâm cho giao dịch cổ phiếu, chứng chỉ quỹ, chứng quyền có bảo đảm. Nhà đầu tư H không nộp đủ tiền ký quỹ bù trừ để thanh toán giao dịch mua; công ty chứng khoán C (thành viên bù trừ nơi H mở tài khoản) dùng tiền của mình thanh toán thay cho H. Theo Thông tư 145/2026/TT-BTC, nhận định nào sau đây ĐÚNG?",
+  "o": [
+   "Khoản thanh toán thay là cho vay giao dịch ký quỹ, phải tính vào hạn mức dư nợ cho vay ký quỹ của C",
+   "Khoản thanh toán thay không phải là cho vay giao dịch ký quỹ; C được bán chứng khoán của H theo thỏa thuận để thu hồi",
+   "C không được dùng tài sản của mình mà phải đề nghị Công ty Bù trừ dùng quỹ bù trừ thanh toán thay cho H",
+   "C chỉ được thanh toán thay khi H chấp thuận bằng văn bản; nếu không, giao dịch của H bị hủy bỏ thanh toán"
+  ],
+  "a": 1,
+  "e": "Điều 44: H bị coi là mất khả năng thanh toán (khoản 1); ngay trong ngày, C báo cáo Công ty Bù trừ, yêu cầu H nộp bổ sung, dùng tiền ký quỹ của H, nếu không đủ thì C phải dùng tài sản của mình thanh toán cho giao dịch của H (điểm a khoản 2); C được đình chỉ nhận lệnh mới, hủy lệnh chưa thực hiện của H (điểm c khoản 2). Khoản 4: việc C dùng tài sản của mình (kể cả tiền vay từ quỹ bù trừ trong phạm vi đóng góp của C) để thanh toán thay không phải là hoạt động cho vay trong giao dịch ký quỹ. Khoản 3: C được sử dụng, bán, chuyển nhượng chứng khoán hiện có trên tài khoản của H (trừ chứng khoán đã đăng ký biện pháp bảo đảm, bị phong tỏa theo yêu cầu cơ quan có thẩm quyền) theo thỏa thuận với H để thu hồi.",
+  "basis": "Khoản 1, điểm a, c khoản 2, khoản 3, khoản 4 Điều 44 Thông tư 145/2026/TT-BTC (hiệu lực 16/11/2026, thay thế Thông tư 119/2020/TT-BTC)",
+  "quote": "Việc thành viên bù trừ sử dụng tài sản của mình (bao gồm cả trường hợp sử dụng tiền vay từ quỹ bù trừ trong phạm vi đóng góp quỹ bù trừ của thành viên bù trừ) để thanh toán thay cho nhà đầu tư theo quy định tại điểm a khoản 2 Điều này không phải là hoạt động cho vay trong giao dịch ký quỹ",
+  "src": "TT_145_2026_TT-BTC.txt",
+  "as_of": "2026-11"
+ }
+]
