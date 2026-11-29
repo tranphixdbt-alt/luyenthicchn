@@ -453,8 +453,8 @@
    "I, II và IV"
   ],
   "a": 0,
-  "e": "I sai: điểm c khoản 5 Điều 216 Nghị định 155/2020/NĐ-CP, công ty thông báo trong 02 ngày làm việc; 05 ngày làm việc là thời hạn báo cáo của chính người hành nghề (khoản 3 Điều 216). II đúng: điểm a khoản 3 Điều 29 Thông tư 121/2020/TT-BTC. III sai: không có nghĩa vụ báo cáo UBCKNN từng tài khoản mới; thông tin mở, đóng tài khoản lưu ký do thành viên lưu ký cập nhật hằng ngày cho Tổng công ty lưu ký và bù trừ chứng khoán Việt Nam (điểm đ khoản 1 Điều 18 Thông tư 119/2020/TT-BTC). IV sai: điểm d khoản 5 Điều 216 (sửa đổi bởi khoản 76 Điều 1 Nghị định 245/2025/NĐ-CP), báo cáo trước ngày 20 tháng 01 hằng năm, dưới hình thức văn bản điện tử trên hệ thống cơ sở dữ liệu của UBCKNN.",
-  "basis": "Khoản 3, điểm c, d khoản 5 Điều 216 Nghị định 155/2020/NĐ-CP (điểm d khoản 5 sửa đổi bởi Nghị định 245/2025/NĐ-CP); điểm a khoản 3 Điều 29 Thông tư 121/2020/TT-BTC (VBHN 09/VBHN-BTC/2026); điểm đ khoản 1 Điều 18 Thông tư 119/2020/TT-BTC (VBHN 45/VBHN-BTC/2025)",
+  "e": "I sai: điểm c khoản 5 Điều 216 Nghị định 155/2020/NĐ-CP, công ty thông báo trong 02 ngày làm việc; 05 ngày làm việc là thời hạn báo cáo của chính người hành nghề (khoản 3 Điều 216). II đúng: điểm a khoản 3 Điều 29 Thông tư 121/2020/TT-BTC. III sai: không có nghĩa vụ báo cáo UBCKNN từng tài khoản mới; thông tin mở, đóng tài khoản lưu ký do thành viên lưu ký cập nhật hằng ngày cho Tổng công ty lưu ký và bù trừ chứng khoán Việt Nam (điểm e khoản 1 Điều 15 Thông tư 145/2026/TT-BTC). IV sai: điểm d khoản 5 Điều 216 (sửa đổi bởi khoản 76 Điều 1 Nghị định 245/2025/NĐ-CP), báo cáo trước ngày 20 tháng 01 hằng năm, dưới hình thức văn bản điện tử trên hệ thống cơ sở dữ liệu của UBCKNN.",
+  "basis": "Khoản 3, điểm c, d khoản 5 Điều 216 Nghị định 155/2020/NĐ-CP (điểm d khoản 5 sửa đổi bởi Nghị định 245/2025/NĐ-CP); điểm a khoản 3 Điều 29 Thông tư 121/2020/TT-BTC (VBHN 09/VBHN-BTC/2026); điểm e khoản 1 Điều 15 Thông tư 145/2026/TT-BTC",
   "quote": "Trước ngày 20 tháng 01 hàng năm, tổ chức sử dụng người hành nghề chứng khoán phải báo cáo Ủy ban Chứng khoán Nhà nước về tình hình sử dụng người hành nghề tại công ty của năm trước liền kề theo Mẫu số 87 Phụ lục ban hành kèm theo Nghị định này.",
   "src": "ND_245_2025_ND-CP_Cong_bao_so_1403-1408_2025.txt",
   "as_of": "2026-11"
@@ -805,7 +805,7 @@
   "subject": "MG",
   "topic": "Tổng quan về môi giới và tư vấn đầu tư chứng khoán",
   "level": 2,
-  "q": "Theo Thông tư 119/2020/TT-BTC (VBHN 45/VBHN-BTC/2025), xét các nhận định sau về trách nhiệm của công ty chứng khoán (thành viên lưu ký) trong quan hệ với khách hàng và Tổng công ty lưu ký và bù trừ chứng khoán Việt Nam (VSDC):\nI. Cập nhật hằng ngày thông tin mở, đóng tài khoản lưu ký chứng khoán của khách hàng cho VSDC\nII. Nếu không có thỏa thuận về thời hạn, gửi sao kê tài khoản lưu ký cho khách hàng sau 05 ngày làm việc kể từ ngày khách hàng yêu cầu\nIII. Đối chiếu số dư tài khoản lưu ký của từng khách hàng với số liệu sở hữu chứng khoán của khách hàng do VSDC cung cấp\nIV. Khách hàng phát hiện sai sót về thông tin tài khoản lưu ký chỉ cần thông báo cho công ty trong kỳ đối chiếu cuối năm\nCác nhận định đúng là:",
+  "q": "Theo Thông tư 145/2026/TT-BTC, xét các nhận định sau về trách nhiệm của công ty chứng khoán (thành viên lưu ký) trong quan hệ với khách hàng và Tổng công ty lưu ký và bù trừ chứng khoán Việt Nam (VSDC):\nI. Cập nhật hằng ngày thông tin mở, đóng tài khoản lưu ký chứng khoán của khách hàng cho VSDC\nII. Nếu không có thỏa thuận về thời hạn, gửi sao kê tài khoản lưu ký cho khách hàng sau 05 ngày làm việc kể từ ngày khách hàng yêu cầu\nIII. Đối chiếu số dư tài khoản lưu ký của từng khách hàng với số liệu sở hữu chứng khoán của khách hàng do VSDC cung cấp\nIV. Khách hàng phát hiện sai sót về thông tin tài khoản lưu ký chỉ cần thông báo cho công ty trong kỳ đối chiếu cuối năm\nCác nhận định đúng là:",
   "o": [
    "I và III",
    "I, II và III",
@@ -813,10 +813,10 @@
    "I, III và IV"
   ],
   "a": 0,
-  "e": "Điểm đ khoản 1 Điều 18: thành viên lưu ký cập nhật hằng ngày thông tin mở, đóng tài khoản lưu ký của khách hàng cho VSDC (I) và đối chiếu số dư tài khoản lưu ký của từng khách hàng với số liệu sở hữu do VSDC cung cấp (III). II sai: khoản 2 Điều 18, nếu không có thỏa thuận thì gửi sao kê sau 01 ngày làm việc kể từ ngày khách hàng yêu cầu. IV sai: khoản 3 Điều 18, khách hàng có nghĩa vụ thông báo ngay cho thành viên lưu ký khi có thay đổi hay sai sót về thông tin tài khoản lưu ký. Chứng khoán lưu ký của khách hàng là tài sản của khách hàng, được quản lý tách biệt với tài sản của thành viên lưu ký (điểm a, b khoản 1 Điều 18).",
-  "basis": "Điểm a, b, đ khoản 1, khoản 2, khoản 3 Điều 18 Thông tư 119/2020/TT-BTC (VBHN 45/VBHN-BTC/2025)",
-  "quote": "Theo yêu cầu của khách hàng, thành viên lưu ký phải gửi cho từng khách hàng bản sao kê tài khoản lưu ký chứng khoán trong thời hạn đã thỏa thuận với khách hàng; trường hợp không có thỏa thuận về thời hạn, thành viên lưu ký phải gửi cho khách hàng bản sao kê tài khoản lưu ký chứng khoán sau 01 ngày làm việc kể từ ngày khách hàng yêu cầu.",
-  "src": "TT_119_2020_TT-BTC_hop_nhat_VBHN_45_VBHN-BTC_2025.txt",
+  "e": "Điểm e khoản 1 Điều 15: thành viên lưu ký cập nhật hằng ngày thông tin mở, đóng tài khoản lưu ký của khách hàng cho VSDC (I) và đối chiếu số dư tài khoản lưu ký của từng khách hàng với số liệu sở hữu do VSDC cung cấp (III). II sai: khoản 2 Điều 15, nếu không có thỏa thuận thì gửi sao kê sau 01 ngày làm việc kể từ ngày khách hàng yêu cầu. IV sai: khoản 3 Điều 15, khách hàng có nghĩa vụ thông báo ngay cho thành viên lưu ký khi có thay đổi hay sai sót về thông tin tài khoản lưu ký. Chứng khoán lưu ký của khách hàng là tài sản của khách hàng, được quản lý tách biệt với tài sản của thành viên lưu ký (điểm a, b khoản 1 Điều 15).",
+  "basis": "Điểm a, b, e khoản 1, khoản 2, khoản 3 Điều 15 Thông tư 145/2026/TT-BTC (hiệu lực 16/11/2026, thay thế Thông tư 119/2020/TT-BTC)",
+  "quote": "trường hợp không có thỏa thuận về thời hạn, thành viên lưu ký phải gửi cho khách hàng bản sao kê tài khoản lưu ký chứng khoán sau 01 ngày làm việc kể từ ngày khách hàng yêu cầu.",
+  "src": "TT_145_2026_TT-BTC.txt",
   "as_of": "2026-11"
  },
  {
