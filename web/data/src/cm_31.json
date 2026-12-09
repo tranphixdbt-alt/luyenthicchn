@@ -1,0 +1,302 @@
+[
+  {
+    "id": "C31-001",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Theo lý thuyết Dow, giai đoạn tích lũy (accumulation), khi nhà đầu tư am hiểu mua vào dồn dập trong lúc đa số còn bi quan, thường xuất hiện vào thời điểm nào?",
+    "o": [
+      "Đầu xu thế giảm, khi tin xấu bắt đầu lan rộng",
+      "Giữa xu thế tăng, khi giá vừa vượt đỉnh cũ",
+      "Cuối xu thế giảm, trước khi xu thế tăng mới hình thành",
+      "Cuối xu thế tăng, khi công chúng đổ xô mua theo"
+    ],
+    "a": 2,
+    "e": "Giai đoạn tích lũy nằm ở cuối thị trường giá xuống: giá đã thấp, người am hiểu gom hàng, mở đầu cho xu thế tăng mới. Mua dồn dập ở cuối xu thế tăng là giai đoạn phân phối (người am hiểu bán ra), không phải tích lũy.",
+    "basis": "Lý thuyết Dow: ba giai đoạn của thị trường giá lên; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C31-002",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Cổ phiếu HPG đang giao dịch phía trên đường trung bình động MA30. Sau đó giá giảm và đóng cửa xuống dưới đường MA30 (giá cắt xuyên đường MA30 từ trên xuống). Theo phân tích kỹ thuật truyền thống, nhà đầu tư nên:",
+    "o": [
+      "Bán, vì giá đã rơi xuống dưới đường trung bình và xu thế giảm đang hình thành",
+      "Mua, vì giá thấp hơn mức bình quân 30 phiên nên đang rẻ",
+      "Mua thêm, vì đường trung bình động vẫn đang đi lên",
+      "Giữ nguyên, vì một lần cắt nhau chưa mang ý nghĩa gì"
+    ],
+    "a": 0,
+    "e": "Giá cắt xuống dưới đường trung bình động là tín hiệu bán: xu thế tăng đã suy yếu và xu thế giảm đang hình thành. Ngược lại, giá cắt lên trên đường trung bình động là tín hiệu mua. Giá thấp hơn mức bình quân 30 phiên không có nghĩa là rẻ, và một lần cắt xuyên đường trung bình đã là tín hiệu cần xử lý chứ không phải vô nghĩa.",
+    "basis": "Quy tắc giao cắt giữa đường giá và đường trung bình động; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C31-003",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Dấu hiệu nào sau đây phù hợp để xác nhận cổ phiếu đang trong xu thế giảm?",
+    "o": [
+      "Chỉ báo RSI xuống mức âm vì giá liên tục giảm",
+      "Chỉ báo động lượng (Momentum) mang giá trị âm, tức giá hiện tại thấp hơn giá n phiên trước",
+      "Chỉ số dòng tiền MFI rơi xuống mức âm vì dòng tiền rút ra",
+      "Khối lượng giao dịch giảm trong đúng một phiên gần nhất"
+    ],
+    "a": 1,
+    "e": "Momentum = giá hiện tại − giá n phiên trước, âm nghĩa là giá đang thấp hơn trước, xác nhận đà giảm. RSI và MFI chỉ dao động trong khoảng 0–100 nên không thể âm; khối lượng giảm một phiên chưa đủ kết luận xu thế. Momentum > 0 là tín hiệu mua, < 0 là tín hiệu bán.",
+    "basis": "Chỉ báo động lượng; giới hạn 0–100 của RSI và MFI; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C31-004",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Giá cổ phiếu đang trong xu thế tăng, sau đó hình thành mô hình củng cố dạng hình cờ (flag) trong vài phiên. Sau khi mô hình này hoàn tất, giá thường:",
+    "o": [
+      "Đảo chiều ngay sang xu thế giảm",
+      "Đi ngang kéo dài và không còn xu thế rõ ràng",
+      "Giảm về điểm bắt đầu của xu thế tăng trước đó",
+      "Tiếp tục xu thế tăng trước đó sau giai đoạn tạm nghỉ"
+    ],
+    "a": 3,
+    "e": "Hình cờ, tam giác, chữ nhật là mô hình củng cố (tiếp diễn): thị trường tạm nghỉ rồi giá thường đi tiếp theo xu thế trước đó. Mô hình đảo chiều mới báo hiệu xu thế đổi hướng.",
+    "basis": "Mô hình tiếp diễn (củng cố) trong phân tích kỹ thuật; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C31-006",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Biểu đồ thanh (bar chart) trong đó mỗi thanh đại diện cho toàn bộ giao dịch của một tháng thường phù hợp nhất để nhận diện:",
+    "o": [
+      "Xu thế dài hạn của giá, kéo dài nhiều năm",
+      "Biến động giá trong từng phiên giao dịch",
+      "Tín hiệu mua bán ngắn hạn trong vài ngày",
+      "Khoảng trống giá (gap) giữa hai phiên liên tiếp"
+    ],
+    "a": 0,
+    "e": "Mỗi thanh gom cả tháng nên chi tiết trong tháng bị lược bỏ, chỉ còn bức tranh dài hạn. Muốn xác định xu thế ngắn hạn hoặc tín hiệu ngắn hạn phải dùng biểu đồ ngày hoặc ngắn hơn.",
+    "basis": "Các loại biểu đồ giá và khung thời gian; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C31-007",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 1,
+    "q": "Khi tính chỉ báo sức mạnh tương đối RSI trên biểu đồ ngày, số phiên chuẩn do J. Welles Wilder đề xuất là:",
+    "o": [
+      "9 phiên",
+      "12 phiên",
+      "14 phiên",
+      "26 phiên"
+    ],
+    "a": 2,
+    "e": "Wilder đề xuất chu kỳ 14 (14 ngày trên biểu đồ ngày, 14 tuần trên biểu đồ tuần). Các số 9, 12, 26 là các tham số quen thuộc của MACD, không phải của RSI.",
+    "basis": "Chỉ báo RSI của Wilder; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C31-010",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 1,
+    "q": "Mức hỗ trợ là vùng giá mà lực mua đủ mạnh để chặn đà giảm. Theo phân tích kỹ thuật, khi giá giảm về chạm mức hỗ trợ, nhà đầu tư thường cân nhắc:",
+    "o": [
+      "Bán ra, vì đà giảm chắc chắn sẽ tiếp diễn",
+      "Bán ngay toàn bộ để cắt lỗ trước khi giá thủng hỗ trợ",
+      "Không làm gì cho tới khi giá chạm mức kháng cự kế tiếp",
+      "Mua vào, kỳ vọng giá bật lên từ vùng hỗ trợ"
+    ],
+    "a": 3,
+    "e": "Vùng hỗ trợ là nơi cầu xuất hiện, giá thường bật lên nên được xem là điểm cân nhắc mua; ngược lại, vùng kháng cự là điểm cân nhắc bán. Nếu giá thủng hỗ trợ với khối lượng lớn thì tín hiệu đổi chiều thành bán.",
+    "basis": "Khái niệm hỗ trợ và kháng cự; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C31-011",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Quản lý danh mục đầu tư",
+    "level": 1,
+    "q": "Quy trình tạo lập danh mục đầu tư gồm các bước theo thứ tự nào?",
+    "o": [
+      "Phân bổ tài sản, rồi chọn chứng khoán cụ thể, cuối cùng chọn thời điểm giao dịch",
+      "Chọn chứng khoán cụ thể, rồi phân bổ tài sản, cuối cùng chọn thời điểm giao dịch",
+      "Chọn thời điểm giao dịch, rồi chọn chứng khoán, cuối cùng phân bổ tài sản",
+      "Phân bổ tài sản, rồi chọn thời điểm giao dịch, cuối cùng chọn chứng khoán cụ thể"
+    ],
+    "a": 0,
+    "e": "Trước hết quyết định tỷ trọng giữa các lớp tài sản (cổ phiếu, trái phiếu, tiền mặt), sau đó chọn chứng khoán trong từng lớp, cuối cùng mới chọn thời điểm mua bán.",
+    "basis": "Quy trình tạo lập danh mục; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C31-014",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Quản lý danh mục đầu tư",
+    "level": 3,
+    "q": "Một quỹ dự kiến phân bổ vốn: (a) cổ phiếu niêm yết 25%, độ lệch chuẩn 10%; (b) cổ phiếu chưa niêm yết 15%, độ lệch chuẩn 14%; (c) trái phiếu Chính phủ 50%, coi là phi rủi ro; (d) đầu tư khác 10%, độ lệch chuẩn 20%. Hiệp phương sai (đơn vị %²): Cov(a,b) = 84; Cov(a,d) = −90; Cov(b,d) = −120; mọi cặp có (c) bằng 0. Độ lệch chuẩn của danh mục xấp xỉ:",
+    "o": [
+      "3,83%",
+      "3,59%",
+      "4,06%",
+      "3,71%"
+    ],
+    "a": 1,
+    "e": "Phương sai các thành phần: 0,25² × 100 + 0,15² × 196 + 0,10² × 400 = 6,25 + 4,41 + 4,00 = 14,66. Phần hiệp phương sai: 2 × (0,25 × 0,15 × 84 − 0,25 × 0,10 × 90 − 0,15 × 0,10 × 120) = 2 × (3,15 − 2,25 − 1,80) = −1,80. σ² = 12,86 (%²), σ ≈ 3,59%. Bỏ qua hiệp phương sai cho 3,83%; đổi dấu phần hiệp phương sai cho 4,06%; quên nhân 2 cho 3,71%.",
+    "basis": "Phương sai danh mục nhiều tài sản; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C31-016",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Quản lý danh mục đầu tư",
+    "level": 1,
+    "q": "Tiến trình đầu tư gồm hai nhiệm vụ chính nào?",
+    "o": [
+      "Huy động vốn từ khách hàng, rồi chia đều vốn cho mọi chứng khoán đang niêm yết trên sở",
+      "Phân tích thị trường và chứng khoán để ước tính rủi ro và lợi nhuận mong đợi, rồi xây dựng danh mục đầu tư tối ưu",
+      "Dự báo kinh tế vĩ mô, rồi chọn thời điểm giao dịch chỉ dựa trên tín hiệu kỹ thuật",
+      "Chọn công ty chứng khoán, rồi mở tài khoản và ký quỹ để giao dịch bằng vốn vay"
+    ],
+    "a": 1,
+    "e": "Thứ nhất, phân tích thị trường và các chứng khoán có thể đầu tư để đánh giá rủi ro, lợi nhuận mong đợi; thứ hai, chọn lựa và thiết lập danh mục tối ưu từ các chứng khoán đó.",
+    "basis": "Tiến trình đầu tư; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C31-017",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Quản lý danh mục đầu tư",
+    "level": 2,
+    "q": "Danh mục cổ phiếu quản lý theo phương pháp thụ động được xây dựng theo nguyên tắc nào?",
+    "o": [
+      "Tập trung vào số ít cổ phiếu có P/E thấp nhất và thay đổi liên tục theo tin tức",
+      "Chọn các cổ phiếu có β cao nhất để vượt lợi suất của thị trường",
+      "Mô phỏng danh mục thị trường: rủi ro tương đương thị trường (β xấp xỉ 1) và đa dạng hóa tối đa",
+      "Chỉ nắm giữ trái phiếu Chính phủ để loại bỏ hoàn toàn rủi ro hệ thống"
+    ],
+    "a": 2,
+    "e": "Quản lý thụ động không cố đánh bại thị trường mà bám sát danh mục thị trường, nên có β gần 1 và đa dạng hóa tối đa; số lượng cổ phiếu phụ thuộc quy mô vốn, chi phí giao dịch và yêu cầu khách hàng.",
+    "basis": "Quản lý danh mục thụ động và chủ động; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C31-018",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Quản lý danh mục đầu tư",
+    "level": 2,
+    "q": "Danh mục cổ phiếu tối ưu của một nhà đầu tư cụ thể được xác định tại:",
+    "o": [
+      "Điểm có độ lệch chuẩn nhỏ nhất trên đường biên hiệu quả, áp dụng cho mọi nhà đầu tư",
+      "Tiếp điểm giữa đường biên hiệu quả Markowitz và đường bàng quan của nhà đầu tư đó",
+      "Điểm có lợi suất kỳ vọng cao nhất trên đường biên hiệu quả",
+      "Giao điểm của đường SML với trục tung tại lãi suất phi rủi ro"
+    ],
+    "a": 1,
+    "e": "Đường biên hiệu quả cho biết các danh mục tốt nhất theo cặp lợi suất – rủi ro; đường bàng quan thể hiện sở thích (mức ngại rủi ro) của từng người. Danh mục tối ưu là điểm hai đường tiếp xúc, nên khác nhau giữa các nhà đầu tư.",
+    "basis": "Đường biên hiệu quả Markowitz và đường bàng quan; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C31-019",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Chứng khoán phái sinh",
+    "level": 1,
+    "q": "Người mua quyền chọn bán (put) thường là người dự đoán giá của tài sản cơ sở sẽ:",
+    "o": [
+      "Giảm xuống dưới giá thực hiện",
+      "Tăng cao hơn giá thực hiện",
+      "Đi ngang quanh giá thực hiện",
+      "Biến động cùng chiều với thị trường chung"
+    ],
+    "a": 0,
+    "e": "Quyền chọn bán cho phép bán tài sản ở giá thực hiện; người mua có lãi khi giá tài sản cơ sở giảm xuống dưới giá thực hiện (trừ phí), nên đây là vị thế của người dự đoán giá giảm.",
+    "basis": "Quyền chọn bán; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C31-020",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Chứng khoán phái sinh",
+    "level": 3,
+    "q": "Nhà đầu tư mua quyền chọn mua cổ phiếu có giá thực hiện 80.000 đồng, phí 5.000 đồng/cổ phiếu, quy mô 100 cổ phiếu; giá cổ phiếu khi mua là 78.000 đồng, khi đáo hạn là 83.000 đồng. Giá trị quyền chọn mang lại khi đáo hạn (mỗi cổ phiếu) và quyết định đúng là:",
+    "o": [
+      "3.000 đồng; không thực hiện vì giá trị nội tại thấp hơn phí quyền chọn",
+      "−2.000 đồng; không thực hiện vì đang lỗ",
+      "3.000 đồng; nên thực hiện quyền, lỗ ròng 200.000 đồng thay vì mất cả 500.000 đồng tiền phí",
+      "0 đồng; không thực hiện vì giá cổ phiếu khi mua thấp hơn giá thực hiện"
+    ],
+    "a": 2,
+    "e": "Giá trị nội tại = 83.000 − 80.000 = 3.000 đồng > 0 nên thực hiện quyền. Lỗ ròng = (3.000 − 5.000) × 100 = −200.000 đồng, nhỏ hơn mức mất toàn bộ phí là 5.000 × 100 = 500.000 đồng (phí đã chi, không lấy lại được). Không thực hiện chỉ vì đang lỗ ròng là sai, vì khi không thực hiện thì mất trọn 500.000 đồng.",
+    "basis": "Quyết định thực hiện quyền chọn: phí quyền chọn là chi phí chìm; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C31-021",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Chứng khoán phái sinh",
+    "level": 3,
+    "q": "Quyền chọn bán cổ phiếu XYZ có giá thực hiện 55 USD đang giao dịch ở mức 3,8 USD; giá cổ phiếu XYZ hiện là 52 USD. Giá trị nội tại và giá trị thời gian của quyền chọn lần lượt là:",
+    "o": [
+      "3,0 USD và 0,8 USD",
+      "0 USD và 3,8 USD",
+      "−3,0 USD và 6,8 USD",
+      "0,8 USD và 3,0 USD"
+    ],
+    "a": 0,
+    "e": "Giá trị nội tại của quyền chọn bán = max(giá thực hiện − giá cổ phiếu; 0) = 55 − 52 = 3,0 USD. Giá trị thời gian = giá quyền chọn − giá trị nội tại = 3,8 − 3,0 = 0,8 USD.",
+    "basis": "Giá trị nội tại và giá trị thời gian của quyền chọn; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "C35-002",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 2,
+    "q": "Công ty cổ phần có 8 triệu cổ phiếu đang lưu hành, quyết định phát hành thêm 2 triệu cổ phiếu mới chỉ dành cho cổ đông hiện hữu thông qua quyền mua; mỗi cổ phiếu đang nắm giữ đi kèm một quyền mua. Để mua được 1 cổ phiếu mới, mỗi cổ đông cần có bao nhiêu quyền mua?",
+    "o": [
+      "0,25 quyền",
+      "4 quyền",
+      "5 quyền",
+      "8 quyền"
+    ],
+    "a": 1,
+    "e": "Tỷ lệ thực hiện quyền = số cổ phiếu đang lưu hành / số cổ phiếu phát hành thêm = 8 triệu / 2 triệu = 4. Vậy cần 4 quyền mua để mua 1 cổ phiếu mới. Con số 0,25 là tỷ lệ đảo ngược, 5 là tổng số cổ phiếu sau phát hành chia cho phần phát hành thêm (10/2) là cách tính nhầm.",
+    "basis": "Quyền mua cổ phần và tỷ lệ thực hiện quyền; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C35-004",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá trái phiếu",
+    "level": 3,
+    "q": "Hai trái phiếu cùng mệnh giá, cùng kỳ hạn, cùng độ tín nhiệm và đều đang bán đúng bằng mệnh giá, lãi suất coupon danh nghĩa 8%/năm. Trái phiếu thứ nhất trả 8% một lần vào cuối mỗi năm; trái phiếu thứ hai trả 2% vào cuối mỗi quý. Giả sử tiền lãi được tái đầu tư cùng lợi suất, lợi suất hiệu dụng năm của trái phiếu thứ hai là:",
+    "o": [
+      "8,24%/năm, cao hơn trái phiếu thứ nhất",
+      "8,00%/năm, bằng trái phiếu thứ nhất",
+      "8,16%/năm, cao hơn trái phiếu thứ nhất",
+      "7,76%/năm, thấp hơn trái phiếu thứ nhất"
+    ],
+    "a": 0,
+    "e": "Lãi 2% mỗi quý, ghép lãi 4 lần trong năm: (1 + 0,02)^4 − 1 = 8,243%, lớn hơn 8% vì nhà đầu tư nhận tiền sớm hơn và tái đầu tư được. Con số 8,16% là cách tính nhầm theo ghép lãi nửa năm (1,04² − 1).",
+    "basis": "Lãi suất hiệu dụng và tần suất trả lãi; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C35-005",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 3,
+    "q": "Lấy năm 2025 làm năm gốc. GDP danh nghĩa năm 2025 là 2.400 nghìn tỷ đồng; năm 2026 là 2.394 nghìn tỷ đồng, trong khi mức giá chung (chỉ số giảm phát GDP) năm 2026 giảm 5% so với năm 2025. GDP thực tế năm 2026 và tốc độ tăng trưởng thực tế là:",
+    "o": [
+      "2.520 nghìn tỷ đồng; tăng 5,0%",
+      "2.274,3 nghìn tỷ đồng; giảm 5,2%",
+      "2.394 nghìn tỷ đồng; không đổi",
+      "2.513,7 nghìn tỷ đồng; tăng 4,7%"
+    ],
+    "a": 0,
+    "e": "Chỉ số giá 2026 = 100% − 5% = 95% so với năm gốc. GDP thực = GDP danh nghĩa / chỉ số giá = 2.394 / 0,95 = 2.520 nghìn tỷ đồng. Tăng trưởng thực = 2.520 / 2.400 − 1 = 5,0%. Nhân với 0,95 hoặc nhân với 1,05 đều là dùng sai chiều của chỉ số giá.",
+    "basis": "GDP thực, GDP danh nghĩa và chỉ số điều chỉnh GDP; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C35-006",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 1,
+    "q": "Phát biểu nào sau đây về chỉ số điều chỉnh GDP (chỉ số giảm phát GDP) là KHÔNG đúng?",
+    "o": [
+      "Được tính bằng GDP danh nghĩa trừ đi GDP thực tế",
+      "Bằng GDP danh nghĩa chia cho GDP thực tế rồi nhân 100",
+      "Phản ánh mức giá hiện hành so với mức giá của năm cơ sở",
+      "Đo mức giá trung bình của toàn bộ hàng hóa, dịch vụ trong GDP"
+    ],
+    "a": 0,
+    "e": "Chỉ số điều chỉnh GDP = (GDP danh nghĩa / GDP thực tế) × 100, là tỷ số chứ không phải hiệu số. Nó phản ánh mức giá chung của mọi hàng hóa, dịch vụ cấu thành GDP so với năm cơ sở; phát biểu dùng phép trừ là sai.",
+    "basis": "Chỉ số điều chỉnh GDP; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C35-007",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 3,
+    "q": "Công ty vừa trả cổ tức 3,85 USD/cổ phiếu, cổ tức dự kiến tăng đều 7%/năm mãi mãi, mức sinh lời yêu cầu của nhà đầu tư là 14,5%/năm. Giá hợp lý của cổ phiếu tại thời điểm cách hiện tại 3 năm là:",
+    "o": [
+      "67,29 USD",
+      "54,93 USD",
+      "62,88 USD",
+      "72,00 USD"
+    ],
+    "a": 0,
+    "e": "Giá tại cuối năm thứ 3 bằng cổ tức năm thứ 4 chia (r − g). Cổ tức năm 4 = 3,85 × 1,07^4 = 5,047 USD; giá = 5,047 / (0,145 − 0,07) = 67,29 USD. Số 54,93 là giá hiện tại; 62,88 dùng nhầm cổ tức năm thứ 3; 72,00 dùng nhầm cổ tức năm thứ 5.",
+    "basis": "Mô hình Gordon, giá tại thời điểm tương lai; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C35-008",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 3,
+    "q": "Công ty có EPS 8 USD, chi trả cổ tức 50% EPS. Năm tới EPS dự kiến 9 USD với cùng tỷ lệ chi trả (cổ tức nhận vào cuối năm tới), và nhà đầu tư kỳ vọng bán được cổ phiếu giá 96 USD vào cuối năm tới. Mức sinh lời yêu cầu 15%/năm. Giá tối đa nhà đầu tư chấp nhận trả hôm nay là:",
+    "o": [
+      "87,39 USD",
+      "86,96 USD",
+      "75,99 USD",
+      "100,50 USD"
+    ],
+    "a": 0,
+    "e": "Cổ tức năm tới = 50% × 9 = 4,5 USD. Giá hôm nay = (cổ tức + giá bán) / (1 + r) = (4,5 + 96) / 1,15 = 87,39 USD. Dùng EPS hiện tại 8 USD (cổ tức 4) cho 86,96; chiết khấu hai lần cho 75,99; cộng không chiết khấu cho 100,50.",
+    "basis": "Định giá cổ phiếu nắm giữ một kỳ; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C35-009",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 2,
+    "q": "Theo mô hình CAPM, yếu tố nào sau đây KHÔNG xuất hiện trực tiếp trong công thức xác định mức sinh lời yêu cầu của một cổ phiếu?",
+    "o": [
+      "Tỷ suất sinh lời trên tổng tài sản (ROA) của công ty",
+      "Hệ số beta của cổ phiếu",
+      "Lãi suất phi rủi ro",
+      "Mức bù rủi ro thị trường"
+    ],
+    "a": 0,
+    "e": "CAPM: lợi suất yêu cầu = lãi suất phi rủi ro + beta × mức bù rủi ro thị trường (E(Rm) − Rf). Công thức không chứa chỉ tiêu kế toán như ROA của công ty; rủi ro của cổ phiếu được thể hiện qua beta.",
+    "basis": "Mô hình CAPM; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  }
+]

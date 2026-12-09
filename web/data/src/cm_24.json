@@ -1,0 +1,682 @@
+[
+ {
+  "id": "C24-001",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+  "level": 1,
+  "q": "Theo phương pháp chi tiêu, tổng sản phẩm quốc nội (GDP) của một nền kinh tế được cộng từ các khoản nào?",
+  "o": [
+   "Tiêu dùng của hộ gia đình, chi tiêu của chính phủ, đầu tư và thu nhập ròng từ nhân tố nước ngoài",
+   "Tiêu dùng của hộ gia đình, đầu tư, xuất khẩu ròng và thu nhập nhân tố trả cho nước ngoài",
+   "Tiêu dùng của hộ gia đình, chi tiêu của chính phủ, đầu tư (tích lũy tài sản) và xuất khẩu ròng",
+   "Chi tiêu của chính phủ, đầu tư, xuất khẩu ròng và thu nhập nhân tố nhận từ nước ngoài"
+  ],
+  "a": 2,
+  "e": "GDP = C + G + I + (X − M): tiêu dùng hộ gia đình, chi tiêu chính phủ, đầu tư (tích lũy tài sản) và xuất khẩu ròng. Thu nhập nhân tố nhận từ hoặc trả ra nước ngoài là phần chênh giữa GNI và GDP, không nằm trong GDP.",
+  "basis": "Cấu thành GDP theo phương pháp chi tiêu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C24-002",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+  "level": 2,
+  "q": "Nhận định nào sau đây đúng về vai trò của thị trường chứng khoán trong các cuộc khủng hoảng tài chính – tiền tệ?",
+  "o": [
+   "Thị trường chứng khoán hoàn toàn không bị tác động và không lan truyền gì khi khủng hoảng xảy ra",
+   "Thị trường chứng khoán không phải nguyên nhân phát sinh khủng hoảng, nhưng có thể làm khủng hoảng trầm trọng thêm khi đã xảy ra",
+   "Thị trường chứng khoán là nguyên nhân gốc, vì mọi cuộc khủng hoảng đều bắt đầu từ sự sụp đổ của thị trường này",
+   "Thị trường chứng khoán là kênh duy nhất truyền khủng hoảng sang khu vực ngân hàng và doanh nghiệp"
+  ],
+  "a": 1,
+  "e": "Theo giáo trình, thị trường chứng khoán không phải là nguyên nhân phát sinh khủng hoảng tài chính – tiền tệ; khi khủng hoảng đã xảy ra, biến động mạnh của thị trường này làm cuộc khủng hoảng sâu và lan rộng hơn.",
+  "basis": "Quan hệ giữa thị trường chứng khoán và khủng hoảng tài chính – tiền tệ; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C24-003",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá cổ phiếu",
+  "level": 2,
+  "q": "Với các yếu tố khác không đổi, theo mô hình chiết khấu cổ tức tăng trưởng đều (Gordon), thay đổi nào sau đây KHÔNG làm giá trị cổ phiếu giảm?",
+  "o": [
+   "Tỷ suất sinh lời mà nhà đầu tư yêu cầu tăng lên so với trước",
+   "Cổ tức dự kiến của năm tới giảm đi so với dự báo trước đó",
+   "Tốc độ tăng trưởng cổ tức kỳ vọng giảm xuống mức thấp hơn trước",
+   "Tốc độ tăng trưởng cổ tức kỳ vọng tăng nhưng vẫn thấp hơn tỷ suất sinh lời yêu cầu"
+  ],
+  "a": 3,
+  "e": "P0 = D1/(r − g). D1 giảm làm tử số nhỏ lại; r tăng hoặc g giảm làm mẫu số (r − g) lớn lên, đều làm giá giảm. Khi g tăng (vẫn nhỏ hơn r), mẫu số nhỏ lại nên giá tăng.",
+  "basis": "Mô hình Gordon P0 = D1/(r − g); giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C24-004",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá cổ phiếu",
+  "level": 3,
+  "q": "Số liệu ước tính của một ngành: tỷ lệ chi trả cổ tức 30% trên EPS; tỷ suất lợi nhuận ròng trên doanh thu 10%; vòng quay tài sản (doanh thu/tài sản) 0,9 lần; tài sản/vốn chủ sở hữu 1,8 lần. Tốc độ tăng trưởng của ngành theo g = ROE × tỷ lệ lợi nhuận giữ lại là (làm tròn 2 chữ số thập phân):",
+  "o": [
+   "6,30%",
+   "4,86%",
+   "16,20%",
+   "11,34%"
+  ],
+  "a": 3,
+  "e": "ROE = 10% × 0,9 × 1,8 = 16,2%; tỷ lệ giữ lại = 1 − 30% = 70%; g = 16,2% × 70% = 11,34%. 16,20% là quên nhân tỷ lệ giữ lại; 4,86% là nhân nhầm với tỷ lệ chi trả cổ tức; 6,30% là dùng ROA thay ROE.",
+  "basis": "g = ROE × b và phân tích DuPont; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C24-005",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích kỹ thuật",
+  "level": 2,
+  "q": "Theo phân tích kỹ thuật, khi xu thế tăng kết thúc và giá đảo chiều tại đỉnh thì điều đó phản ánh:",
+  "o": [
+   "Lực mua (cầu) tiếp tục lấn át lực bán (cung)",
+   "Lực bán (cung) bắt đầu lấn át lực mua (cầu)",
+   "Khối lượng giao dịch giảm xuống mức thấp nhất trong năm",
+   "Cung và cầu cân bằng, giá chỉ đi ngang trong biên độ hẹp"
+  ],
+  "a": 1,
+  "e": "Giá tăng khi cầu mạnh hơn cung; đảo chiều tại đỉnh xảy ra khi cung bắt đầu vượt cầu, ngược lại cầu vượt cung tạo nên đáy của thị trường.",
+  "basis": "Quan hệ cung – cầu và đảo chiều xu thế; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C24-007",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích kỹ thuật",
+  "level": 2,
+  "q": "Phát biểu nào sau đây về phân tích kỹ thuật là ĐÚNG?",
+  "o": [
+   "Mức hỗ trợ khi bị phá vỡ sẽ không bao giờ trở thành mức kháng cự",
+   "Tín hiệu từ hình mẫu giá luôn chính xác nên không cần xác nhận thêm",
+   "Đảo chiều tại đáy xảy ra khi cung vượt quá cầu",
+   "Giá nằm trên đường trung bình trượt thường được xem là dấu hiệu của xu thế tăng"
+  ],
+  "a": 3,
+  "e": "Giá nằm trên đường trung bình trượt thường được coi là xu thế tăng. Hình mẫu giá chỉ là tín hiệu có xác suất, cần xác nhận (ví dụ bằng khối lượng); hỗ trợ bị phá vỡ có thể trở thành kháng cự; đáy hình thành khi cầu vượt cung.",
+  "basis": "Trung bình trượt, hỗ trợ – kháng cự, hình mẫu giá; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C24-008",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Chứng khoán phái sinh",
+  "level": 3,
+  "q": "Nhà đầu tư mua quyền chọn bán 100 cổ phiếu XYZ, giá thực hiện 60 USD/cp, phí quyền chọn 2,5 USD/cp. Tại ngày đáo hạn, giá cổ phiếu XYZ là 52 USD/cp. Bỏ qua thuế và phí giao dịch, kết quả của nhà đầu tư là:",
+  "o": [
+   "Lỗ 250 USD",
+   "Lãi 550 USD",
+   "Lãi 800 USD",
+   "Lãi 1.050 USD"
+  ],
+  "a": 1,
+  "e": "Giá thị trường 52 < giá thực hiện 60 nên thực hiện quyền bán: lãi (60 − 52) × 100 = 800 USD; trừ phí 2,5 × 100 = 250 USD, lãi ròng 550 USD. 800 là quên phí; 1.050 là cộng nhầm phí; lỗ 250 là coi như không thực hiện quyền.",
+  "basis": "Kết quả mua quyền chọn bán khi đáo hạn; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C24-009",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá cổ phiếu",
+  "level": 1,
+  "q": "Công ty cổ phần Z được thành lập với vốn điều lệ 72 tỷ đồng, đăng ký phát hành 7.200.000 cổ phần. Mệnh giá của mỗi cổ phần là:",
+  "o": [
+   "10.000 đồng",
+   "72.000 đồng",
+   "1.000 đồng",
+   "100.000 đồng"
+  ],
+  "a": 0,
+  "e": "Mệnh giá cổ phần mới phát hành = Vốn điều lệ/Số cổ phần = 72.000.000.000/7.200.000 = 10.000 đồng.",
+  "basis": "Mệnh giá cổ phần = vốn điều lệ/số cổ phần phát hành; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C24-010",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá cổ phiếu",
+  "level": 3,
+  "q": "Công ty có 5 triệu cổ phiếu mệnh giá 10.000 đồng. Trong năm công ty phát hành thêm 1 triệu cổ phiếu mệnh giá 10.000 đồng với giá bán 20.000 đồng/cp; quỹ tích lũy dùng cho đầu tư còn lại cuối năm là 20 tỷ đồng. Giá trị sổ sách (thư giá) mỗi cổ phiếu cuối năm là:",
+  "o": [
+   "18.000 đồng",
+   "13.333 đồng",
+   "15.000 đồng",
+   "11.667 đồng"
+  ],
+  "a": 2,
+  "e": "Vốn điều lệ = 6 triệu × 10.000 = 60 tỷ; thặng dư vốn = 1 triệu × (20.000 − 10.000) = 10 tỷ; quỹ tích lũy 20 tỷ. Vốn cổ phần = 90 tỷ; thư giá = 90 tỷ/6 triệu = 15.000 đồng. 13.333 bỏ thặng dư vốn; 11.667 bỏ quỹ tích lũy; 18.000 chia cho số cổ phiếu cũ.",
+  "basis": "Thư giá = vốn cổ phần/số cổ phiếu lưu hành; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C24-011",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá cổ phiếu",
+  "level": 3,
+  "q": "Công ty không trả cổ tức; EPS hiện tại 2 USD và tăng 15%/năm trong 4 năm đầu. Từ năm thứ 5, công ty chi trả 40% lợi nhuận làm cổ tức và tăng trưởng ổn định 6%/năm. Tỷ suất sinh lời yêu cầu 11%/năm. Giá cổ phiếu hiện nay là (làm tròn 2 chữ số thập phân):",
+  "o": [
+   "17,60 USD",
+   "18,43 USD",
+   "29,66 USD",
+   "19,54 USD"
+  ],
+  "a": 3,
+  "e": "EPS4 = 2 × 1,15⁴ = 3,4980; EPS5 = EPS4 × 1,06 = 3,7079; D5 = 40% × EPS5 = 1,4832; P4 = D5/(11% − 6%) = 29,66; P0 = P4/1,11⁴ ≈ 19,54 USD. Sai thường gặp: chiết khấu thêm một năm, dùng cổ tức của năm 4 thay vì năm 5, hoặc quên chiết khấu.",
+  "basis": "Định giá khi chưa trả cổ tức giai đoạn đầu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C24-012",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá cổ phiếu",
+  "level": 3,
+  "q": "Công ty có FCFE năm cơ sở là 11 triệu đồng. FCFE dự kiến tăng 8%/năm trong 5 năm tới; chi phí vốn chủ sở hữu trong giai đoạn này là 15%/năm. Giá trị hiện tại của dòng FCFE trong 5 năm tăng trưởng cao là (làm tròn 2 chữ số thập phân):",
+  "o": [
+   "45,74 triệu đồng",
+   "42,35 triệu đồng",
+   "36,87 triệu đồng",
+   "52,60 triệu đồng"
+  ],
+  "a": 0,
+  "e": "FCFEt = 11 × 1,08^t (t = 1…5), PV = Σ FCFEt/1,15^t ≈ 45,74 triệu đồng. 36,87 là bỏ qua tăng trưởng; 52,60 chiết khấu thiếu một năm; 42,35 dùng FCFE năm cơ sở cho năm 1.",
+  "basis": "Chiết khấu FCFE giai đoạn tăng trưởng cao; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C24-013",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá cổ phiếu",
+  "level": 3,
+  "q": "Năm qua công ty có EBIT 25 triệu đồng, doanh thu 100 triệu đồng, khấu hao 10 triệu đồng, đầu tư vốn cố định 14 triệu đồng, vốn lưu động tăng thêm bằng 5% doanh thu, thuế suất 20% (FCFF năm qua là 11 triệu đồng). EBIT, doanh thu, khấu hao và đầu tư vốn cố định tăng 10%/năm trong 4 năm; sau đó EBIT và doanh thu tăng ổn định 3%/năm, đầu tư vốn cố định bằng khấu hao. WACC là 10% trong 4 năm đầu và 7% sau đó. Giá trị doanh nghiệp là (làm tròn 2 chữ số thập phân):",
+  "o": [
+   "475,42 triệu đồng",
+   "395,14 triệu đồng",
+   "609,51 triệu đồng",
+   "430,25 triệu đồng"
+  ],
+  "a": 3,
+  "e": "PV(FCFF năm 1–4, chiết khấu 10%) = 44,00. Năm 5: FCFF5 = EBIT5 × 0,8 − 5% × Doanh thu5 = 22,62; giá trị cuối kỳ V4 = FCFF5/(7% − 3%) = 565,51; PV(V4) = V4/1,10⁴. Giá trị doanh nghiệp ≈ 430,25 triệu đồng. Sai thường gặp: chiết khấu V4 bằng 7%, quên chiết khấu V4, hoặc chiết khấu thêm một năm.",
+  "basis": "Định giá doanh nghiệp theo FCFF hai giai đoạn; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C24-014",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá cổ phiếu",
+  "level": 3,
+  "q": "Dự báo của công ty (đơn vị tiền tệ): lợi nhuận sau thuế năm 1, 2, 3 lần lượt là 300; 330; 350. Vốn chủ sở hữu đầu kỳ của năm 1, 2, 3 lần lượt là 2.000; 2.100; 2.200. Từ năm 4, lợi nhuận còn lại (RI) tăng ổn định 3%/năm so với năm 3. Chi phí vốn chủ sở hữu 12%/năm. Giá trị hợp lý của vốn chủ sở hữu tại thời điểm đầu năm 1 theo mô hình lợi nhuận còn lại là (làm tròn 2 chữ số thập phân):",
+  "o": [
+   "2.877,52",
+   "2.802,46",
+   "877,52",
+   "2.176,97"
+  ],
+  "a": 0,
+  "e": "RI = LNST − 12% × VCSH đầu kỳ: 60; 78; 86. PV(RI năm 1–3) = 176,97. RI4 = 86 × 1,03 = 88,58; giá trị cuối kỳ = RI4/(12% − 3%) = 984,22, chiết khấu 3 năm = 700,55. Giá trị = 2.000 + 176,97 + 700,55 ≈ 2.877,52. Sai thường gặp: quên cộng giá trị sổ sách ban đầu, chiết khấu giá trị cuối kỳ thêm một năm, hoặc bỏ giá trị cuối kỳ.",
+  "basis": "Mô hình lợi nhuận còn lại nhiều giai đoạn; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C24-015",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá cổ phiếu",
+  "level": 3,
+  "q": "Cổ phần ưu đãi của công ty trả cổ tức cố định 8% trên mệnh giá 10.000 đồng mỗi năm. Tỷ suất sinh lời yêu cầu của cổ đông là 10%/năm. Giá trị của cổ phần ưu đãi là:",
+  "o": [
+   "8.800 đồng",
+   "12.500 đồng",
+   "8.000 đồng",
+   "10.000 đồng"
+  ],
+  "a": 2,
+  "e": "Cổ tức ưu đãi = 8% × 10.000 = 800 đồng/năm, trả vĩnh viễn nên P = 800/10% = 8.000 đồng. 10.000 là lấy mệnh giá; 8.800 là nhân thêm (1 + r); 12.500 là đảo ngược tỷ lệ (1.000/8%).",
+  "basis": "Định giá cổ phần ưu đãi P = Dp/r; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C24-017",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá cổ phiếu",
+  "level": 2,
+  "q": "Cổ phiếu Y có hệ số beta ước lượng bằng hồi quy (β OLS) là 0,7. Theo công thức điều chỉnh beta dài hạn β = β OLS × 2/3 + 1 × 1/3, beta dài hạn của Y là:",
+  "o": [
+   "0,47",
+   "0,85",
+   "0,70",
+   "0,80"
+  ],
+  "a": 3,
+  "e": "β dài hạn = 0,7 × 2/3 + 1/3 = 0,467 + 0,333 = 0,80 (beta điều chỉnh có xu hướng tiến dần về 1). 0,85 là bình quân giản đơn của 0,7 và 1; 0,47 là bỏ phần 1/3; 0,70 là không điều chỉnh.",
+  "basis": "Beta điều chỉnh; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C24-018",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá cổ phiếu",
+  "level": 3,
+  "q": "Doanh nghiệp chưa niêm yết có ba mảng kinh doanh, tỷ trọng theo giá trị: mảng 1 chiếm 50% (beta ngành 0,7), mảng 2 chiếm 30% (beta ngành 1,2), mảng 3 chiếm 20% (beta ngành 1,5). Theo phương pháp bottom-up, beta của doanh nghiệp là:",
+  "o": [
+   "1,50",
+   "1,01",
+   "0,70",
+   "1,13"
+  ],
+  "a": 1,
+  "e": "Beta bottom-up = bình quân gia quyền beta các mảng: 50% × 0,7 + 30% × 1,2 + 20% × 1,5 = 0,35 + 0,36 + 0,30 = 1,01. 1,13 là bình quân giản đơn; 1,50 và 0,70 chỉ lấy một mảng.",
+  "basis": "Beta bottom-up; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C24-019",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá cổ phiếu",
+  "level": 1,
+  "q": "Đặc điểm nào sau đây KHÔNG phải của cổ phiếu phổ thông?",
+  "o": [
+   "Cổ tức không cố định, phụ thuộc kết quả kinh doanh và quyết định chia cổ tức",
+   "Cổ đông chịu rủi ro cao theo rủi ro của công ty cổ phần",
+   "Là chứng khoán vốn, không có thời hạn",
+   "Công ty cam kết hoàn lại vốn gốc cho cổ đông vào một ngày đáo hạn xác định"
+  ],
+  "a": 3,
+  "e": "Cổ phiếu là chứng khoán vốn, không có kỳ hạn và công ty không hoàn vốn gốc vào ngày xác định; cổ tức biến động theo kết quả kinh doanh; cổ đông gánh rủi ro cao theo rủi ro của công ty.",
+  "basis": "Đặc điểm của cổ phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C24-020",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá cổ phiếu",
+  "level": 1,
+  "q": "Khi công ty cổ phần thua lỗ nặng hoặc phá sản, cổ đông phổ thông thường phải chịu trách nhiệm như thế nào?",
+  "o": [
+   "Chỉ chịu rủi ro tối đa bằng vốn đã góp mua cổ phần, không phải dùng tài sản riêng trả nợ thay công ty",
+   "Được rút lại phần vốn đã góp trước khi công ty tiến hành thanh lý tài sản",
+   "Phải trả nợ thay cho công ty bằng toàn bộ tài sản riêng của cá nhân mình",
+   "Phải trả nợ thay theo tỷ lệ giữa số nợ vay và vốn điều lệ của công ty"
+  ],
+  "a": 0,
+  "e": "Cổ đông chịu trách nhiệm hữu hạn trong phạm vi vốn đã góp; vốn góp được coi là góp vĩnh viễn, không được rút lại, và cổ đông không phải dùng tài sản riêng trả nợ thay công ty.",
+  "basis": "Trách nhiệm hữu hạn của cổ đông; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C24-021",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá cổ phiếu",
+  "level": 2,
+  "q": "Giá trị sổ sách (thư giá) trên mỗi cổ phiếu phổ thông thường được tính bằng:",
+  "o": [
+   "(Tổng tài sản − Nợ phải trả)/Số cổ phiếu đã đăng ký phát hành",
+   "Vốn hóa thị trường của công ty/Số cổ phiếu phổ thông đang lưu hành",
+   "Vốn điều lệ/Số cổ phiếu phổ thông đang lưu hành",
+   "(Tổng tài sản − Nợ phải trả − Vốn cổ phần ưu đãi)/Số cổ phiếu phổ thông đang lưu hành"
+  ],
+  "a": 3,
+  "e": "Thư giá = Vốn cổ phần phổ thông/Số cổ phiếu phổ thông đang lưu hành, trong đó vốn cổ phần phổ thông = Tổng tài sản − Nợ phải trả − Vốn cổ phần ưu đãi. Dùng vốn điều lệ hay giá thị trường đều không phải giá trị sổ sách.",
+  "basis": "Giá trị sổ sách mỗi cổ phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C24-022",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá cổ phiếu",
+  "level": 2,
+  "q": "Những rủi ro nào sau đây thuộc nhóm rủi ro hệ thống của cổ phiếu?\nI. Rủi ro lãi suất do thay đổi lãi suất trên thị trường\nII. Rủi ro sức mua do lạm phát\nIII. Rủi ro thị trường do tâm lý chung của nhà đầu tư thay đổi\nIV. Rủi ro do ban lãnh đạo công ty điều hành yếu kém",
+  "o": [
+   "II, III và IV",
+   "I và II",
+   "I, II, III và IV",
+   "I, II và III"
+  ],
+  "a": 3,
+  "e": "Rủi ro hệ thống ảnh hưởng đến cả thị trường và không thể loại bỏ bằng đa dạng hóa: rủi ro lãi suất, sức mua (lạm phát), thị trường. Năng lực quản lý của công ty là rủi ro riêng (không hệ thống).",
+  "basis": "Phân loại rủi ro hệ thống và không hệ thống; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C24-023",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá cổ phiếu",
+  "level": 2,
+  "q": "Phương pháp chiết khấu dòng tiền tự do (FCFE, FCFF) đặc biệt hữu ích trong trường hợp nào?",
+  "o": [
+   "Nhà phân tích chỉ cần so sánh nhanh hệ số định giá của công ty với các công ty cùng ngành",
+   "Công ty chia cổ tức đều đặn hằng năm và mức cổ tức gắn chặt với lợi nhuận của công ty",
+   "Chính sách cổ tức không phản ánh khả năng tạo tiền của công ty, chẳng hạn do cổ đông lớn quyết định mức chia",
+   "Công ty đang có lợi nhuận âm nhưng giá trị sổ sách vốn chủ sở hữu vẫn ổn định theo thời gian"
+  ],
+  "a": 2,
+  "e": "Chiết khấu dòng tiền tự do không phụ thuộc chính sách cổ tức nên thích hợp khi cổ tức không phản ánh đúng dòng tiền công ty tạo ra, như khi có cổ đông đa số kiểm soát. Công ty chia cổ tức đều đặn phù hợp mô hình chiết khấu cổ tức; so sánh nhanh là việc của hệ số định giá.",
+  "basis": "Phạm vi áp dụng của mô hình FCFE/FCFF; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C24-024",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá cổ phiếu",
+  "level": 2,
+  "q": "Nguyên tắc nào sau đây khi sử dụng hệ số P/E là SAI?",
+  "o": [
+   "Chỉ nên so sánh P/E giữa các công ty cùng ngành, quy mô và tính chất",
+   "P/E dùng để định giá thường là P/E bình quân ngành hoặc của cổ phiếu tương tự",
+   "P/E chịu ảnh hưởng lớn bởi cách ghi nhận lợi nhuận của công ty",
+   "P/E của một cổ phiếu là cố định nên có thể dùng P/E cũ để định giá mãi về sau"
+  ],
+  "a": 3,
+  "e": "P/E của cổ phiếu luôn thay đổi theo thời gian (giá và EPS đều đổi) nên phải cập nhật; ba nguyên tắc còn lại đều đúng.",
+  "basis": "Nguyên tắc sử dụng P/E; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C24-025",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá cổ phiếu",
+  "level": 2,
+  "q": "Điểm mạnh của mô hình định giá dựa trên lợi nhuận còn lại (RI) là:",
+  "o": [
+   "Chỉ cần dự báo cổ tức mà không cần dùng giá trị sổ sách vốn chủ sở hữu",
+   "Chỉ phù hợp khi dòng tiền của công ty rất ổn định qua các năm",
+   "Không dựa vào số liệu kế toán nên không bị điều chỉnh theo mục tiêu quản lý",
+   "Áp dụng được cho công ty không trả cổ tức hoặc có dòng tiền tự do âm"
+  ],
+  "a": 3,
+  "e": "Mô hình RI dùng số liệu kế toán sẵn có (lợi nhuận, giá trị sổ sách) nên áp dụng được cả khi công ty không trả cổ tức hoặc dòng tiền tự do âm; điểm yếu là số liệu kế toán có thể bị điều chỉnh.",
+  "basis": "Ưu nhược điểm của mô hình RI; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C24-026",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá cổ phiếu",
+  "level": 2,
+  "q": "Theo mô hình lợi nhuận còn lại (RI), nếu ở mọi năm lợi nhuận ròng thực tế đúng bằng chi phí vốn chủ sở hữu tính trên giá trị sổ sách đầu kỳ thì giá trị hợp lý của vốn chủ sở hữu:",
+  "o": [
+   "Thấp hơn giá trị sổ sách hiện tại của vốn chủ sở hữu",
+   "Bằng tổng lợi nhuận sau thuế của các năm dự báo",
+   "Cao hơn giá trị sổ sách hiện tại của vốn chủ sở hữu",
+   "Bằng giá trị sổ sách hiện tại của vốn chủ sở hữu"
+  ],
+  "a": 3,
+  "e": "RI = LNST − ke × VCSH đầu kỳ = 0 ở mọi năm nên P0 = B0 + 0 = giá trị sổ sách; chỉ phần lợi nhuận thặng dư mới tạo chênh lệch giữa giá trị hợp lý và giá trị sổ sách.",
+  "basis": "Giá trị vốn chủ sở hữu = giá trị sổ sách + PV(RI); giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C24-027",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá cổ phiếu",
+  "level": 2,
+  "q": "Hệ số P/S (giá/doanh thu mỗi cổ phiếu) thường được dùng thay cho P/E trong trường hợp nào?",
+  "o": [
+   "Công ty có lợi nhuận âm hoặc biến động mạnh nhưng doanh thu vẫn dương và ổn định hơn",
+   "Công ty có lợi nhuận ổn định và chi trả cổ tức đều đặn nhiều năm",
+   "Nhà phân tích cần đánh giá khả năng sinh lời trên vốn chủ sở hữu",
+   "Công ty chủ yếu nắm giữ tài sản tài chính có tính thanh khoản cao"
+  ],
+  "a": 0,
+  "e": "Doanh thu luôn dương và khó bị điều chỉnh hơn lợi nhuận nên P/S dùng được khi EPS âm hoặc biến động mạnh. Công ty giữ nhiều tài sản tài chính thường dùng P/B; đánh giá sinh lời trên vốn chủ sở hữu dùng ROE.",
+  "basis": "Phạm vi dùng P/S; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C24-028",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Mức sinh lời và rủi ro",
+  "level": 3,
+  "q": "Doanh nghiệp thuê thiết bị, phải trả 30 triệu đồng vào đầu mỗi năm trong 5 năm (khoản đầu tiên trả ngay hôm nay). Lãi suất chiết khấu 9%/năm. Tổng giá trị hiện tại của các khoản thanh toán là (làm tròn 2 chữ số thập phân):",
+  "o": [
+   "127,19 triệu đồng",
+   "116,69 triệu đồng",
+   "150,00 triệu đồng",
+   "97,19 triệu đồng"
+  ],
+  "a": 0,
+  "e": "Khoản đầu tiên trả ngay nên không chiết khấu: PV = 30 + 30 × [1 − 1,09^−4]/0,09 ≈ 127,19 triệu đồng. 116,69 là coi cả 5 khoản trả cuối kỳ; 150 là cộng không chiết khấu; 97,19 là chỉ tính 4 khoản cuối kỳ và bỏ khoản trả ngay.",
+  "basis": "Giá trị hiện tại của chuỗi tiền đều đầu kỳ; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C24-029",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Mức sinh lời và rủi ro",
+  "level": 3,
+  "q": "Ông B cần 25.000 USD vào đầu mỗi năm trong 3 năm học của con, năm học đầu tiên bắt đầu đúng ngày sinh nhật 18 tuổi. Ông gửi tiết kiệm số tiền bằng nhau vào mỗi sinh nhật của con từ 1 đến 18 tuổi (18 lần), lãi suất 6%/năm. Mỗi lần ông phải gửi xấp xỉ:",
+  "o": [
+   "2.291,97 USD",
+   "2.426,74 USD",
+   "2.162,24 USD",
+   "24.816,54 USD"
+  ],
+  "a": 0,
+  "e": "Nhu cầu tại sinh nhật 18 tuổi = 25.000 × (1 + 1/1,06 + 1/1,06²) = 70.834,82 USD. Các lần gửi là tiền đều cuối kỳ: X × [(1,06)^18 − 1]/0,06 = 70.834,82 nên X = 70.834,82/30,9057 ≈ 2.291,97 USD. 2.162,24 là coi gửi đầu kỳ; 2.426,74 là dùng 75.000 USD chưa chiết khấu; 24.816,54 là số tiền gửi một lần duy nhất.",
+  "basis": "Khoản gửi đều để đạt mục tiêu tài chính; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C24-031",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Mức sinh lời và rủi ro",
+  "level": 3,
+  "q": "Doanh nghiệp X chiếm dụng 5 tỷ đồng của doanh nghiệp Y trong 3 năm. Lãi suất thị trường cùng kỳ là 9%/năm (lãi gộp hằng năm). Phần lợi ích mà Y bị mất đi, ngoài khoản gốc, là:",
+  "o": [
+   "3.860.917.400 đồng",
+   "1.350.000.000 đồng",
+   "1.475.145.000 đồng",
+   "6.475.145.000 đồng"
+  ],
+  "a": 2,
+  "e": "Giá trị tương lai của 5 tỷ sau 3 năm = 5 tỷ × 1,09³; phần lãi bị mất = 5 tỷ × (1,09³ − 1) ≈ 1.475.145.000 đồng. 1.350.000.000 là tính lãi đơn; 6.475.145.000 là tính cả gốc; 3.860.917.400 là chiết khấu thay vì ghép lãi.",
+  "basis": "Giá trị tương lai, lãi gộp; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C24-032",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 3,
+  "q": "Trái phiếu mệnh giá 100, coupon 8%/năm trả cuối mỗi năm, kỳ hạn 4 năm, lãi suất yêu cầu 12%/năm, giá ≈ 87,85. Độ lồi tính theo công thức K = [Σ t(t+1)·C/(1+r)^(t+2) + n(n+1)·F/(1+r)^(n+2)]/P là (làm tròn 2 chữ số thập phân):",
+  "o": [
+   "6,78",
+   "12,10",
+   "13,55",
+   "15,18"
+  ],
+  "a": 2,
+  "e": "Tử số = Σ t(t+1)·CFt/1,12^(t+2) (với t = 4 cộng cả mệnh giá) ≈ 1.190,69; K = 1.190,69/87,85 ≈ 13,55. 6,78 là chia đôi; hai kết quả còn lại là nhân hoặc chia thêm (1 + r).",
+  "basis": "Độ lồi của trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C24-033",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 3,
+  "q": "Trái phiếu mệnh giá 1.000 USD, kỳ hạn 3 năm, coupon 8%/năm trả cuối mỗi năm. Lãi suất áp dụng cho riêng năm thứ hai là 10%, cho riêng năm thứ ba là 12% (hai mức lãi suất nối tiếp nhau). Ngay sau khi nhận coupon năm thứ nhất, trái phiếu đang được bán với giá 900 USD. Giá trị hợp lý của trái phiếu lúc đó và quyết định hợp lý là:",
+  "o": [
+   "876,62 USD < 900 USD, nên không mua vì quên coupon năm thứ hai",
+   "949,35 USD > 900 USD, nên mua vì giá thị trường đang thấp hơn giá trị hợp lý",
+   "1.000,00 USD > 900 USD, nên mua vì luôn nhận đủ mệnh giá",
+   "932,40 USD > 900 USD, nên không mua vì giá nằm dưới mệnh giá"
+  ],
+  "a": 1,
+  "e": "Còn hai dòng tiền: 80 vào cuối năm 2 và 1.080 vào cuối năm 3. P = 80/1,10 + 1.080/(1,10 × 1,12) ≈ 949,35 USD > 900 USD nên đang bị định giá thấp, nên mua. 876,62 quên coupon năm 2; 932,40 chiết khấu cả hai năm ở mức 12%.",
+  "basis": "Định giá trái phiếu với lãi suất từng năm; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C24-034",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 3,
+  "q": "Nhà đầu tư có 500 triệu đồng, kỳ đầu tư 2,5 năm, muốn miễn dịch rủi ro lãi suất bằng danh mục gồm hai trái phiếu: trái phiếu M có duration 2,0 năm và trái phiếu N có duration 3,5 năm. Số tiền đầu tư vào M và N lần lượt là:",
+  "o": [
+   "166,67 triệu đồng và 333,33 triệu đồng",
+   "333,33 triệu đồng và 166,67 triệu đồng",
+   "250,00 triệu đồng và 250,00 triệu đồng",
+   "200,00 triệu đồng và 300,00 triệu đồng"
+  ],
+  "a": 1,
+  "e": "Duration danh mục phải bằng kỳ đầu tư: x × 2,0 + (1 − x) × 3,5 = 2,5, suy ra x = (3,5 − 2,5)/(3,5 − 2,0) = 2/3. M = 2/3 × 500 ≈ 333,33 triệu đồng; N ≈ 166,67 triệu đồng. Hai kết quả khác là đảo tỷ trọng hoặc chia đều.",
+  "basis": "Miễn dịch danh mục trái phiếu bằng duration; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C24-035",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 2,
+  "q": "Trái phiếu chuyển đổi mệnh giá 2.000.000 đồng, giá chuyển đổi 40.000 đồng/cổ phiếu; giá cổ phiếu hiện tại là 30.000 đồng. Nhận định nào sau đây đúng?",
+  "o": [
+   "Giá trái phiếu chuyển đổi luôn bằng đúng giá trị chuyển đổi và không có cận dưới",
+   "Giá trị chuyển đổi là 1.500.000 đồng, thấp hơn mệnh giá; giá trái phiếu có cận dưới là giá trái phiếu thường",
+   "Giá cổ phiếu giảm làm giá trị chuyển đổi tăng nên giá trái phiếu chuyển đổi tăng theo",
+   "Giá trị chuyển đổi là 2.666.667 đồng, cao hơn mệnh giá nên trái chủ nên chuyển đổi ngay"
+  ],
+  "a": 1,
+  "e": "Tỷ lệ chuyển đổi = 2.000.000/40.000 = 50 cổ phiếu; giá trị chuyển đổi = 50 × 30.000 = 1.500.000 đồng, thấp hơn mệnh giá nên chưa nên chuyển. Giá trái phiếu chuyển đổi không thấp hơn giá của trái phiếu thường tương đương (cận dưới). 2.666.667 là chia mệnh giá cho giá cổ phiếu rồi nhân giá chuyển đổi.",
+  "basis": "Giá trị chuyển đổi và cận dưới của trái phiếu chuyển đổi; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C24-036",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 1,
+  "q": "Căn cứ vào việc có ghi tên người sở hữu hay không, trái phiếu được chia thành:",
+  "o": [
+   "Trái phiếu chính phủ và trái phiếu công ty",
+   "Trái phiếu có bảo đảm và trái phiếu không có bảo đảm",
+   "Trái phiếu ghi danh và trái phiếu vô danh",
+   "Trái phiếu có coupon và trái phiếu chiết khấu"
+  ],
+  "a": 2,
+  "e": "Theo tiêu chí pháp lý (có ghi tên chủ sở hữu hay không) trái phiếu gồm trái phiếu ghi danh và vô danh. Chính phủ/công ty là phân loại theo chủ thể phát hành; có/không bảo đảm theo tài sản đảm bảo; coupon/chiết khấu theo cách trả lãi.",
+  "basis": "Phân loại trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C24-037",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 1,
+  "q": "Rủi ro sức mua của trái phiếu còn được gọi là loại rủi ro nào?",
+  "o": [
+   "Rủi ro lạm phát – giá trị thực của coupon và gốc nhận về bị giảm khi giá cả tăng",
+   "Rủi ro thanh khoản – khó bán trái phiếu gần mức giá trị thực",
+   "Rủi ro thanh toán – tổ chức phát hành không trả được gốc và lãi",
+   "Rủi ro tái đầu tư – phải tái đầu tư coupon ở lãi suất thấp hơn"
+  ],
+  "a": 0,
+  "e": "Rủi ro sức mua chính là rủi ro lạm phát: giá trị thực của các dòng tiền từ trái phiếu giảm khi lạm phát. Rủi ro thanh toán, thanh khoản và tái đầu tư là các rủi ro khác.",
+  "basis": "Rủi ro của trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ }
+]

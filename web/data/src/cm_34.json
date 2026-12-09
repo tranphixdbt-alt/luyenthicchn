@@ -1,0 +1,142 @@
+[
+  {
+    "id": "C34-002",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá trái phiếu",
+    "level": 2,
+    "q": "Một trái phiếu trả coupon hằng năm, còn 8 năm đến đáo hạn, lợi suất đáo hạn dương. So với 8 năm, thời gian đáo hạn bình quân (Macaulay duration) của trái phiếu này:",
+    "o": [
+      "Nhỏ hơn 8 năm, vì một phần tiền được nhận trước ngày đáo hạn",
+      "Bằng đúng 8 năm, vì chỉ có một ngày đáo hạn duy nhất",
+      "Lớn hơn 8 năm, vì tiền lãi được cộng dồn vào gốc",
+      "Bằng 4 năm, vì lấy trung bình của kỳ hạn còn lại"
+    ],
+    "a": 0,
+    "e": "Duration là bình quân gia quyền các thời điểm nhận tiền theo tỷ trọng giá trị hiện tại. Trái phiếu có coupon dương còn nhận tiền lãi ở các năm trước đáo hạn nên duration nhỏ hơn kỳ hạn; chỉ trái phiếu zero coupon mới có duration bằng kỳ hạn.",
+    "basis": "Khái niệm Macaulay duration; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C34-003",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Chứng khoán phái sinh",
+    "level": 1,
+    "q": "Một nhà đầu cơ tin rằng giá cà phê trên thị trường sẽ tăng mạnh trong vài tháng tới. Vị thế nào trên thị trường hợp đồng tương lai cà phê phù hợp với dự báo của người này?",
+    "o": [
+      "Mua hợp đồng tương lai, vì lãi khi giá cà phê tăng cao hơn giá đã cam kết",
+      "Bán hợp đồng tương lai, vì lãi khi giá cà phê tăng cao hơn giá đã cam kết",
+      "Mua quyền chọn bán cà phê, vì quyền này sinh lời khi giá cà phê tăng",
+      "Bán hợp đồng tương lai, vì lãi khi giá cà phê giảm xuống dưới giá hiện tại"
+    ],
+    "a": 0,
+    "e": "Người mua hợp đồng tương lai cam kết mua ở giá hôm nay nên có lãi khi giá thị trường tăng lên cao hơn mức cam kết. Vị thế bán và quyền chọn bán là vị thế của người dự báo giá giảm.",
+    "basis": "Vị thế mua và vị thế bán hợp đồng tương lai; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C34-004",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Chứng khoán phái sinh",
+    "level": 1,
+    "q": "Giới hạn biên độ dao động giá trong ngày của hợp đồng tương lai hàng hóa (ví dụ cà phê, lúa mì) do đối tượng nào ấn định?",
+    "o": [
+      "Sở giao dịch hợp đồng tương lai nơi hợp đồng được niêm yết",
+      "Hai bên mua và bán tự thỏa thuận cho từng hợp đồng",
+      "Doanh nghiệp sản xuất ra loại hàng hóa cơ sở",
+      "Công ty môi giới nhận lệnh của nhà đầu tư"
+    ],
+    "a": 0,
+    "e": "Hợp đồng tương lai được chuẩn hóa và giao dịch tập trung; Sở giao dịch quy định các điều khoản chuẩn gồm quy mô hợp đồng, tháng đáo hạn và biên độ giá tối đa trong ngày. Các bên không tự thỏa thuận các điều khoản này (khác với hợp đồng kỳ hạn).",
+    "basis": "Tính chuẩn hóa của hợp đồng tương lai; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C34-005",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Quản lý danh mục đầu tư",
+    "level": 3,
+    "q": "Lãi suất phi rủi ro 5%/năm, mức sinh lời kỳ vọng của thị trường 12%/năm. Cổ phiếu P có beta 1,2 và mức sinh lời kỳ vọng 14%; cổ phiếu Q có beta 1,5 và mức sinh lời kỳ vọng 17,5%. Nhà đầu tư muốn khai thác chênh lệch định giá và loại bỏ rủi ro thị trường của vị thế. Chiến lược nào phù hợp nhất?",
+    "o": [
+      "Mua Q và bán khống chỉ số thị trường (tỷ lệ 1 : 1,5)",
+      "Mua P và bán khống chỉ số thị trường (tỷ lệ 1 : 1,2)",
+      "Mua chỉ số thị trường và bán khống cổ phiếu Q",
+      "Mua chỉ số thị trường và bán khống cổ phiếu P"
+    ],
+    "a": 0,
+    "e": "CAPM: yêu cầu của P = 5% + 1,2 × 7% = 13,4% nên alpha = 14% − 13,4% = +0,6%; yêu cầu của Q = 5% + 1,5 × 7% = 15,5% nên alpha = 17,5% − 15,5% = +2,0%. Cả hai bị định giá thấp, Q lệch nhiều hơn. Mua Q và bán khống 1,5 đồng chỉ số cho mỗi đồng Q để triệt tiêu beta, giữ lại alpha 2,0%.",
+    "basis": "CAPM, alpha Jensen và chiến lược trung hòa beta; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C34-006",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 3,
+    "q": "Công ty có tổng nợ 270 tỷ đồng, hệ số nợ trên tổng tài sản là 0,6; lợi nhuận sau thuế năm nay 36 tỷ đồng. ROE của công ty là:",
+    "o": [
+      "20,0%",
+      "8,0%",
+      "13,3%",
+      "5,3%"
+    ],
+    "a": 0,
+    "e": "Tổng tài sản = 270/0,6 = 450 tỷ; vốn chủ sở hữu = 450 − 270 = 180 tỷ; ROE = 36/180 = 20%. Sai thường gặp: chia cho tổng tài sản được 8% (đó là ROA), chia cho nợ được 13,3%, lấy 270/0,4 làm tổng tài sản được 5,3%.",
+    "basis": "ROE = LNST/vốn chủ sở hữu; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C34-007",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 3,
+    "q": "Mỗi cuối năm, nhà đầu tư gửi 2.000 USD vào tài khoản lãi suất 10%/năm, lãi nhập gốc. Cần có khoảng 12.210 USD ngay sau lần gửi cuối cùng. Nhà đầu tư phải gửi tổng cộng bao nhiêu lần?",
+    "o": [
+      "5 lần",
+      "4 lần",
+      "6 lần",
+      "7 lần"
+    ],
+    "a": 0,
+    "e": "FV của n lần gửi cuối kỳ = 2.000 × [(1,1^n − 1)/0,1]. Với n = 5: 2.000 × 6,1051 = 12.210 USD. Với n = 4 chỉ được 9.282 USD; n = 6 được 15.431 USD; n = 7 được 18.974 USD.",
+    "basis": "Giá trị tương lai của dòng tiền đều; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C34-008",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 1,
+    "q": "Mức sinh lời của một khoản đầu tư trong phân tích và đầu tư chứng khoán được hiểu là:",
+    "o": [
+      "Tỷ lệ phần trăm thay đổi giá trị tài sản sau quá trình đầu tư so với vốn gốc",
+      "Số tiền lãi tuyệt đối thu được sau quá trình đầu tư, tính bằng đồng",
+      "Phần trăm tăng giá của chứng khoán, không tính cổ tức hay lãi nhận được",
+      "Tỷ lệ cổ tức nhận được trên giá thị trường hiện tại của chứng khoán"
+    ],
+    "a": 0,
+    "e": "Mức sinh lời là tỷ lệ phần trăm thay đổi giá trị tài sản (gồm cả tăng giá và thu nhập nhận được như cổ tức, lãi) so với vốn gốc ban đầu. Số tiền lãi tuyệt đối là lợi nhuận, không phải mức sinh lời.",
+    "basis": "Khái niệm mức sinh lời; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  }
+]

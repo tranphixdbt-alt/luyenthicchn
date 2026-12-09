@@ -1,0 +1,1022 @@
+[
+ {
+  "id": "C22-001",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 2,
+  "q": "Xét các phát biểu về rủi ro tái đầu tư của trái phiếu:\nI. Khi lãi suất thị trường thay đổi, rủi ro tái đầu tư tác động ngược chiều với rủi ro giá.\nII. Trái phiếu kỳ hạn dài hoặc coupon cao phải tái đầu tư nhiều dòng tiền hơn nên chịu rủi ro này lớn hơn.\nIII. Trái phiếu zero coupon giữ đến đáo hạn không phát sinh coupon cần tái đầu tư nên không chịu rủi ro này.\nCác phát biểu đúng là:",
+  "o": [
+   "Chỉ I và II",
+   "I, II và III",
+   "Chỉ I và III",
+   "Chỉ II và III"
+  ],
+  "a": 1,
+  "e": "Lãi suất giảm thì giá trái phiếu tăng nhưng coupon nhận về phải tái đầu tư với lãi suất thấp hơn, nên hai rủi ro bù trừ ngược chiều nhau. Kỳ hạn dài hoặc coupon cao tạo nhiều dòng tiền cần tái đầu tư. Zero coupon không có coupon nên không có rủi ro tái đầu tư khi giữ đến đáo hạn. Cả ba phát biểu đều đúng.",
+  "basis": "Rủi ro tái đầu tư của trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-002",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 1,
+  "q": "Dạng rủi ro nào sau đây KHÔNG thuộc nhóm rủi ro tín dụng của trái phiếu?",
+  "o": [
+   "Rủi ro vỡ nợ do tổ chức phát hành mất khả năng thanh toán",
+   "Rủi ro chênh lệch tín dụng so với trái phiếu chính phủ",
+   "Rủi ro hạ bậc xếp hạng tín nhiệm của tổ chức phát hành",
+   "Rủi ro tái đầu tư coupon khi lãi suất thị trường giảm"
+  ],
+  "a": 3,
+  "e": "Rủi ro tín dụng gồm rủi ro vỡ nợ, rủi ro chênh lệch tín dụng và rủi ro hạ bậc tín nhiệm. Rủi ro tái đầu tư xuất phát từ biến động lãi suất thị trường nên là một loại rủi ro riêng.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-003",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 2,
+  "q": "Rủi ro chênh lệch tín dụng (credit spread risk) của trái phiếu doanh nghiệp được hiểu là:",
+  "o": [
+   "Giá trái phiếu giảm do mức chênh lệch lợi suất so với trái phiếu chính phủ cùng kỳ hạn nới rộng",
+   "Doanh nghiệp phát hành không trả đủ coupon hoặc gốc đúng hạn như đã cam kết với trái chủ",
+   "Tổ chức xếp hạng công bố hạ bậc tín nhiệm của chính trái phiếu hoặc của doanh nghiệp phát hành",
+   "Đồng tiền trả lãi bị mất giá so với đồng tiền mà nhà đầu tư dùng để quy đổi và chi tiêu"
+  ],
+  "a": 0,
+  "e": "Chênh lệch tín dụng là phần lợi suất cao hơn trái phiếu chính phủ cùng kỳ hạn. Khi phần chênh lệch này nới rộng, lợi suất yêu cầu tăng và giá trái phiếu giảm. Các phương án còn lại lần lượt là rủi ro vỡ nợ, rủi ro hạ bậc tín nhiệm và rủi ro tỷ giá.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-004",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 2,
+  "q": "Đối với nhà đầu tư, trái phiếu có điều khoản cho phép tổ chức phát hành mua lại trước hạn (callable bond) gây ra những bất lợi nào?\nI. Rủi ro tái đầu tư, vì trái phiếu thường bị mua lại khi lãi suất thị trường thấp hơn coupon.\nII. Giá trái phiếu khó tăng nhiều khi lãi suất giảm, vì có thể bị mua lại theo giá định trước.\nIII. Nhà đầu tư bị buộc đổi trái phiếu thành cổ phiếu của công ty phát hành.",
+  "o": [
+   "Chỉ II và III",
+   "Chỉ I và III",
+   "Chỉ I và II",
+   "I, II và III"
+  ],
+  "a": 2,
+  "e": "Quyền mua lại thuộc về tổ chức phát hành. Khi lãi suất giảm họ mua lại và vay mới rẻ hơn, nên nhà đầu tư phải tái đầu tư ở lãi suất thấp và giá bị chặn trên. Quyền đổi trái phiếu thành cổ phiếu chỉ có ở trái phiếu chuyển đổi, không liên quan đến điều khoản mua lại.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-005",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 2,
+  "q": "Khi tính lợi suất đến ngày mua lại theo mệnh giá (yield to par call), dòng tiền được dùng là:",
+  "o": [
+   "Các khoản coupon đến ngày đáo hạn, cộng với mệnh giá thanh toán vào ngày đáo hạn",
+   "Các khoản coupon đến ngày đầu tiên tổ chức phát hành được mua lại theo mệnh giá, cộng với mệnh giá",
+   "Các khoản coupon đến ngày mua lại đầu tiên theo lịch, cộng với giá mua lại ghi trong lịch",
+   "Chỉ khoản mệnh giá nhận được vào ngày đầu tiên được mua lại, không tính coupon"
+  ],
+  "a": 1,
+  "e": "Yield to par call chỉ tính dòng tiền tới ngày đầu tiên có thể mua lại theo mệnh giá. Nếu dùng giá mua lại theo lịch tại ngày mua lại đầu tiên thì đó là lợi suất đến ngày mua lại (yield to first call); dùng toàn bộ kỳ hạn là lợi suất đáo hạn.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-006",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 1,
+  "q": "Rủi ro tỷ giá khi đầu tư trái phiếu phát sinh do nguyên nhân nào sau đây?",
+  "o": [
+   "Lãi suất thị trường tăng làm giá trái phiếu đang nắm giữ giảm xuống",
+   "Lạm phát tăng làm sức mua của các khoản lãi và gốc nhận về giảm đi",
+   "Tổ chức phát hành bị hạ bậc tín nhiệm sau khi trái phiếu được phát hành",
+   "Đồng tiền thanh toán lãi và gốc mất giá so với đồng tiền mà nhà đầu tư sử dụng"
+  ],
+  "a": 3,
+  "e": "Rủi ro tỷ giá là việc đồng tiền thanh toán lãi và gốc mất giá so với đồng tiền nhà đầu tư quy đổi sang. Các phương án còn lại lần lượt là rủi ro lãi suất, rủi ro lạm phát và rủi ro tín dụng.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-007",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 1,
+  "q": "Kết quả xếp hạng tín nhiệm của một đợt trái phiếu doanh nghiệp chủ yếu phản ánh điều gì?",
+  "o": [
+   "Khả năng và mức độ sẵn sàng thanh toán đủ, đúng hạn gốc và lãi của tổ chức phát hành",
+   "Mức sinh lời kỳ vọng của cổ phiếu do tổ chức phát hành đang niêm yết trên sàn",
+   "Mức độ dễ dàng mua bán trái phiếu trên thị trường thứ cấp khi cần chuyển thành tiền",
+   "Độ nhạy cảm của giá trái phiếu trước những biến động của lãi suất thị trường"
+  ],
+  "a": 0,
+  "e": "Xếp hạng tín nhiệm đo rủi ro tín dụng, tức khả năng trả gốc và lãi của tổ chức phát hành. Thanh khoản và độ nhạy cảm với lãi suất không phải đối tượng chính của xếp hạng; hạng càng thấp thì nhà đầu tư càng đòi lợi suất cao.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-008",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 1,
+  "q": "Nhà đầu tư nắm giữ trái phiếu có thể có thu nhập từ những nguồn nào sau đây?\nI. Tiền lãi coupon nhận định kỳ.\nII. Lãi trên lãi từ việc tái đầu tư các khoản coupon.\nIII. Lãi hoặc lỗ vốn do chênh lệch giữa giá mua với giá bán hoặc mệnh giá nhận lại.",
+  "o": [
+   "Chỉ I và III",
+   "Chỉ I và II",
+   "I, II và III",
+   "Chỉ I"
+  ],
+  "a": 2,
+  "e": "Thu nhập từ trái phiếu gồm ba nguồn: coupon định kỳ, lãi trên lãi khi tái đầu tư coupon và lãi (lỗ) vốn.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-009",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 2,
+  "q": "Trái phiếu có quyền mua lại của tổ chức phát hành đang giao dịch cao hơn mệnh giá. Để thận trọng, nhà đầu tư nên lấy mức lợi suất nào làm tham chiếu?",
+  "o": [
+   "Mức cao nhất trong số lợi suất đáo hạn và các lợi suất đến ngày mua lại",
+   "Lợi suất hiện hành, vì nó không phụ thuộc vào ngày mua lại trái phiếu",
+   "Lãi suất coupon, vì nó không thay đổi theo giá thị trường của trái phiếu",
+   "Mức thấp nhất trong số lợi suất đáo hạn và các lợi suất đến ngày mua lại (lợi suất xấu nhất)"
+  ],
+  "a": 3,
+  "e": "Trái phiếu bán trên mệnh giá dễ bị mua lại khi lãi suất giảm. Lợi suất xấu nhất (yield to worst) là mức thấp nhất trong các lợi suất có thể xảy ra, nên là tham chiếu thận trọng.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-010",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 2,
+  "q": "So với trái phiếu thường cùng tổ chức phát hành, trái phiếu chuyển đổi có đặc điểm nào sau đây?",
+  "o": [
+   "Lãi suất coupon thấp hơn nhờ quyền chuyển đổi sang cổ phiếu, giúp giảm chi phí vay vốn",
+   "Lãi suất coupon cao hơn để bù cho rủi ro cổ phiếu bị pha loãng khi chuyển đổi",
+   "Được thanh toán trước trái phiếu thường khi công ty phải giải thể hoặc phá sản",
+   "Luôn được xếp hạng tín nhiệm cao hơn trái phiếu thường của cùng công ty"
+  ],
+  "a": 0,
+  "e": "Quyền chuyển đổi có giá trị với trái chủ nên họ chấp nhận coupon thấp hơn, và doanh nghiệp giảm được chi phí vay. Thứ tự ưu tiên thanh toán và xếp hạng thường không cao hơn trái phiếu thường.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-011",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 2,
+  "q": "Trái phiếu có quyền bán lại cho tổ chức phát hành trước hạn (putable bond) có đặc điểm nào sau đây?",
+  "o": [
+   "Quyền thuộc về trái chủ nên lợi suất thường cao hơn trái phiếu thường tương đương",
+   "Quyền thuộc về tổ chức phát hành nên lợi suất thường cao hơn trái phiếu thường",
+   "Quyền thuộc về trái chủ nên lợi suất thường thấp hơn trái phiếu thường tương đương",
+   "Trái chủ được đổi trái phiếu lấy cổ phiếu thường của tổ chức phát hành"
+  ],
+  "a": 2,
+  "e": "Quyền bán lại có lợi cho trái chủ, giúp họ thoát vị thế khi lãi suất tăng, nên giá trái phiếu cao hơn và lợi suất yêu cầu thấp hơn trái phiếu thường tương đương.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-012",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 1,
+  "q": "Điều khoản quỹ chìm (sinking fund) trong hợp đồng phát hành trái phiếu quy định điều gì?",
+  "o": [
+   "Trái chủ được quyền bán lại trái phiếu cho tổ chức phát hành theo lịch định sẵn",
+   "Tổ chức phát hành phải mua lại hoặc hoàn trả dần một phần gốc trước hạn theo lịch định sẵn",
+   "Coupon được điều chỉnh định kỳ theo một lãi suất tham chiếu của thị trường",
+   "Coupon không trả định kỳ mà dồn vào gốc để thanh toán một lần khi đáo hạn"
+  ],
+  "a": 1,
+  "e": "Quỹ chìm buộc tổ chức phát hành trích tiền mua lại dần trái phiếu trước hạn, giảm rủi ro tín dụng nhưng tạo rủi ro tái đầu tư cho trái chủ.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-013",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 1,
+  "q": "Trái phiếu chiết khấu (zero coupon) có đặc điểm nào sau đây?",
+  "o": [
+   "Bán trên mệnh giá, trả toàn bộ lãi một lần cùng với gốc khi đáo hạn",
+   "Trả coupon theo lãi suất thả nổi, hoàn trả mệnh giá khi đáo hạn",
+   "Bán bằng mệnh giá, trả đều cả gốc và lãi theo từng kỳ cho đến khi đáo hạn",
+   "Không trả coupon định kỳ, bán dưới mệnh giá và được hoàn trả mệnh giá khi đáo hạn"
+  ],
+  "a": 3,
+  "e": "Zero coupon không có coupon; lợi tức là chênh lệch giữa mệnh giá nhận khi đáo hạn và giá mua thấp hơn mệnh giá, với giá P = M/(1+r)^n.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-014",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 1,
+  "q": "Công ty phát hành trái phiếu bất ngờ bị thâu tóm bằng nguồn vốn vay lớn nên giá trái phiếu giảm mạnh. Đây là loại rủi ro nào?",
+  "o": [
+   "Rủi ro sự kiện",
+   "Rủi ro tái đầu tư",
+   "Rủi ro đường cong lợi suất",
+   "Rủi ro lãi suất"
+  ],
+  "a": 0,
+  "e": "Thâu tóm, sáp nhập, tái cơ cấu hoặc thảm họa bất ngờ là các biến cố ngoài lãi suất và tín dụng thông thường, được xếp vào rủi ro sự kiện.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-015",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 2,
+  "q": "Tổng lợi tức kỳ đầu tư (total return) khắc phục hạn chế của YTM ở điểm nào?",
+  "o": [
+   "Chỉ dựa vào coupon và giá mua nên không cần bất kỳ giả định nào về tái đầu tư",
+   "Luôn cho kết quả đúng bằng lãi suất coupon nếu trái phiếu được giữ đến đáo hạn",
+   "Cho phép giả định lãi suất tái đầu tư khác YTM và kỳ đầu tư khác kỳ hạn của trái phiếu",
+   "Không phụ thuộc vào lợi suất yêu cầu của thị trường tại thời điểm kết thúc kỳ đầu tư"
+  ],
+  "a": 2,
+  "e": "Tổng lợi tức tính được với lãi suất tái đầu tư tùy chọn, kỳ đầu tư ngắn hơn kỳ hạn và giá bán dự kiến theo lợi suất yêu cầu cuối kỳ, nên sát thực tế hơn YTM.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-016",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 3,
+  "q": "Trái phiếu còn 5 năm đến đáo hạn, coupon 8%/năm trả 6 tháng một lần, đang giao dịch ở 96% mệnh giá. Lợi suất đáo hạn tính theo năm theo quy ước tương đương trái phiếu (lợi suất nửa năm × 2) xấp xỉ:",
+  "o": [
+   "9,01%",
+   "9,21%",
+   "8,33%",
+   "4,51%"
+  ],
+  "a": 0,
+  "e": "Giải 96 = Σ 4/(1+h)^t (t = 1..10) + 100/(1+h)^10 cho lợi suất nửa năm h ≈ 4,51%; nhân 2 được 9,01%. Mức 9,21% = (1,0451)² − 1 là lợi suất thực năm; 8,33% = 8/96 là lợi suất hiện hành; 4,51% mới chỉ là lợi suất nửa năm.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-017",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 3,
+  "q": "Trái phiếu mệnh giá 1.000 USD, coupon 8%/năm trả mỗi năm, còn 8 năm đến đáo hạn, giá 1.060 USD. Tổ chức phát hành có quyền mua lại sau 3 năm với giá 1.030 USD. Lợi suất đến ngày mua lại (YTC) xấp xỉ:",
+  "o": [
+   "7,00%",
+   "6,66%",
+   "5,77%",
+   "7,55%"
+  ],
+  "a": 1,
+  "e": "YTC là y thỏa 1.060 = Σ 80/(1+y)^t (t = 1..3) + 1.030/(1+y)^3, giải được y ≈ 6,66%. Mức 7,00% là YTM với 8 năm; 5,77% là lợi suất nếu mua lại theo mệnh giá 1.000 USD; 7,55% = 80/1.060 là lợi suất hiện hành.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-018",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 3,
+  "q": "Trái phiếu zero coupon mệnh giá 100 USD, còn 4 năm đến đáo hạn, giá 79 USD. Theo quy ước nửa năm (lợi suất nửa năm × 2), lợi suất tính theo năm xấp xỉ:",
+  "o": [
+   "6,07%",
+   "6,65%",
+   "2,99%",
+   "5,98%"
+  ],
+  "a": 3,
+  "e": "Lợi suất nửa năm = (100/79)^(1/8) − 1 ≈ 2,99%; nhân 2 được 5,98%. Mức 6,07% là gộp lãi theo năm với n = 4; 6,65% là chia đều lãi đơn 21/79 cho 4 năm; 2,99% mới là lợi suất nửa năm.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-019",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 3,
+  "q": "Trái phiếu 6 năm, mệnh giá 1.000 USD, coupon 7%/năm trả 6 tháng một lần. Các khoản coupon được tái đầu tư với lãi suất 6%/năm (3%/kỳ). Tổng số tiền coupon cộng lãi trên lãi nhận được vào ngày đáo hạn là:",
+  "o": [
+   "496,72 USD",
+   "488,27 USD",
+   "420,00 USD",
+   "76,72 USD"
+  ],
+  "a": 0,
+  "e": "Coupon mỗi kỳ = 35 USD, 12 kỳ: 35 × (1,03^12 − 1)/0,03 = 496,72 USD, trong đó lãi trên lãi = 496,72 − 420 = 76,72 USD. Mức 488,27 là tính theo năm (70 USD, 6%, 6 kỳ); 420 USD chỉ là tổng coupon; 76,72 USD chỉ là phần lãi trên lãi.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-020",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 3,
+  "q": "Nhà đầu tư mua trái phiếu 12 năm, mệnh giá 1.000 USD, coupon 6%/năm trả 6 tháng một lần, giá 890 USD, kỳ đầu tư 4 năm. Coupon được tái đầu tư với lãi suất 4%/năm (2%/kỳ). Cuối kỳ đầu tư trái phiếu còn 8 năm và lợi suất yêu cầu là 7%/năm (3,5%/kỳ). Tổng lợi tức kỳ đầu tư tính theo năm (lợi suất nửa năm × 2) xấp xỉ:",
+  "o": [
+   "7,69%",
+   "7,17%",
+   "7,55%",
+   "3,77%"
+  ],
+  "a": 2,
+  "e": "Coupon cộng lãi trên lãi = 30 × (1,02^8 − 1)/0,02 = 257,49. Giá bán cuối kỳ = PV của 16 khoản coupon 30 USD và 1.000 USD ở 3,5%/kỳ = 939,53. Tổng = 1.197,02. Lợi suất nửa năm = (1.197,02/890)^(1/8) − 1 = 3,77%; nhân 2 được 7,55%. Mức 7,69% là lợi suất thực năm; 7,17% là bỏ qua lãi trên lãi; 3,77% mới là lợi suất nửa năm.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-021",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 2,
+  "q": "Một trái phiếu doanh nghiệp có lãi suất cơ bản 3,0%; mức bù theo loại nhà phát hành 1,2%; mức bù rủi ro thanh toán 0,9%; mức bù kỳ hạn 0,6%; mức bù thanh khoản 0,4%; mức bù ngoại hối 0%. Lãi suất yêu cầu đối với trái phiếu này là:",
+  "o": [
+   "6,10%",
+   "3,10%",
+   "5,70%",
+   "7,30%"
+  ],
+  "a": 0,
+  "e": "Lãi suất yêu cầu = lãi suất cơ bản + các mức bù = 3,0% + 1,2% + 0,9% + 0,6% + 0,4% + 0% = 6,10%. Mức 3,10% chỉ cộng các mức bù; 5,70% bỏ sót mức bù thanh khoản; 7,30% tính trùng mức bù nhà phát hành.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-022",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 3,
+  "q": "Trái phiếu lãi suất thả nổi, mệnh giá 100.000 đồng, trả lãi 6 tháng một lần, coupon = lãi suất tham chiếu + biên độ 2,8%/năm. Lãi suất tham chiếu xác định cho kỳ tới là 5,4%/năm. Tiền lãi kỳ tới trên mỗi trái phiếu là:",
+  "o": [
+   "8.200 đồng",
+   "5.500 đồng",
+   "4.100 đồng",
+   "2.700 đồng"
+  ],
+  "a": 2,
+  "e": "Coupon năm = 5,4% + 2,8% = 8,2%; tiền lãi một kỳ nửa năm = 8,2% × 100.000 / 2 = 4.100 đồng. Mức 8.200 đồng là cả năm; 5.500 đồng là chia đôi lãi suất tham chiếu rồi cộng nguyên biên độ; 2.700 đồng chỉ tính nửa lãi suất tham chiếu.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-023",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 3,
+  "q": "Trái phiếu zero coupon còn 8 năm đến đáo hạn, lợi suất yêu cầu 5%/năm. Thời gian đáo hạn bình quân Macaulay (D) và độ lồi (K = n(n + 1)/(1 + y)² với trái phiếu zero coupon) lần lượt là:",
+  "o": [
+   "D = 7,62 năm; K ≈ 65,31",
+   "D = 8 năm; K ≈ 65,31",
+   "D = 8 năm; K ≈ 68,57",
+   "D = 8 năm; K ≈ 58,05"
+  ],
+  "a": 1,
+  "e": "Zero coupon có D = n = 8 năm. K = 8 × 9/1,05² = 72/1,1025 ≈ 65,31. Mức D = 7,62 là duration điều chỉnh (D/1,05); K = 68,57 là chia cho (1 + y) thay vì bình phương; K = 58,05 là dùng n² thay cho n(n + 1).",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-024",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 3,
+  "q": "Lãi suất giao ngay kỳ hạn 1 năm là 3,5%/năm, kỳ hạn 2 năm là 5,5%/năm. Theo luật một giá, lãi suất kỳ hạn 1 năm bắt đầu sau 1 năm nữa là (làm tròn hai chữ số thập phân):",
+  "o": [
+   "7,54%",
+   "4,50%",
+   "2,00%",
+   "5,50%"
+  ],
+  "a": 0,
+  "e": "(1 + s2)² = (1 + s1)(1 + f) nên f = 1,055²/1,035 − 1 = 1,113025/1,035 − 1 ≈ 7,54%. Mức 4,50% là trung bình cộng hai lãi suất giao ngay; 2,00% là chênh lệch; 5,50% là lãi suất giao ngay 2 năm.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-025",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 3,
+  "q": "Trái phiếu kỳ hạn 2 năm, mệnh giá 100.000 đồng, coupon 6%/năm trả mỗi năm. Lãi suất giao ngay kỳ hạn 1 năm là 4,5%, kỳ hạn 2 năm là 5,0%. Giá trái phiếu theo phương pháp không có cơ hội kinh doanh chênh lệch (làm tròn đến đồng) là:",
+  "o": [
+   "101.859 đồng",
+   "102.809 đồng",
+   "101.887 đồng",
+   "100.000 đồng"
+  ],
+  "a": 2,
+  "e": "Chiết khấu từng dòng tiền theo lãi suất giao ngay của kỳ hạn tương ứng: P = 6.000/1,045 + 106.000/1,05² = 5.741,63 + 96.145,12 ≈ 101.887 đồng. Mức 101.859 là dùng chung lãi suất 5,0% cho cả hai kỳ; 102.809 là dùng chung 4,5%; 100.000 là nhầm giá bằng mệnh giá.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-026",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 3,
+  "q": "Trái phiếu doanh nghiệp còn 3 năm đến đáo hạn có lợi suất đáo hạn 7,4%. Lợi suất trái phiếu kho bạc cùng kỳ hạn là 4,3% và lãi suất hoán đổi chuẩn cùng kỳ hạn là 4,8%. Chênh lệch G và chênh lệch I của trái phiếu lần lượt là:",
+  "o": [
+   "2,6% và 3,1%",
+   "3,1% và 2,6%",
+   "3,1% và 0,5%",
+   "0,5% và 2,6%"
+  ],
+  "a": 1,
+  "e": "Chênh lệch G = YTM − lợi suất trái phiếu kho bạc = 7,4% − 4,3% = 3,1%; chênh lệch I = YTM − lãi suất hoán đổi = 7,4% − 4,8% = 2,6%. Mức 0,5% là chênh lệch giữa lãi suất hoán đổi và lợi suất kho bạc.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-027",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 2,
+  "q": "Xét các phát biểu về đặc điểm biến động giá trái phiếu:\nI. Giá trái phiếu thay đổi ngược chiều với lợi suất yêu cầu.\nII. Với thay đổi lãi suất nhỏ, phần trăm thay đổi giá khi lãi suất tăng và khi lãi suất giảm gần như bằng nhau.\nIII. Với thay đổi lãi suất lớn, phần trăm tăng giá khi lãi suất giảm nhỏ hơn phần trăm giảm giá khi lãi suất tăng cùng mức.\nCác phát biểu đúng là:",
+  "o": [
+   "I, II và III",
+   "Chỉ II và III",
+   "Chỉ I",
+   "Chỉ I và II"
+  ],
+  "a": 3,
+  "e": "Phát biểu III sai: do đường giá – lợi suất lồi, với thay đổi lớn thì phần trăm tăng giá khi lãi suất giảm LỚN hơn phần trăm giảm giá khi lãi suất tăng cùng mức. Phát biểu I và II đúng.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-028",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 2,
+  "q": "Nhà đầu tư dự đoán lãi suất thị trường sẽ tăng trong thời gian tới. Cách cơ cấu danh mục trái phiếu nào sau đây phù hợp?",
+  "o": [
+   "Chọn trái phiếu coupon cao, kỳ hạn ngắn và duration nhỏ để hạn chế mức giảm giá",
+   "Chọn trái phiếu coupon thấp, kỳ hạn dài và duration lớn để hưởng lợi khi giá tăng",
+   "Tăng tỷ trọng trái phiếu zero coupon có thời gian còn lại dài nhất trong danh mục",
+   "Cơ cấu lại danh mục để duration danh mục lớn nhất có thể so với chỉ số tham chiếu"
+  ],
+  "a": 0,
+  "e": "Khi dự đoán lãi suất tăng, giá trái phiếu giảm; trái phiếu coupon cao, kỳ hạn ngắn, duration nhỏ giảm giá ít nhất. Duration lớn chỉ phù hợp khi dự đoán lãi suất giảm.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-029",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 2,
+  "q": "Điểm khác biệt cơ bản giữa Macaulay duration và dòng tiền bình quân gia quyền (WACF) là:",
+  "o": [
+   "Duration dùng giá trị danh nghĩa của dòng tiền làm trọng số, còn WACF dùng giá trị hiện tại",
+   "Duration dùng giá trị hiện tại của dòng tiền làm trọng số, còn WACF dùng giá trị danh nghĩa",
+   "Duration chỉ tính dòng tiền hoàn trả gốc, còn WACF tính cả coupon lẫn gốc",
+   "Duration bỏ qua coupon, còn WACF chỉ tính các dòng tiền coupon"
+  ],
+  "a": 1,
+  "e": "Macaulay duration cải tiến WACF bằng cách lấy giá trị hiện tại của từng dòng tiền làm trọng số thay vì giá trị danh nghĩa; cả hai đều tính mọi dòng tiền gồm coupon và gốc.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-030",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 2,
+  "q": "Duration được dùng để ước lượng thay đổi giá trái phiếu dựa trên giả định nào sau đây?",
+  "o": [
+   "Lãi suất thay đổi ở mức lớn và thay đổi khác nhau giữa các kỳ hạn",
+   "Coupon của trái phiếu thay đổi cùng chiều với lãi suất thị trường",
+   "Coupon luôn được tái đầu tư với lãi suất đúng bằng lãi suất coupon",
+   "Lãi suất thay đổi ở mức nhỏ và thay đổi như nhau đối với mọi kỳ hạn"
+  ],
+  "a": 3,
+  "e": "Duration là xấp xỉ tuyến tính nên chỉ chính xác với thay đổi lãi suất nhỏ và song song trên toàn đường cong lợi suất.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-031",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 2,
+  "q": "Khi lãi suất thị trường biến động lớn, nếu chỉ dùng duration điều chỉnh để ước tính thay đổi giá của trái phiếu trơn thì kết quả sẽ:",
+  "o": [
+   "Đánh giá thấp mức tăng giá khi lãi suất giảm và đánh giá cao mức giảm giá khi lãi suất tăng",
+   "Đánh giá cao mức tăng giá khi lãi suất giảm và đánh giá thấp mức giảm giá khi lãi suất tăng",
+   "Cho kết quả chính xác vì duration đã phản ánh đầy đủ độ lồi của trái phiếu",
+   "Đánh giá cao cả mức tăng giá lẫn mức giảm giá với cùng một sai số tuyệt đối"
+  ],
+  "a": 0,
+  "e": "Quan hệ giá – lợi suất là đường cong lồi còn duration là xấp xỉ bằng đường thẳng, nên giá thực luôn cao hơn ước tính: tăng nhiều hơn khi lãi suất giảm và giảm ít hơn khi lãi suất tăng.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-032",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 2,
+  "q": "Lãi suất giao ngay (spot rate) kỳ hạn t được hiểu là:",
+  "o": [
+   "Lãi suất coupon của trái phiếu chính phủ mới phát hành có kỳ hạn t",
+   "Lợi suất đáo hạn của trái phiếu không trả lãi định kỳ có kỳ hạn t",
+   "Lãi suất ngắn hạn một năm dự kiến sẽ áp dụng tại thời điểm t trong tương lai",
+   "Lợi suất hiện hành của trái phiếu trả lãi định kỳ có kỳ hạn t"
+  ],
+  "a": 1,
+  "e": "Lãi suất giao ngay kỳ hạn t chính là lợi suất đáo hạn của trái phiếu zero coupon có kỳ hạn t; lãi suất ngắn hạn dự kiến trong tương lai là lãi suất kỳ hạn.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-033",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 2,
+  "q": "Đường cong lợi suất có lãi suất trung hạn cao hơn cả lãi suất ngắn hạn lẫn lãi suất dài hạn được gọi là đường cong:",
+  "o": [
+   "Nghịch (dốc xuống)",
+   "Thường (dốc lên)",
+   "Phẳng (nằm ngang)",
+   "Lồi (dạng chuông)"
+  ],
+  "a": 3,
+  "e": "Đường cong dạng chuông có lãi suất trung hạn đạt đỉnh. Đường cong dốc xuống có lãi suất ngắn hạn cao hơn dài hạn; dốc lên thì ngược lại; phẳng thì các kỳ hạn gần bằng nhau.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-034",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 2,
+  "q": "Theo lý thuyết kỳ vọng thuần túy về cấu trúc kỳ hạn của lãi suất, đường cong lợi suất dốc lên hàm ý điều gì?",
+  "o": [
+   "Thị trường kỳ vọng lãi suất ngắn hạn trong tương lai sẽ tăng",
+   "Thị trường kỳ vọng lãi suất ngắn hạn trong tương lai sẽ giảm",
+   "Nhà đầu tư đòi thêm phần bù thanh khoản khi nắm giữ trái phiếu dài hạn",
+   "Cung trái phiếu dài hạn đang vượt cầu trong phân khúc kỳ hạn dài"
+  ],
+  "a": 0,
+  "e": "Theo lý thuyết kỳ vọng thuần túy, lãi suất dài hạn là trung bình hình học của các lãi suất ngắn hạn kỳ vọng, không có phần bù rủi ro; đường cong dốc lên nghĩa là kỳ vọng lãi suất ngắn hạn tăng.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-035",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 2,
+  "q": "Theo lý thuyết ưu tiên thanh khoản (phần bù thanh khoản), lãi suất dài hạn được xác định bằng:",
+  "o": [
+   "Trung bình các lãi suất ngắn hạn kỳ vọng và hoàn toàn không có phần bù rủi ro nào",
+   "Cung và cầu riêng của phân khúc dài hạn, độc lập với lãi suất ngắn hạn",
+   "Trung bình các lãi suất ngắn hạn kỳ vọng cộng với phần bù cho việc nắm giữ trái phiếu dài hạn",
+   "Lãi suất ngắn hạn hiện tại trừ đi phần bù thanh khoản của trái phiếu ngắn hạn"
+  ],
+  "a": 2,
+  "e": "Nhà đầu tư ưa kỳ hạn ngắn, thanh khoản cao nên đòi phần bù cho trái phiếu dài hạn; vì vậy đường cong thường dốc lên kể cả khi lãi suất ngắn hạn kỳ vọng không đổi.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-036",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 2,
+  "q": "Lý thuyết phân đoạn thị trường giải thích cấu trúc kỳ hạn của lãi suất dựa trên luận điểm nào?",
+  "o": [
+   "Lãi suất dài hạn là trung bình hình học của các lãi suất ngắn hạn kỳ vọng",
+   "Lãi suất của mỗi kỳ hạn do cung – cầu riêng của phân khúc kỳ hạn đó quyết định",
+   "Lãi suất dài hạn luôn cao hơn ngắn hạn nhờ có phần bù thanh khoản",
+   "Lãi suất mọi kỳ hạn bằng nhau nhờ hoạt động kinh doanh chênh lệch giá"
+  ],
+  "a": 1,
+  "e": "Người vay và nhà đầu tư có kỳ hạn ưa thích riêng, không dịch chuyển giữa các phân khúc, nên lãi suất từng kỳ hạn hình thành từ cung – cầu của phân khúc đó.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-037",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 2,
+  "q": "Gọi PS là giá trái phiếu thường cùng đặc điểm, PC là giá trị quyền mua lại của tổ chức phát hành, PP là giá trị quyền bán lại của nhà đầu tư. Giá trái phiếu có quyền mua lại và giá trái phiếu có quyền bán lại lần lượt được xác định là:",
+  "o": [
+   "PS + PC và PS − PP",
+   "PS − PC và PS − PP",
+   "PS + PC và PS + PP",
+   "PS − PC và PS + PP"
+  ],
+  "a": 3,
+  "e": "Quyền mua lại thuộc về tổ chức phát hành nên làm giảm giá trị với nhà đầu tư: PS − PC. Quyền bán lại thuộc về nhà đầu tư nên làm tăng giá trị: PS + PP.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-038",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 2,
+  "q": "Giá trị tối thiểu của một trái phiếu chuyển đổi được xác định bằng:",
+  "o": [
+   "Giá trị lớn hơn giữa giá trị chuyển đổi và giá trị thuần (giá trị trái phiếu thường)",
+   "Giá trị nhỏ hơn giữa giá trị chuyển đổi và giá trị thuần (giá trị trái phiếu thường)",
+   "Mệnh giá của trái phiếu, bất kể thị giá cổ phiếu cơ sở biến động ra sao",
+   "Giá trị chuyển đổi, bằng thị giá cổ phiếu nhân với tỷ lệ chuyển đổi"
+  ],
+  "a": 0,
+  "e": "Giá trái phiếu chuyển đổi không thấp hơn giá trị chuyển đổi (nếu không sẽ có cơ hội kinh doanh chênh lệch) và cũng không thấp hơn giá trị thuần của trái phiếu thường, nên giá trị tối thiểu là mức lớn hơn trong hai giá trị đó.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-039",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 2,
+  "q": "Chênh lệch Z (chênh lệch lợi suất tĩnh) của một trái phiếu được xác định như thế nào?",
+  "o": [
+   "Là hiệu số giữa lợi suất đáo hạn của trái phiếu và lợi suất trái phiếu kho bạc cùng kỳ hạn",
+   "Là hiệu số giữa lợi suất đáo hạn của trái phiếu và lãi suất hoán đổi chuẩn cùng kỳ hạn",
+   "Là mức cộng thêm vào mọi lãi suất giao ngay kho bạc để giá trị hiện tại dòng tiền bằng giá trái phiếu",
+   "Là hiệu số giữa lãi suất coupon và lợi suất hiện hành của chính trái phiếu đó"
+  ],
+  "a": 2,
+  "e": "Chênh lệch Z là mức Z cộng vào từng lãi suất giao ngay s_t trên toàn đường cong kho bạc sao cho P = Σ CF_t/(1 + s_t + Z)^t. Hai phương án dạng hiệu số lợi suất đáo hạn là chênh lệch G và chênh lệch I.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-040",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích và định giá trái phiếu",
+  "level": 2,
+  "q": "Duration hiệu dụng (effective duration) D* = (P− − P+)/(2 × P0 × Δy) đặc biệt phù hợp với loại trái phiếu nào?",
+  "o": [
+   "Trái phiếu zero coupon, vì dòng tiền chỉ phát sinh một lần khi đáo hạn",
+   "Trái phiếu kèm quyền mua lại hoặc bán lại, có dòng tiền thay đổi theo lãi suất",
+   "Trái phiếu trơn trả coupon cố định, không kèm bất kỳ quyền chọn nào",
+   "Trái phiếu hoàn trả gốc dần theo một lịch cố định đã công bố từ trước"
+  ],
+  "a": 1,
+  "e": "Duration hiệu dụng tính trực tiếp từ giá khi lợi suất tăng, giảm, nên phản ánh được việc dòng tiền thay đổi theo lãi suất ở trái phiếu có quyền chọn nhúng. Với trái phiếu trơn có dòng tiền cố định, các công thức Macaulay và điều chỉnh là đủ.",
+  "basis": "Kiến thức về trái phiếu; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-041",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích kỹ thuật",
+  "level": 1,
+  "q": "Phân tích kỹ thuật là phương pháp:",
+  "o": [
+   "Phân tích báo cáo tài chính và triển vọng ngành để ước tính giá trị nội tại của cổ phiếu rồi so với thị giá",
+   "Đánh giá tác động của tin tức vĩ mô, chính sách và tin đồn tới giá chứng khoán để ra quyết định mua bán",
+   "Định giá doanh nghiệp bằng chiết khấu dòng tiền tự do để tìm ra cổ phiếu đang bị định giá thấp",
+   "Nghiên cứu hành vi các bên tham gia thị trường qua biến động giá và khối lượng giao dịch để xác định xu thế và thời điểm đầu tư"
+  ],
+  "a": 3,
+  "e": "Phân tích kỹ thuật dựa trên dữ liệu giá và khối lượng giao dịch quá khứ để nhận diện xu thế và chọn thời điểm mua bán. Các phương án còn lại mô tả phân tích cơ bản, phân tích theo tin tức và định giá chiết khấu dòng tiền.",
+  "basis": "Khái niệm phân tích kỹ thuật; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-042",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích kỹ thuật",
+  "level": 1,
+  "q": "Trong ba quan điểm phân tích đầu tư (phân tích giá trị, phân tích cung cầu, phân tích theo diễn biến thông tin), phân tích kỹ thuật thuộc quan điểm nào?",
+  "o": [
+   "Phân tích cung cầu",
+   "Phân tích giá trị",
+   "Phân tích theo diễn biến thông tin",
+   "Phân tích danh mục"
+  ],
+  "a": 0,
+  "e": "Phân tích giá trị là phân tích cơ bản, phân tích cung cầu là phân tích kỹ thuật, còn phân tích theo diễn biến thông tin dựa vào tác động của tin tức (may rủi).",
+  "basis": "Các quan điểm phân tích đầu tư; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-043",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích kỹ thuật",
+  "level": 2,
+  "q": "Hạn chế nào của phân tích cơ bản khiến nhà đầu tư thường dùng thêm phân tích kỹ thuật?",
+  "o": [
+   "Không sử dụng số liệu trên báo cáo tài chính của doanh nghiệp được phân tích",
+   "Xung đột với phân tích kỹ thuật về nguyên tắc nên không thể dùng kết hợp",
+   "Bỏ qua yếu tố tâm lý của các bên tham gia thị trường và khó xác định thời điểm vào, ra",
+   "Chỉ phù hợp với các quyết định đầu tư ngắn hạn trong vài phiên giao dịch"
+  ],
+  "a": 2,
+  "e": "Phân tích cơ bản khó ước tính chính xác giá trị nội tại, bỏ qua tâm lý thị trường và khó chọn thời điểm giao dịch ngắn hạn. Nó là nền tảng và có thể kết hợp với phân tích kỹ thuật.",
+  "basis": "Hạn chế của phân tích cơ bản; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-044",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích kỹ thuật",
+  "level": 2,
+  "q": "Theo cách diễn giải thông thường của phân tích kỹ thuật, giá mở cửa (Open) của một phiên phản ánh điều gì?",
+  "o": [
+   "Mức độ thỏa mãn của người mua và người bán trong suốt phiên giao dịch",
+   "Tâm lý của thị trường ở phiên trước và ảnh hưởng của tâm lý đó trước thời điểm mở cửa",
+   "Tâm lý giao dịch tổng hợp của toàn bộ phiên giao dịch, thể hiện ở cuối phiên",
+   "Xu thế tăng mạnh nhất trong phiên khi bên mua chiếm ưu thế hoàn toàn"
+  ],
+  "a": 1,
+  "e": "Giá mở cửa phản ánh tâm lý phiên trước và các yếu tố ảnh hưởng trước khi mở cửa. Giá cao nhất thể hiện bên mua thắng thế, giá đóng cửa phản ánh tâm lý giao dịch trong phiên, khối lượng phản ánh mức độ thỏa mãn của hai bên.",
+  "basis": "Các yếu tố trên biểu đồ giá; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-045",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích kỹ thuật",
+  "level": 1,
+  "q": "Trên biểu đồ nến Nhật, phần thân nến (real body) được giới hạn bởi hai mức giá nào?",
+  "o": [
+   "Giá cao nhất và giá thấp nhất",
+   "Giá cao nhất và giá đóng cửa",
+   "Giá mở cửa và giá thấp nhất",
+   "Giá mở cửa và giá đóng cửa"
+  ],
+  "a": 3,
+  "e": "Thân nến nằm giữa giá mở cửa và giá đóng cửa; bóng trên kéo tới giá cao nhất và bóng dưới kéo tới giá thấp nhất.",
+  "basis": "Biểu đồ nến Nhật; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-046",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích kỹ thuật",
+  "level": 2,
+  "q": "Mẫu nến búa (hammer) có đặc điểm nào sau đây?",
+  "o": [
+   "Xuất hiện trong xu thế giảm, thân nhỏ, bóng dưới dài và bóng trên rất nhỏ hoặc không có",
+   "Xuất hiện trong xu thế tăng, thân dài, bóng trên dài và bóng dưới rất nhỏ hoặc không có",
+   "Giá đóng cửa bằng giá mở cửa, bóng trên và bóng dưới dài tương đương nhau",
+   "Xuất hiện trong xu thế giảm, thân dài, hầu như không có bóng ở cả hai phía"
+  ],
+  "a": 0,
+  "e": "Hammer thường xuất hiện sau xu thế giảm, thân nhỏ ở phía trên, bóng dưới dài cho thấy lực mua đẩy giá lên sau khi bị bán mạnh, báo hiệu khả năng đảo chiều tăng.",
+  "basis": "Mẫu nến đảo chiều; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-047",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích kỹ thuật",
+  "level": 2,
+  "q": "Đặc điểm nhận dạng chính của mẫu nến Doji là:",
+  "o": [
+   "Thân nến rất dài, giá đóng cửa bằng giá cao nhất và giá mở cửa bằng giá thấp nhất",
+   "Bóng dưới dài gấp nhiều lần thân nến và thường xuất hiện ở cuối xu thế giảm",
+   "Giá đóng cửa bằng hoặc gần bằng giá mở cửa nên thân nến rất nhỏ, thể hiện sự giằng co cung cầu",
+   "Giá mở cửa có khoảng trống so với phiên trước, thân nến dài và không có bóng"
+  ],
+  "a": 2,
+  "e": "Doji có giá đóng cửa gần như bằng giá mở cửa, thân nến rất nhỏ, phản ánh bên mua và bên bán giằng co. Các phương án còn lại mô tả nến thân dài không bóng, nến búa và nến có khoảng trống giá.",
+  "basis": "Mẫu nến Nhật; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-048",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích kỹ thuật",
+  "level": 1,
+  "q": "Mức hỗ trợ (support) trong phân tích kỹ thuật là:",
+  "o": [
+   "Mức giá mà lực bán đủ lớn để thỏa mãn các mức chào mua, làm giá ngừng tăng trong một thời gian tương đối dài",
+   "Mức giá mà lực mua đủ lớn để thỏa mãn các mức chào bán, làm giá ngừng giảm trong một thời gian tương đối dài",
+   "Mức giá sàn do Sở giao dịch quy định dựa trên giá tham chiếu và biên độ dao động trong phiên",
+   "Mức giá mà tổ chức phát hành cam kết mua lại cổ phiếu khi giá thị trường giảm sâu"
+  ],
+  "a": 1,
+  "e": "Hỗ trợ là vùng giá mà lực cầu đủ mạnh để giá ngừng giảm; kháng cự là trường hợp ngược lại. Giá sàn do Sở quy định và cam kết mua lại của tổ chức phát hành là các khái niệm khác.",
+  "basis": "Hỗ trợ và kháng cự; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-049",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích kỹ thuật",
+  "level": 2,
+  "q": "Dấu hiệu nào sau đây cho thấy một xu thế tăng giá đã kết thúc?",
+  "o": [
+   "Đỉnh sau cao hơn đỉnh trước và đáy sau cao hơn đáy trước",
+   "Đáy sau cao hơn đáy trước và khối lượng giao dịch tăng dần",
+   "Giá đóng cửa của phiên hôm nay cao hơn giá đóng cửa phiên hôm trước",
+   "Đỉnh sau thấp hơn đỉnh trước và đáy sau thấp hơn đáy trước"
+  ],
+  "a": 3,
+  "e": "Xu thế tăng gồm các đỉnh và đáy sau cao hơn đỉnh và đáy trước. Khi cả đỉnh và đáy sau đều thấp hơn trước, xu thế tăng đã bị phá vỡ và chuyển sang xu thế giảm.",
+  "basis": "Xu thế giá; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-050",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích kỹ thuật",
+  "level": 2,
+  "q": "Giá cổ phiếu tăng liên tục qua nhiều phiên nhưng khối lượng giao dịch giảm dần. Theo phân tích kỹ thuật, điều này cho thấy:",
+  "o": [
+   "Khối lượng không xác nhận xu thế, cảnh báo đà tăng đang suy yếu",
+   "Khối lượng xác nhận xu thế, bên mua đang thắng thế và giá sẽ tiếp tục tăng",
+   "Xu thế tăng được xác nhận mạnh hơn vì nguồn cung cổ phiếu đang cạn dần",
+   "Bên bán đã chiếm ưu thế hoàn toàn nên giá chắc chắn giảm ngay phiên sau"
+  ],
+  "a": 0,
+  "e": "Khối lượng chỉ xác nhận xu thế khi tăng cùng chiều với xu thế. Giá tăng mà khối lượng giảm là phân kỳ, cảnh báo xu thế suy yếu, nhưng không chắc chắn đảo chiều ngay.",
+  "basis": "Khối lượng giao dịch và xu thế; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C22-051",
+  "part": "CM",
+  "subject": "PT",
+  "topic": "Phân tích kỹ thuật",
+  "level": 2,
+  "q": "Những mô hình giá nào sau đây là mô hình đảo chiều?\nI. Mô hình đầu – vai.\nII. Mô hình hai đỉnh, hai đáy.\nIII. Mô hình mở rộng.\nIV. Mô hình cờ.",
+  "o": [
+   "I, II và IV",
+   "II, III và IV",
+   "I, II và III",
+   "I, III và IV"
+  ],
+  "a": 2,
+  "e": "Mô hình đảo chiều gồm đầu – vai, hai đỉnh/hai đáy, ba đỉnh/ba đáy và mô hình mở rộng. Mô hình cờ là mô hình tiếp tục xu thế.",
+  "basis": "Mô hình giá; giáo trình SRTC (khung chương trình)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ }
+]

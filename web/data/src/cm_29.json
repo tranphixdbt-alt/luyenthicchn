@@ -1,0 +1,262 @@
+[
+  {
+    "id": "C29-001",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 1,
+    "q": "Bộ báo cáo tài chính năm của doanh nghiệp theo chế độ kế toán Việt Nam gồm những thành phần nào?",
+    "o": [
+      "Báo cáo tình hình tài chính, báo cáo kết quả kinh doanh, báo cáo lưu chuyển tiền tệ và thuyết minh báo cáo tài chính",
+      "Báo cáo tình hình tài chính, báo cáo kết quả kinh doanh, báo cáo thuế và báo cáo thường niên",
+      "Báo cáo kết quả kinh doanh, báo cáo lưu chuyển tiền tệ, báo cáo quản trị và báo cáo nhân sự",
+      "Báo cáo tình hình tài chính, báo cáo kiểm toán nội bộ, báo cáo quản trị công ty và thuyết minh"
+    ],
+    "a": 0,
+    "e": "Bộ báo cáo tài chính năm gồm bốn phần: báo cáo tình hình tài chính (bảng cân đối kế toán), báo cáo kết quả hoạt động kinh doanh, báo cáo lưu chuyển tiền tệ và thuyết minh báo cáo tài chính. Báo cáo thuế, thường niên, quản trị hay nhân sự không thuộc bộ báo cáo này.",
+    "basis": "Hệ thống báo cáo tài chính doanh nghiệp; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C29-002",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 1,
+    "q": "Để người sử dụng tin cậy và so sánh được, thông tin trên báo cáo tài chính phải bảo đảm yêu cầu nào sau đây?",
+    "o": [
+      "Chỉ nêu những thông tin có lợi để giữ ổn định giá cổ phiếu",
+      "Trung thực, khách quan, đầy đủ, kịp thời và dễ hiểu",
+      "Ưu tiên số ước tính của ban lãnh đạo hơn số liệu thực tế phát sinh",
+      "Chỉ trình bày số liệu đã được kiểm toán chấp nhận toàn phần"
+    ],
+    "a": 1,
+    "e": "Thông tin tài chính phải trung thực, khách quan, đầy đủ, kịp thời và dễ hiểu. Việc chỉ nêu thông tin có lợi hay ưu tiên số ước tính vi phạm tính trung thực; yêu cầu kiểm toán chấp nhận toàn phần không phải là nguyên tắc lập báo cáo.",
+    "basis": "Yêu cầu đối với thông tin trên báo cáo tài chính; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C29-003",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 2,
+    "q": "Chất lượng thông tin trên báo cáo tài chính chịu ảnh hưởng trực tiếp của nhóm chủ thể nào?",
+    "o": [
+      "Chỉ nhóm cổ đông lớn nắm giữ trên 5% vốn cổ phần",
+      "Chỉ kiểm toán viên độc lập ký báo cáo kiểm toán",
+      "Ban lãnh đạo, kiểm toán viên, cơ quan quản lý và cổ đông",
+      "Chỉ cơ quan thuế và cơ quan thống kê địa phương"
+    ],
+    "a": 2,
+    "e": "Chất lượng báo cáo phụ thuộc người lập (ban lãnh đạo), người kiểm tra (kiểm toán viên), người giám sát (cơ quan quản lý nhà nước) và sức ép giám sát từ cổ đông; không chỉ một chủ thể đơn lẻ quyết định.",
+    "basis": "Nhân tố ảnh hưởng chất lượng báo cáo tài chính; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C29-004",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 2,
+    "q": "Thông tin nào sau đây được lấy từ báo cáo kết quả hoạt động kinh doanh chứ không phải từ bảng cân đối kế toán?",
+    "o": [
+      "Hàng tồn kho tại ngày kết thúc kỳ",
+      "Giá vốn hàng bán của cả kỳ",
+      "Vay dài hạn tại ngày kết thúc kỳ",
+      "Vốn chủ sở hữu tại ngày kết thúc kỳ"
+    ],
+    "a": 1,
+    "e": "Báo cáo kết quả kinh doanh phản ánh doanh thu, chi phí, lợi nhuận phát sinh trong một kỳ, trong đó có giá vốn hàng bán. Hàng tồn kho, vay dài hạn và vốn chủ sở hữu là số dư tại một thời điểm, thuộc bảng cân đối kế toán.",
+    "basis": "Nội dung các báo cáo tài chính; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C29-005",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 1,
+    "q": "Phần thuyết minh báo cáo tài chính có vai trò chủ yếu nào?",
+    "o": [
+      "Thay thế bảng cân đối kế toán khi doanh nghiệp có quy mô nhỏ",
+      "Công bố kế hoạch kinh doanh và mục tiêu lợi nhuận năm tiếp theo",
+      "Trình bày kết quả kiểm toán nội bộ và đánh giá rủi ro quản trị",
+      "Nêu chính sách kế toán áp dụng và chi tiết hóa các khoản mục trên báo cáo khác"
+    ],
+    "a": 3,
+    "e": "Thuyết minh trình bày chính sách kế toán áp dụng và giải thích, chi tiết hóa các khoản mục trên các báo cáo chính; không thay thế báo cáo chính, không phải kế hoạch kinh doanh hay kết quả kiểm toán nội bộ.",
+    "basis": "Vai trò của thuyết minh báo cáo tài chính; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C29-006",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 3,
+    "q": "Một tài sản cố định có nguyên giá 480 tỷ đồng và hao mòn lũy kế 190 tỷ đồng. Giá trị còn lại của tài sản cố định (số ghi trên bảng cân đối) là",
+    "o": [
+      "190 tỷ đồng",
+      "290 tỷ đồng",
+      "480 tỷ đồng",
+      "670 tỷ đồng"
+    ],
+    "a": 1,
+    "e": "Giá trị còn lại = nguyên giá − hao mòn lũy kế = 480 − 190 = 290 tỷ đồng; 670 là cộng nhầm, 190 là chỉ phần hao mòn, 480 là nguyên giá.",
+    "basis": "Tài sản cố định trên bảng cân đối kế toán; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C29-007",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 3,
+    "q": "Trong năm, công ty có lưu chuyển tiền thuần từ hoạt động kinh doanh 140 tỷ đồng, từ hoạt động đầu tư −85 tỷ đồng, từ hoạt động tài chính +25 tỷ đồng; tiền và tương đương tiền đầu năm 60 tỷ đồng. Tiền và tương đương tiền cuối năm là",
+    "o": [
+      "80 tỷ đồng",
+      "90 tỷ đồng",
+      "140 tỷ đồng",
+      "310 tỷ đồng"
+    ],
+    "a": 2,
+    "e": "Lưu chuyển tiền thuần = 140 − 85 + 25 = 80; tiền cuối năm = 60 + 80 = 140 tỷ đồng. 80 quên cộng tiền đầu năm; 90 trừ nhầm luồng tài chính; 310 cộng giá trị tuyệt đối của mọi luồng.",
+    "basis": "Báo cáo lưu chuyển tiền tệ: ba nhóm hoạt động; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C29-008",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá trái phiếu",
+    "level": 2,
+    "q": "Công ty cổ phần X phát hành trái phiếu kỳ hạn 5 năm, thu về 500 tỷ đồng tiền mặt (bỏ qua chi phí phát hành). Ngay sau khi phát hành, tác động nào đúng đến bảng cân đối kế toán của X?",
+    "o": [
+      "Vốn chủ sở hữu tăng 500 tỷ đồng, nợ phải trả không đổi",
+      "Nợ phải trả tăng 500 tỷ đồng, vốn chủ sở hữu giảm 500 tỷ đồng, tổng tài sản không đổi",
+      "Nợ phải trả tăng 500 tỷ đồng, tiền tăng 500 tỷ đồng, tổng tài sản tăng 500 tỷ đồng, vốn chủ sở hữu không đổi",
+      "Nợ phải trả tăng 500 tỷ đồng, tổng tài sản không đổi vì tiền chỉ thay đổi hình thức tài sản"
+    ],
+    "a": 2,
+    "e": "Phát hành trái phiếu là vay nợ: nợ phải trả tăng 500 tỷ, tiền (tài sản) tăng 500 tỷ nên tổng tài sản tăng 500 tỷ; vốn chủ sở hữu không đổi vì người mua trái phiếu là chủ nợ, không phải cổ đông.",
+    "basis": "Ảnh hưởng của phát hành trái phiếu đến bảng cân đối kế toán; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C29-009",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá trái phiếu",
+    "level": 2,
+    "q": "Khi trái chủ thực hiện quyền chuyển đổi trái phiếu chuyển đổi thành cổ phiếu, hệ quả nào sau đây đúng?",
+    "o": [
+      "Nợ phải trả giảm, vốn chủ sở hữu tăng, cổ đông hiện hữu bị pha loãng quyền sở hữu",
+      "Nợ phải trả giảm, vốn chủ sở hữu tăng, cổ đông hiện hữu không bị ảnh hưởng vì không huy động thêm tiền mới",
+      "Nợ phải trả giảm, trái phiếu được thanh toán lại gốc bằng tiền nên tổng tài sản giảm",
+      "Nợ phải trả không đổi, vốn chủ sở hữu tăng, cổ đông hiện hữu bị pha loãng quyền sở hữu"
+    ],
+    "a": 0,
+    "e": "Khi chuyển đổi, nợ (trái phiếu) giảm và vốn cổ phần tăng tương ứng, trái chủ nhận cổ phiếu chứ không nhận lại tiền gốc; số cổ phiếu tăng làm pha loãng tỷ lệ sở hữu và EPS của cổ đông hiện hữu; doanh nghiệp cũng mất khoản chi phí lãi vay được trừ thuế nhưng hệ số nợ giảm.",
+    "basis": "Chuyển đổi trái phiếu chuyển đổi thành cổ phiếu; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C29-010",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá trái phiếu",
+    "level": 2,
+    "q": "Nếu dự kiến lãi suất thị trường sẽ tăng trong những năm tới, cơ cấu lãi suất nào của trái phiếu có lợi cho tổ chức phát hành?",
+    "o": [
+      "Lãi suất thả nổi theo lãi suất tham chiếu",
+      "Lãi suất thả nổi có áp dụng mức sàn",
+      "Lãi suất cố định chốt từ lúc phát hành",
+      "Lãi suất điều chỉnh theo chỉ số lạm phát"
+    ],
+    "a": 2,
+    "e": "Lãi suất tăng thì khoản lãi cố định đã chốt trở nên thấp hơn mặt bằng mới, nhà phát hành có lợi; các cơ cấu thả nổi, có sàn hoặc gắn lạm phát sẽ chuyển phần tăng lãi suất thành chi phí cao hơn cho nhà phát hành.",
+    "basis": "Cơ cấu lãi suất trái phiếu và kỳ vọng lãi suất; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C29-011",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá trái phiếu",
+    "level": 3,
+    "q": "Công trái mệnh giá 100.000 đồng, kỳ hạn 5 năm, lãi gộp 50%/5 năm trả một lần khi đáo hạn (tổng nhận 150.000 đồng), còn 3 năm đến hạn, đang bán giá 118.000 đồng. Lãi suất tiết kiệm kỳ hạn 3 năm là 9%/năm (ghép lãi hằng năm). Nếu chỉ so sánh lợi suất, có nên mua công trái không?",
+    "o": [
+      "Nên mua, vì lãi gộp 50%/5 năm tương đương 10%/năm, cao hơn 9%",
+      "Không nên mua, vì giá mua 118.000 đồng cao hơn mệnh giá 100.000 đồng",
+      "Nên mua, vì sau 3 năm nhận 150.000 đồng, nhiều hơn giá mua 118.000 đồng",
+      "Không nên mua, vì sau 3 năm công trái chỉ trả 150.000 đồng, thấp hơn khoảng 152.813 đồng nếu gửi tiết kiệm"
+    ],
+    "a": 3,
+    "e": "Gửi tiết kiệm 118.000 đồng: 118.000 × 1,09³ ≈ 152.813 đồng sau 3 năm. Công trái chỉ trả 150.000 đồng nên lợi suất thực hiện ≈ (150.000/118.000)^(1/3) − 1 ≈ 8,33%/năm, thấp hơn 9%, vì vậy không nên mua. Lãi gộp 50%/5 năm tương đương 8,45%/năm (không phải 10%) tính theo mệnh giá, và mua cao hơn mệnh giá còn làm giảm lợi suất.",
+    "basis": "So sánh lợi suất trái phiếu với lãi suất tiết kiệm; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C29-012",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá trái phiếu",
+    "level": 3,
+    "q": "Nhà đầu tư mua trái phiếu mệnh giá 1.000 USD, lãi suất coupon 10%/năm trả mỗi 6 tháng, còn 6 năm đến đáo hạn, giá 920 USD và trả thêm phí môi giới 0,4% giá mua (tổng chi 923,68 USD), giữ đến đáo hạn. Lợi suất đáo hạn danh nghĩa theo năm (bằng 2 lần lợi suất mỗi kỳ 6 tháng) sau khi tính phí xấp xỉ",
+    "o": [
+      "10,00%/năm",
+      "11,81%/năm",
+      "11,90%/năm",
+      "12,16%/năm"
+    ],
+    "a": 1,
+    "e": "12 kỳ, coupon 50 USD/kỳ; giải 923,68 = 50 × [1 − (1 + r)^−12]/r + 1.000/(1 + r)^12 cho r ≈ 5,906%/kỳ, tức ≈ 11,81%/năm. 11,90% là lợi suất khi chưa tính phí (phí làm lợi suất giảm); 12,16% là lợi suất thực tế năm ((1 + r)² − 1); 10,00% là lãi suất coupon.",
+    "basis": "Lợi suất đáo hạn có chi phí giao dịch, trái phiếu trả lãi nửa năm; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C29-013",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá trái phiếu",
+    "level": 3,
+    "q": "Bốn trái phiếu cùng mệnh giá, cùng lợi suất đáo hạn 9%/năm, trả lãi hằng năm: (X) coupon 12%, còn 15 năm; (Y) coupon 12%, còn 10 năm; (Z) không trả lãi, còn 15 năm; (W) coupon 6%, còn 15 năm. Thứ tự duration (Macaulay) từ lớn nhất đến nhỏ nhất là",
+    "o": [
+      "Z, W, X, Y",
+      "Y, X, W, Z",
+      "Z, X, W, Y",
+      "W, Z, X, Y"
+    ],
+    "a": 0,
+    "e": "Cùng lợi suất và cùng kỳ hạn, coupon càng thấp thì duration càng lớn; cùng coupon, kỳ hạn càng dài thì duration càng lớn. Tính ra: Z = 15,00 năm; W ≈ 9,54; X ≈ 8,33; Y ≈ 6,64.",
+    "basis": "Các yếu tố ảnh hưởng đến duration của trái phiếu; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  }
+]

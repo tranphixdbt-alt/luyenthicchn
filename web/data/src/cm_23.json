@@ -1,0 +1,702 @@
+[
+  {
+    "id": "C23-001",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 1,
+    "q": "Các mô hình tiếp tục (như cờ, tam giác, hình chữ nhật) thường có đặc điểm nào sau đây?",
+    "o": [
+      "Hình thành trong nhiều năm, biên độ giá rộng và báo hiệu xu thế trước đó đã kết thúc",
+      "Hình thành trong thời gian ngắn, biên độ giá hẹp, sau đó giá thường đi tiếp theo xu thế trước đó",
+      "Chỉ xuất hiện ở đỉnh giá và luôn báo hiệu giá đảo chiều giảm mạnh sau đó",
+      "Khi giá phá vỡ mô hình thì xu thế trước đó chắc chắn đảo chiều theo hướng ngược lại"
+    ],
+    "a": 1,
+    "e": "Mô hình tiếp tục là giai đoạn tạm nghỉ của xu thế: quy mô nhỏ, thời gian hình thành ngắn, biên độ giá hẹp, sau đó giá đi tiếp theo hướng cũ. Mô hình đảo chiều mới thường lớn và kéo dài hơn.",
+    "basis": "Phân loại mô hình giá trong phân tích kỹ thuật; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-002",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Với mô hình đầu – vai đỉnh, tín hiệu bán được coi là xác nhận khi nào?",
+    "o": [
+      "Ngay khi giá hồi lên tạo vai phải thấp hơn đỉnh đầu, dù chưa chạm đường viền cổ",
+      "Khi giá xuyên xuống dưới đường viền cổ nối hai đáy nằm giữa vai trái, đầu và vai phải",
+      "Khi giá vượt lên trên đỉnh đầu cùng khối lượng giao dịch tăng mạnh trong phiên",
+      "Khi giá vừa tạo đỉnh đầu cao hơn vai trái với khối lượng giao dịch rất lớn"
+    ],
+    "a": 1,
+    "e": "Mô hình đầu – vai chỉ hoàn thành khi giá phá xuống dưới đường viền cổ; trước đó mới chỉ là dấu hiệu dự báo. Giá mục tiêu được đo bằng khoảng cách từ đỉnh đầu đến đường viền cổ, trừ xuống từ điểm phá vỡ.",
+    "basis": "Mô hình đầu – vai (đảo chiều); Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-003",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 1,
+    "q": "Trong cách phân nhóm chỉ báo kỹ thuật, RSI và Stochastic Oscillator thuộc nhóm nào?",
+    "o": [
+      "Chỉ báo xu thế, làm trơn giá để xác định hướng đi của xu thế dài hạn",
+      "Chỉ báo hình mẫu, nhận diện các mô hình đảo chiều trên đồ thị giá",
+      "Chỉ báo động lượng, đo tốc độ và sức mạnh của đà tăng giảm giá",
+      "Chỉ báo tâm lý, dựa trên số cổ phiếu tăng giá và giảm giá toàn thị trường"
+    ],
+    "a": 2,
+    "e": "RSI và Stochastic là các bộ dao động đo động lượng (tốc độ thay đổi giá), thường dùng để nhận biết vùng mua quá mức, bán quá mức và phân kỳ. Đường trung bình động, MACD thường xếp vào nhóm xu thế.",
+    "basis": "Phân nhóm chỉ báo kỹ thuật; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-004",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Khi dùng MACD, so sánh hai loại tín hiệu giao cắt, nhận định nào sau đây đúng?",
+    "o": [
+      "MACD cắt đường số 0 là sự khẳng định xu thế, thường đến muộn hơn lúc MACD cắt đường tín hiệu",
+      "MACD cắt đường số 0 luôn đến sớm hơn lúc MACD cắt đường tín hiệu, nên là tín hiệu nhạy nhất",
+      "MACD chỉ đo mức độ biến động của giá, không cho tín hiệu mua hoặc bán chứng khoán",
+      "MACD cắt đường số 0 từ trên xuống là tín hiệu mua, cắt từ dưới lên là tín hiệu bán"
+    ],
+    "a": 0,
+    "e": "Có hai loại giao cắt: MACD với đường tín hiệu (nhạy, đến sớm) và MACD với đường số 0 (khẳng định xu thế, đến muộn hơn). Cắt đường 0 từ dưới lên là xu thế tăng, từ trên xuống là xu thế giảm.",
+    "basis": "Ứng dụng chỉ báo MACD (Gerald Appel); Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-005",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Giá cổ phiếu đi lên chạm dải trên của Bollinger Bands rồi tiếp tục đi lên. Theo cách đọc thông thường, điều này hàm ý gì?",
+    "o": [
+      "Xu thế tăng còn tiếp diễn, chưa có dấu hiệu đảo chiều",
+      "Cổ phiếu chắc chắn đang bị bán quá mức và sẽ sớm giảm giá về đường giữa",
+      "Xu thế tăng đã đảo chiều ngay lập tức, nhà đầu tư nên bán toàn bộ",
+      "Hai dải Bollinger sắp thu hẹp sát về đường trung bình động ở giữa"
+    ],
+    "a": 0,
+    "e": "Khi giá chạm dải trên rồi đi tiếp, xu thế tăng còn tiếp diễn. Nếu giá quay đầu thì là cảnh báo suy yếu, và chắc chắn hơn khi giá rơi xuống dưới đường trung bình ở giữa dải.",
+    "basis": "Chỉ báo Bollinger Bands; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-006",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Giá cổ phiếu lập đỉnh mới cao hơn đỉnh trước, nhưng chỉ báo RSI chỉ lập đỉnh thấp hơn đỉnh RSI trước đó. Hiện tượng này cho biết điều gì?",
+    "o": [
+      "Phân kỳ tăng: lực mua đang mạnh dần lên, giá sắp bứt phá lên đỉnh mới",
+      "Phân kỳ giảm: đà tăng đang yếu đi, cảnh báo khả năng giá đảo chiều giảm",
+      "Sự xác nhận của chỉ báo: xu thế tăng chắc chắn sẽ còn kéo dài mạnh hơn",
+      "Không mang ý nghĩa gì, vì giá và RSI luôn vận động độc lập với nhau"
+    ],
+    "a": 1,
+    "e": "Giá lập đỉnh cao hơn nhưng chỉ báo động lượng lập đỉnh thấp hơn là phân kỳ giảm (phân kỳ âm): sức mạnh của bên mua đang suy giảm, đây là tín hiệu cảnh báo đảo chiều.",
+    "basis": "Phân kỳ giữa giá và chỉ báo động lượng; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-007",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Chỉ báo dòng tiền MFI vượt lên trên mức 80 thường được hiểu là gì?",
+    "o": [
+      "Cung bán đang quá lớn (vùng bán quá mức), giá có khả năng sớm hồi phục",
+      "Cầu mua đang quá mạnh (vùng mua quá mức), giá có nguy cơ điều chỉnh giảm",
+      "Xu thế giảm vừa được xác nhận mạnh bởi khối lượng giao dịch lớn",
+      "Dòng tiền đang rút khỏi cổ phiếu và giá chắc chắn sẽ giảm trong phiên sau"
+    ],
+    "a": 1,
+    "e": "MFI giống RSI nhưng có thêm trọng số khối lượng giao dịch. MFI vượt 80 là vùng cầu quá lớn (mua quá mức); MFI xuống dưới 20 là vùng cung quá lớn (bán quá mức).",
+    "basis": "Chỉ báo dòng tiền MFI; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-009",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Phát biểu nào sau đây nêu đúng một hạn chế của phân tích kỹ thuật?",
+    "o": [
+      "Không thể áp dụng cho dữ liệu giá và khối lượng giao dịch trong quá khứ của chứng khoán",
+      "Bắt buộc phải tính chính xác giá trị nội tại của doanh nghiệp trước khi đưa ra tín hiệu",
+      "Tín hiệu thường có độ trễ và việc nhận diện mô hình mang tính chủ quan của người phân tích",
+      "Chỉ chọn được cổ phiếu nên đầu tư mà không giúp xác định được thời điểm mua bán"
+    ],
+    "a": 2,
+    "e": "Phân tích kỹ thuật dựa trên dữ liệu lịch sử nên các chỉ báo (MA, MACD…) thường cho tín hiệu trễ; việc vẽ đường xu thế, nhận diện mô hình phụ thuộc đánh giá chủ quan của từng người.",
+    "basis": "Ưu nhược điểm của phân tích kỹ thuật; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-010",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 3,
+    "q": "SMA(10) của cổ phiếu H hôm qua là 62,0 nghìn đồng. Hôm nay giá đóng cửa là 66 nghìn đồng, và mức giá bị loại khỏi cửa sổ 10 phiên là 58 nghìn đồng. SMA(10) hôm nay là bao nhiêu?",
+    "o": [
+      "62,40 nghìn đồng",
+      "70,00 nghìn đồng",
+      "62,89 nghìn đồng",
+      "62,80 nghìn đồng"
+    ],
+    "a": 3,
+    "e": "SMA mới = SMA cũ + (giá mới − giá bị loại)/n = 62,0 + (66 − 58)/10 = 62,80 nghìn đồng. 62,40 là lấy giá mới trừ SMA cũ; 70,00 quên chia cho n; 62,89 chia cho 9.",
+    "basis": "Cập nhật đường trung bình trượt giản đơn; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-011",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 3,
+    "q": "EMA(9) của cổ phiếu P hôm qua là 52,0 nghìn đồng, giá đóng cửa hôm nay là 56,5 nghìn đồng. Với hệ số làm trơn t = 2/(n + 1), EMA(9) hôm nay là bao nhiêu?",
+    "o": [
+      "52,50 nghìn đồng",
+      "54,25 nghìn đồng",
+      "55,60 nghìn đồng",
+      "52,90 nghìn đồng"
+    ],
+    "a": 3,
+    "e": "t = 2/(9 + 1) = 0,2; EMA = 56,5 × 0,2 + 52,0 × 0,8 = 11,3 + 41,6 = 52,90 nghìn đồng. 54,25 là trung bình hai giá; 55,60 là đảo trọng số (0,8 cho giá mới); 52,50 dùng t = 1/9.",
+    "basis": "Công thức đường trung bình trượt hàm mũ; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-012",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 3,
+    "q": "Mô hình đầu – vai đỉnh có đỉnh đầu 74, đỉnh vai trái 68, đỉnh vai phải 67, đường viền cổ nằm ngang tại 60 (nghìn đồng). Khi giá phá xuống dưới đường viền cổ, giá mục tiêu tối thiểu là bao nhiêu?",
+    "o": [
+      "53 nghìn đồng",
+      "32 nghìn đồng",
+      "46 nghìn đồng",
+      "14 nghìn đồng"
+    ],
+    "a": 2,
+    "e": "Khoảng cách từ đỉnh đầu đến đường viền cổ = 74 − 60 = 14; giá mục tiêu = 60 − 14 = 46 nghìn đồng. 53 đo theo vai phải (67 − 60 = 7); 32 trừ hai lần khoảng cách; 14 chỉ là chiều cao mô hình.",
+    "basis": "Đo giá mục tiêu mô hình đầu – vai; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-013",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 3,
+    "q": "Cổ phiếu tăng mạnh từ 24 lên 36 nghìn đồng (cột cờ), sau đó tích lũy dạng cờ và bứt phá khỏi cờ ở mức 34 nghìn đồng. Giá mục tiêu theo mô hình cờ là bao nhiêu?",
+    "o": [
+      "46 nghìn đồng",
+      "48 nghìn đồng",
+      "40 nghìn đồng",
+      "22 nghìn đồng"
+    ],
+    "a": 0,
+    "e": "Chiều cao cột cờ = 36 − 24 = 12; giá mục tiêu = điểm bứt phá + chiều cao cột cờ = 34 + 12 = 46 nghìn đồng. 48 cộng chiều cao vào đỉnh cột cờ thay vì điểm bứt phá; 22 trừ thay vì cộng.",
+    "basis": "Đo giá mục tiêu mô hình cờ; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-014",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 3,
+    "q": "Cổ phiếu tăng từ đáy 32 lên đỉnh 62 nghìn đồng rồi điều chỉnh. Mức hỗ trợ tại tỉ lệ thoái lui Fibonacci 61,8% của đợt tăng là bao nhiêu?",
+    "o": [
+      "50,54 nghìn đồng",
+      "43,46 nghìn đồng",
+      "47,00 nghìn đồng",
+      "18,54 nghìn đồng"
+    ],
+    "a": 1,
+    "e": "Biên độ đợt tăng = 62 − 32 = 30; mức thoái lui 61,8% = 62 − 0,618 × 30 = 43,46 nghìn đồng. 50,54 là mức 38,2%; 47,00 là mức 50%; 18,54 chỉ là độ lớn của đoạn thoái lui.",
+    "basis": "Thoái lui Fibonacci; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-015",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 3,
+    "q": "OBV ngày 1 là 25.000 cổ phiếu. Ngày 2 giá đóng cửa tăng, khối lượng 4.200; ngày 3 giá giảm, khối lượng 3.100; ngày 4 giá tăng, khối lượng 2.600; ngày 5 giá không đổi, khối lượng 1.500; ngày 6 giá giảm, khối lượng 3.800. OBV ngày 6 bằng bao nhiêu?",
+    "o": [
+      "26.400 cổ phiếu",
+      "24.900 cổ phiếu",
+      "23.400 cổ phiếu",
+      "40.200 cổ phiếu"
+    ],
+    "a": 1,
+    "e": "OBV = 25.000 + 4.200 − 3.100 + 2.600 + 0 − 3.800 = 24.900 (ngày giá không đổi thì OBV giữ nguyên). 26.400 cộng khối lượng ngày giá không đổi; 23.400 lại trừ khối lượng ngày đó; 40.200 cộng toàn bộ khối lượng.",
+    "basis": "Chỉ báo OBV (On Balance Volume); Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-016",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 3,
+    "q": "Một phiên giao dịch có giá cao nhất 45, thấp nhất 39, đóng cửa 45 (nghìn đồng), khối lượng 15.000 cổ phiếu. Dòng tiền MF của phiên theo công thức của chỉ báo MFI là bao nhiêu?",
+    "o": [
+      "675 triệu đồng",
+      "630 triệu đồng",
+      "645 triệu đồng",
+      "585 triệu đồng"
+    ],
+    "a": 2,
+    "e": "Giá điển hình P* = (cao nhất + thấp nhất + đóng cửa)/3 = (45 + 39 + 45)/3 = 43 nghìn đồng; MF = P* × khối lượng = 43 × 15.000 = 645.000 nghìn đồng = 645 triệu đồng. 675 dùng giá đóng cửa; 630 dùng trung bình giá cao và thấp; 585 dùng giá thấp nhất.",
+    "basis": "Dòng tiền trong chỉ báo MFI; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-017",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 3,
+    "q": "SMA(20) của cổ phiếu là 40 nghìn đồng, độ lệch chuẩn giá 20 phiên là 1,2 nghìn đồng. Với dải Bollinger dùng 2 lần độ lệch chuẩn, dải trên và dải dưới lần lượt là bao nhiêu (nghìn đồng)?",
+    "o": [
+      "41,2 và 38,8",
+      "43,6 và 36,4",
+      "42,4 và 37,6",
+      "44,8 và 35,2"
+    ],
+    "a": 2,
+    "e": "Dải trên = SMA + 2σ = 40 + 2,4 = 42,4; dải dưới = SMA − 2σ = 40 − 2,4 = 37,6 nghìn đồng. 41,2/38,8 dùng 1σ; 43,6/36,4 dùng 3σ.",
+    "basis": "Công thức Bollinger Bands; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-019",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 3,
+    "q": "Danh mục gồm 4 cổ phiếu với giá trị đầu tư và mức sinh lời kỳ vọng: cổ phiếu 1: 150 triệu đồng, 8%; cổ phiếu 2: 90 triệu đồng, 12%; cổ phiếu 3: 60 triệu đồng, 15%; cổ phiếu 4: 100 triệu đồng, 11%. Mức sinh lời kỳ vọng của cả danh mục là bao nhiêu?",
+    "o": [
+      "11,50%",
+      "10,70%",
+      "42,80%",
+      "8,55%"
+    ],
+    "a": 1,
+    "e": "Tổng vốn = 400 triệu đồng. E(R) = (150×8 + 90×12 + 60×15 + 100×11)/400 = 42,8/4 = 10,70%. 11,50% là bình quân giản đơn không trọng số; 42,80 quên chia cho tổng vốn.",
+    "basis": "Mức sinh lời kỳ vọng của danh mục (bình quân gia quyền theo tỷ trọng); Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-020",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 3,
+    "q": "Mức sinh lời hằng năm của cổ phiếu thường và tín phiếu Kho bạc:\nNăm: 2015 | 2016 | 2017 | 2018 | 2019\nCổ phiếu (%): 18,0 | −12,0 | 25,5 | 9,0 | −3,0\nTín phiếu (%): 4,5 | 5,0 | 3,8 | 6,2 | 5,5\nMức bù rủi ro của cổ phiếu năm 2017 và những năm có mức bù rủi ro âm lần lượt là:",
+    "o": [
+      "21,7%; năm 2016 và 2019",
+      "29,3%; năm 2016 và 2019",
+      "21,7%; chỉ năm 2016",
+      "21,7%; năm 2016, 2018 và 2019"
+    ],
+    "a": 0,
+    "e": "Mức bù rủi ro = mức sinh lời cổ phiếu − mức sinh lời phi rủi ro. 2017: 25,5 − 3,8 = 21,7%. Các năm âm: 2016 (−12,0 − 5,0 = −17,0%) và 2019 (−3,0 − 5,5 = −8,5%); năm 2018 là 9,0 − 6,2 = +2,8% nên vẫn dương.",
+    "basis": "Mức bù rủi ro = RM − RF; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-021",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 3,
+    "q": "Danh mục P có mức sinh lời kỳ vọng 16%. Lãi suất phi rủi ro 4%, mức sinh lời kỳ vọng của danh mục thị trường 11%. Theo CAPM, hệ số beta của danh mục P là bao nhiêu?",
+    "o": [
+      "1,45",
+      "1,09",
+      "0,58",
+      "1,71"
+    ],
+    "a": 3,
+    "e": "E(RP) = Rf + βP × [E(RM) − Rf] ⇒ βP = (16% − 4%)/(11% − 4%) = 12/7 ≈ 1,71. 1,45 quên trừ lãi suất phi rủi ro (16/11); 1,09 chia (16 − 4) cho 11.",
+    "basis": "Mô hình CAPM, suy ngược beta; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-022",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 3,
+    "q": "Lãi suất phi rủi ro 4%, mức sinh lời kỳ vọng của thị trường 12%. Cổ phiếu Z đang bán giá 80 USD, beta 1,5, dự kiến trả cổ tức 5 USD vào cuối năm tới. Giả định Z được định giá hợp lý theo CAPM, giá bán dự kiến cuối năm tới là bao nhiêu?",
+    "o": [
+      "92,8 USD",
+      "87,8 USD",
+      "97,8 USD",
+      "84,6 USD"
+    ],
+    "a": 1,
+    "e": "Mức sinh lời yêu cầu = 4% + 1,5 × (12% − 4%) = 16%. Định giá hợp lý: (P1 − 80 + 5)/80 = 16% ⇒ P1 = 80 × 1,16 − 5 = 87,8 USD. 92,8 quên trừ cổ tức; 97,8 cộng thay vì trừ cổ tức; 84,6 dùng mức sinh lời thị trường 12%.",
+    "basis": "CAPM và định giá hợp lý; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-023",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 2,
+    "q": "Vốn gốc PV gửi với lãi suất i%/năm, tính lãi kép (lãi nhập gốc). Tiền lãi phát sinh riêng trong năm thứ n là:",
+    "o": [
+      "PV × (1 + i)^n × i",
+      "PV × i",
+      "PV × (1 + i)^(n−1) × i",
+      "PV × [(1 + i)^n − 1]"
+    ],
+    "a": 2,
+    "e": "Đầu năm thứ n số dư là PV × (1 + i)^(n−1), nên lãi riêng năm n = PV × (1 + i)^(n−1) × i. Với lãi đơn thì lãi mỗi năm luôn là PV × i; PV × [(1 + i)^n − 1] là tổng lãi sau n năm.",
+    "basis": "Lãi đơn và lãi kép; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-024",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 3,
+    "q": "Lãi suất danh nghĩa 12%/năm. Lãi suất thực (hiệu dụng) theo năm khi ghép lãi hằng tháng và khi ghép lãi liên tục lần lượt là bao nhiêu (làm tròn 2 chữ số thập phân)?",
+    "o": [
+      "12,55% và 12,68%",
+      "12,75% và 12,68%",
+      "12,68% và 12,75%",
+      "12,00% và 12,75%"
+    ],
+    "a": 2,
+    "e": "Ghép tháng: (1 + 0,12/12)^12 − 1 ≈ 12,68%; ghép liên tục: e^0,12 − 1 ≈ 12,75%. Tần suất ghép lãi càng cao thì lãi suất thực càng lớn; 12,55% là ghép theo quý.",
+    "basis": "Lãi suất hiệu dụng và ghép lãi liên tục; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-025",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 2,
+    "q": "Theo chuyên đề giá trị đồng tiền theo thời gian, yếu tố nào sau đây làm lãi suất chiết khấu GIẢM?",
+    "o": [
+      "Nhu cầu tiêu dùng trong hiện tại tăng lên",
+      "Tỷ lệ lạm phát kỳ vọng tăng lên",
+      "Rủi ro đối với các dòng tiền tương lai giảm xuống",
+      "Chi phí cơ hội của khoản vốn tăng lên"
+    ],
+    "a": 2,
+    "e": "Nhu cầu tiêu dùng hiện tại tăng, lạm phát kỳ vọng tăng, chi phí cơ hội tăng và rủi ro dòng tiền tăng đều làm lãi suất chiết khấu tăng; vì vậy rủi ro dòng tiền giảm thì lãi suất chiết khấu giảm.",
+    "basis": "Các yếu tố quyết định lãi suất chiết khấu; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-026",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 2,
+    "q": "Khi tính giá trị hiện tại (PV) và giá trị tương lai (FV) của dòng tiền theo chuyên đề giá trị tiền tệ theo thời gian, các giả định thông thường là:",
+    "o": [
+      "Lãi thu được được rút ra hết sau mỗi kỳ; dòng tiền phát sinh vào đầu mỗi kỳ",
+      "Lãi được tái đầu tư theo lãi suất thị trường của từng kỳ; dòng tiền phát sinh vào giữa kỳ",
+      "Toàn bộ tiền lãi được tái đầu tư với cùng mức lãi suất như vốn gốc; dòng tiền phát sinh vào cuối mỗi kỳ",
+      "Lãi suất tăng dần qua các kỳ; dòng tiền phát sinh vào cuối mỗi kỳ"
+    ],
+    "a": 2,
+    "e": "Công thức PV, FV chuẩn giả định lãi được tái đầu tư với cùng lãi suất và các dòng tiền phát sinh cuối kỳ. Nếu dòng tiền phát sinh đầu kỳ thì phải điều chỉnh thêm một kỳ lãi (niên kim đầu kỳ).",
+    "basis": "Giả định khi tính PV, FV; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-027",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 3,
+    "q": "Gửi tiết kiệm 20 triệu đồng với lãi suất năm thứ 1 là 6%, năm thứ 2 là 8%, năm thứ 3 là 10%. Số tiền nhận được sau 3 năm nếu lãi được ghép 6 tháng một lần (lãi suất kỳ bằng lãi suất năm chia 2) là bao nhiêu?",
+    "o": [
+      "25,19 triệu đồng",
+      "24,80 triệu đồng",
+      "31,72 triệu đồng",
+      "25,30 triệu đồng"
+    ],
+    "a": 3,
+    "e": "FV = 20 × (1,03)² × (1,04)² × (1,05)² ≈ 25,30 triệu đồng (mỗi năm 2 kỳ, lãi suất kỳ = lãi suất năm/2). Ghép lãi hằng năm cho 25,19; 24,80 là cộng lãi đơn 24%; 31,72 dùng cả lãi suất năm cho mỗi kỳ 6 tháng.",
+    "basis": "Giá trị tương lai với lãi suất thay đổi và ghép lãi nhiều lần; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-028",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 3,
+    "q": "Mỗi tháng gửi 500.000 đồng vào tài khoản tiết kiệm lãi suất 0,5%/tháng (lãi nhập gốc). Sau 1 năm (12 lần gửi), số dư là bao nhiêu nếu mỗi lần gửi vào ĐẦU tháng (làm tròn đến đồng)?",
+    "o": [
+      "6.198.620 đồng",
+      "6.167.781 đồng",
+      "6.000.000 đồng",
+      "6.229.613 đồng"
+    ],
+    "a": 0,
+    "e": "Dòng tiền cuối kỳ: FVA = 500.000 × [(1,005)^12 − 1]/0,005 ≈ 6.167.781 đồng. Gửi đầu tháng, mỗi khoản được thêm 1 tháng lãi: 6.167.781 × 1,005 ≈ 6.198.620 đồng. 6.000.000 là tổng số tiền gửi chưa tính lãi.",
+    "basis": "Niên kim đầu kỳ; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-029",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 3,
+    "q": "Sau 8 năm nữa bạn cần 200 triệu đồng. Lãi suất tiết kiệm 6%/năm, lãi ghép theo quý (nhập gốc); bạn gửi đều vào cuối mỗi quý. Số tiền phải gửi mỗi quý xấp xỉ là bao nhiêu?",
+    "o": [
+      "4.915.000 đồng",
+      "6.250.000 đồng",
+      "4.843.000 đồng",
+      "5.052.000 đồng"
+    ],
+    "a": 0,
+    "e": "Lãi suất quý = 6%/4 = 1,5%; n = 8 × 4 = 32 quý. Khoản gửi = FV × r/[(1 + r)^n − 1] = 200.000.000 × 0,015/(1,015^32 − 1) ≈ 4.915.419 đồng. 6.250.000 là chia đều 200 triệu cho 32 kỳ, bỏ qua lãi; 4.843.000 là khoản gửi nếu gửi đầu mỗi quý.",
+    "basis": "Giá trị tương lai của niên kim, tính khoản gửi định kỳ; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-030",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 3,
+    "q": "Bạn được chọn một trong ba phương án: (1) nhận ngay 150 triệu đồng; (2) nhận 280 triệu đồng sau 5 năm; (3) nhận 28 triệu đồng vào cuối mỗi năm trong 10 năm. Lãi suất thị trường 10%/năm. Phương án có giá trị hiện tại cao nhất và giá trị đó là:",
+    "o": [
+      "Phương án 3, PV ≈ 172,05 triệu đồng",
+      "Phương án 2, PV ≈ 173,86 triệu đồng",
+      "Phương án 3, PV = 280,00 triệu đồng",
+      "Phương án 1, PV = 150,00 triệu đồng"
+    ],
+    "a": 1,
+    "e": "PV(2) = 280/1,1^5 ≈ 173,86; PV(3) = 28 × [1 − 1,1^−10]/0,1 ≈ 172,05; PV(1) = 150. PV cao nhất là phương án 2. Tổng danh nghĩa của phương án 3 cũng là 280 nhưng các khoản nhận rải đều nên giá trị hiện tại thấp hơn.",
+    "basis": "So sánh dòng tiền bằng giá trị hiện tại; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-031",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 1,
+    "q": "Theo giáo trình, tổng mức sinh lời (giá trị tuyệt đối) của khoản đầu tư chứng khoán gồm những khoản nào?",
+    "o": [
+      "Cổ tức hoặc trái tức, lãi tiền gửi, chênh lệch giá vốn và phí lưu ký",
+      "Cổ tức hoặc trái tức, giá trị thưởng, chênh lệch giá vốn và giá trị quyền mua (nếu có)",
+      "Cổ tức hoặc trái tức, giá trị thưởng, chênh lệch giá vốn và phí giao dịch",
+      "Chênh lệch giá vốn, lạm phát, thuế và giá trị quyền mua cổ phiếu"
+    ],
+    "a": 1,
+    "e": "Tổng mức sinh lời = cổ tức (trái tức) + giá trị thưởng (tiền, cổ phiếu) + chênh lệch giá vốn + giá trị quyền mua cổ phiếu khi công ty phát hành thêm (nếu có). Phí, thuế và lạm phát không thuộc các khoản này.",
+    "basis": "Các thành phần của mức sinh lời; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-033",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 3,
+    "q": "Khoản đầu tư ban đầu 8.000 triệu đồng; cổ tức trong năm 640 triệu đồng; mức tăng giá 960 triệu đồng; giá trị cuối kỳ 9.600 triệu đồng. Thuế lợi tức 40%, thuế tăng giá vốn 15%. Mức sinh lời sau khi điều chỉnh thuế là bao nhiêu?",
+    "o": [
+      "20,00%",
+      "16,80%",
+      "18,20%",
+      "15,00%"
+    ],
+    "a": 3,
+    "e": "Thuế lợi tức = 640 × 40% = 256; thuế tăng giá vốn = 960 × 15% = 144; mức sinh lời sau thuế = (9.600 − 256 − 144)/8.000 − 1 = 15,00%. 20,00% là chưa trừ thuế; 16,80% chỉ trừ thuế lợi tức; 18,20% chỉ trừ thuế tăng giá vốn.",
+    "basis": "Mức sinh lời sau thuế; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-034",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 3,
+    "q": "Mức sinh lời của một cổ phiếu trong 4 năm liên tiếp lần lượt là +20%; −10%; +15% và −5% (cổ tức được tái đầu tư). Mức sinh lời lũy kế bình quân năm (bình quân nhân) là bao nhiêu?",
+    "o": [
+      "5,00%",
+      "4,22%",
+      "17,99%",
+      "4,50%"
+    ],
+    "a": 1,
+    "e": "Tích (1 + R) = 1,2 × 0,9 × 1,15 × 0,95 = 1,1799 (tổng mức sinh lời 17,99%). Bình quân nhân = 1,1799^(1/4) − 1 ≈ 4,22%. 5,00% là bình quân cộng (20 − 10 + 15 − 5)/4; 17,99% là tổng mức sinh lời cả giai đoạn.",
+    "basis": "Mức sinh lời bình quân nhân; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-036",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Quản lý danh mục đầu tư",
+    "level": 2,
+    "q": "Theo định lý quỹ đầu tư chung (mutual fund theorem), bài toán lựa chọn danh mục được tách thành hai hoạt động nào?",
+    "o": [
+      "Mỗi nhà đầu tư tự chọn danh mục rủi ro riêng; quỹ quyết định tỷ lệ tài sản phi rủi ro thay cho họ",
+      "Chọn cổ phiếu theo phân tích kỹ thuật; chọn thời điểm mua bán theo phân tích cơ bản",
+      "Lập danh mục trái phiếu Chính phủ; phân bổ phần còn lại vào cổ phiếu có beta lớn nhất",
+      "Lập một danh mục rủi ro chung (danh mục thị trường); mỗi nhà đầu tư tự phân bổ vốn giữa danh mục đó và tài sản phi rủi ro"
+    ],
+    "a": 3,
+    "e": "Hoạt động kỹ thuật: lập quỹ chung chọn danh mục tài sản rủi ro đa dạng hóa (danh mục thị trường M). Hoạt động cá nhân: tùy mức độ ngại rủi ro, mỗi người phân bổ vốn giữa M và tài sản phi rủi ro (chọn điểm trên đường CML).",
+    "basis": "Định lý quỹ đầu tư chung; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-037",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Quản lý danh mục đầu tư",
+    "level": 1,
+    "q": "Trong danh mục thị trường, tỷ trọng của mỗi cổ phiếu được xác định bằng:",
+    "o": [
+      "Số cổ phiếu niêm yết của công ty đó chia cho tổng số cổ phiếu niêm yết trên thị trường",
+      "Giá của một cổ phiếu chia cho tổng giá của các cổ phiếu đang giao dịch trên sàn",
+      "Một tỷ trọng bằng nhau cho mọi cổ phiếu đang giao dịch trên thị trường",
+      "Giá trị thị trường của cổ phiếu đó chia cho tổng giá trị thị trường của mọi cổ phiếu đang giao dịch"
+    ],
+    "a": 3,
+    "e": "Danh mục thị trường gồm mọi tài sản rủi ro, với tỷ trọng của mỗi cổ phiếu = giá trị thị trường (vốn hóa) của cổ phiếu đó / tổng giá trị thị trường của tất cả cổ phiếu đang giao dịch.",
+    "basis": "Danh mục thị trường; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-038",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Quản lý danh mục đầu tư",
+    "level": 3,
+    "q": "Kết hợp tài sản phi rủi ro (Rf = 5%) với một danh mục rủi ro S có E(RS) = 13%, σS = 6%; W là tỷ trọng vốn đầu tư vào S. Với W = 1,5 (vay thêm theo lãi suất phi rủi ro để đầu tư vào S), mức sinh lời kỳ vọng và độ lệch chuẩn của danh mục lần lượt là:",
+    "o": [
+      "17% và 9%",
+      "19,5% và 9%",
+      "17% và 6%",
+      "13% và 9%"
+    ],
+    "a": 0,
+    "e": "E(Rp) = Rf + W × [E(RS) − Rf] = 5% + 1,5 × 8% = 17%; σp = W × σS = 1,5 × 6% = 9% (tài sản phi rủi ro có σ = 0). Điểm này nằm trên đường CAL kéo dài về phía bên phải danh mục S; 19,5% quên trừ chi phí vay.",
+    "basis": "Đường phân bổ vốn CAL, vay đầu tư với đòn bẩy; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C23-039",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 2,
+    "q": "Theo giáo trình, nhược điểm nào sau đây của mô hình CAPM được nêu ra?",
+    "o": [
+      "Chỉ dựa vào một nhân tố thị trường nên không đo chính xác mức sinh lời kỳ vọng của từng cổ phiếu",
+      "Công thức phức tạp, đòi hỏi nhiều biến số nên rất khó áp dụng trong thực tế",
+      "Không thể dùng hệ số beta để đo lường rủi ro hệ thống của chứng khoán",
+      "Luôn cho mức sinh lời yêu cầu thấp hơn lãi suất phi rủi ro trên thị trường"
+    ],
+    "a": 0,
+    "e": "Ưu điểm của CAPM là đơn giản, dễ áp dụng. Nhược điểm: chỉ dựa vào một yếu tố thị trường nên bỏ qua hiệu ứng quy mô (công ty vốn hóa nhỏ sinh lời cao hơn), ảnh hưởng của hệ số giá trên thu nhập, giá trên giá sổ sách… nên không đo chính xác mức sinh lời kỳ vọng.",
+    "basis": "Hạn chế của CAPM; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  }
+]

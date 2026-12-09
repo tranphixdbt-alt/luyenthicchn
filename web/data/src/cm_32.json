@@ -1,0 +1,642 @@
+[
+  {
+    "id": "C32-001",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Phiên giao dịch của cổ phiếu K có giá mở cửa 40,0; cao nhất 41,5; thấp nhất 38,5; đóng cửa 40,0 (nghìn đồng). Hình dạng nến của phiên này thuộc loại nào?",
+    "o": [
+      "Nến đen thân dài: bên bán áp đảo nên giá đóng cửa thấp hơn hẳn giá mở cửa của phiên",
+      "Nến Doji: giá đóng cửa bằng giá mở cửa nên thân nến gần như không có, hai bóng nến cân đối",
+      "Nến trắng thân dài: bên mua áp đảo nên giá đóng cửa cao hơn hẳn giá mở cửa của phiên",
+      "Nến búa: thân nhỏ nằm sát đỉnh phiên, bóng dưới rất dài và gần như không có bóng trên"
+    ],
+    "a": 1,
+    "e": "Giá mở cửa và đóng cửa cùng bằng 40,0 nên thân nến bằng 0, còn giá lên tới 41,5 và xuống tới 38,5 tạo hai bóng bằng nhau (1,5 mỗi phía): đó là Doji. Nến đen và nến trắng thân dài đòi hỏi giá đóng cửa chênh hẳn so với giá mở cửa, không đúng với số liệu. Nến búa có thân nhỏ ở sát đỉnh và bóng dưới dài, còn ở đây hai bóng cân đối.",
+    "basis": "Giáo trình SRTC, chương 7 (Phân tích kỹ thuật), biểu đồ nến Nhật theo quy ước thông dụng",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C32-002",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Sau nhiều phiên tăng liên tiếp, cổ phiếu xuất hiện một nến Doji. Theo phân tích kỹ thuật truyền thống, cách hiểu hợp lý nhất là gì?",
+    "o": [
+      "Giá đóng cửa bằng giá mở cửa là dấu hiệu chắc chắn giá sẽ giảm mạnh ngay phiên sau, nên bán hết ngay",
+      "Phiên này không ghi nhận biến động nên đà tăng đang rất mạnh, cần mua thêm để tận dụng xu thế",
+      "Nến có thân quá nhỏ nên không chứa thông tin gì, nhà phân tích chỉ cần bỏ qua phiên này",
+      "Bên mua và bên bán đang giằng co, đà tăng có thể chững lại; cần phiên kế tiếp xác nhận rồi mới kết luận đảo chiều"
+    ],
+    "a": 3,
+    "e": "Doji cho thấy phe mua và phe bán cân bằng sau một chuỗi tăng, là lời cảnh báo đà tăng đang yếu đi. Tuy vậy đây chưa phải tín hiệu đảo chiều chắc chắn: cần nến phiên sau (ví dụ nến đen) để xác nhận. Khẳng định giá chắc chắn giảm mạnh là quá mức; coi đó là dấu hiệu tăng mạnh là hiểu ngược; bỏ qua hoàn toàn thì bỏ lỡ một cảnh báo quan trọng.",
+    "basis": "Giáo trình SRTC, chương 7 (Phân tích kỹ thuật), biểu đồ nến Nhật theo quy ước thông dụng",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C32-004",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Nến trắng khác nến đen ở điểm nào trên biểu đồ nến Nhật?",
+    "o": [
+      "Nến trắng có giá đóng cửa thấp hơn giá mở cửa, nến đen có giá đóng cửa cao hơn giá mở cửa",
+      "Nến trắng có khối lượng giao dịch lớn hơn phiên trước, nến đen có khối lượng nhỏ hơn phiên trước",
+      "Nến trắng có giá đóng cửa cao hơn giá mở cửa, nến đen có giá đóng cửa thấp hơn giá mở cửa",
+      "Nến trắng có giá cao nhất bằng giá đóng cửa, nến đen có giá thấp nhất bằng giá mở cửa"
+    ],
+    "a": 2,
+    "e": "Màu thân nến cho biết hướng giá trong phiên: trắng khi giá đóng cửa cao hơn giá mở cửa (giá tăng), đen khi giá đóng cửa thấp hơn giá mở cửa (giá giảm). Đảo ngược quan hệ này là nhầm hai loại nến; khối lượng không quyết định màu nến; còn việc giá cao nhất hay thấp nhất trùng với giá đóng, mở chỉ liên quan đến bóng nến, không phân biệt màu.",
+    "basis": "Giáo trình SRTC, chương 7 (Phân tích kỹ thuật), biểu đồ nến Nhật theo quy ước thông dụng",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C32-005",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Phiên giao dịch có giá mở cửa 45, cao nhất 48, thấp nhất 44, đóng cửa 47 (nghìn đồng). Mô tả nào đúng về cây nến của phiên này?",
+    "o": [
+      "Nến đen: thân từ 47 xuống 45, bóng trên dài 1 (từ 47 đến 48), bóng dưới dài 1 (từ 44 đến 45)",
+      "Nến trắng: thân từ 44 đến 48 và không có bóng nào, vì giá cao nhất và thấp nhất nằm ở hai đầu thân",
+      "Nến trắng: thân từ 45 đến 47, bóng trên dài 1 (từ 47 đến 48), bóng dưới dài 1 (từ 44 đến 45)",
+      "Nến Doji: vì thân nến nhỏ hơn biên độ cả phiên nên giá mở cửa và giá đóng cửa được coi là bằng nhau"
+    ],
+    "a": 2,
+    "e": "Giá đóng cửa 47 cao hơn giá mở cửa 45 nên là nến trắng, thân từ 45 đến 47. Bóng trên đi từ đỉnh thân (47) lên giá cao nhất (48) dài 1; bóng dưới đi từ đáy thân (45) xuống giá thấp nhất (44) cũng dài 1. Thân nến không kéo tới giá cao nhất và thấp nhất nên vẫn có bóng. Thân dài 2 chứ không bằng 0 nên không phải Doji, và giá đóng cao hơn giá mở nên không thể là nến đen.",
+    "basis": "Giáo trình SRTC, chương 7 (Phân tích kỹ thuật), biểu đồ nến Nhật theo quy ước thông dụng",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C32-006",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Sau một chuỗi phiên tăng, xuất hiện một nến đen thân dài, giá đóng cửa gần sát mức thấp nhất của phiên. Theo cách đọc thông thường, nến này cho thấy điều gì?",
+    "o": [
+      "Bên bán lấn át bên mua trong phiên, đà tăng suy yếu và có thể bắt đầu điều chỉnh",
+      "Bên mua chiếm ưu thế hoàn toàn, vì giá đã tăng liên tiếp nên xu thế tăng còn mạnh thêm",
+      "Thị trường đang cân bằng cung cầu, vì giá đóng cửa gần bằng giá mở cửa của phiên",
+      "Khối lượng giao dịch chắc chắn thấp, vì nến đen luôn xuất hiện khi thanh khoản cạn"
+    ],
+    "a": 0,
+    "e": "Nến đen thân dài có giá đóng cửa thấp hơn hẳn giá mở cửa, lại đóng sát đáy phiên, nghĩa là lực bán áp đảo cả phiên; xuất hiện sau chuỗi tăng nó là cảnh báo đà tăng yếu đi. Cân bằng cung cầu là đặc điểm của Doji với thân rất nhỏ. Nến đen không gắn với thanh khoản thấp, và coi nó là dấu hiệu bên mua mạnh là hiểu ngược.",
+    "basis": "Giáo trình SRTC, chương 7 (Phân tích kỹ thuật), biểu đồ nến Nhật theo quy ước thông dụng",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C32-007",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Một nến có thân nhỏ nằm ở phần dưới của phiên và bóng trên rất dài. Theo cách đọc thông thường, bóng trên dài này thể hiện điều gì?",
+    "o": [
+      "Giá từng giảm rất sâu nhưng bên mua kéo giá lên, cho thấy lực cầu mạnh ở vùng giá thấp",
+      "Giá mở cửa và giá đóng cửa chênh nhau rất lớn, cho thấy biên độ giữa hai mức giá này rộng",
+      "Khối lượng giao dịch trong phiên rất lớn, vì bóng nến càng dài thì khối lượng càng cao",
+      "Giá từng bị đẩy lên cao nhưng bên bán kéo giá xuống, cho thấy áp lực bán ở vùng giá cao"
+    ],
+    "a": 3,
+    "e": "Bóng trên là đoạn từ đỉnh thân tới giá cao nhất phiên: giá đã lên tới đó nhưng không giữ được và bị kéo xuống, phản ánh áp lực bán ở vùng cao. Hình ảnh ngược lại (lực cầu ở vùng thấp) thuộc về bóng dưới dài. Khoảng cách giữa giá mở và giá đóng là chiều dài thân, không phải bóng; độ dài bóng không đo khối lượng.",
+    "basis": "Giáo trình SRTC, chương 7 (Phân tích kỹ thuật), biểu đồ nến Nhật theo quy ước thông dụng",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C32-008",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Phát biểu nào sau đây về biểu đồ nến Nhật là KHÔNG đúng?",
+    "o": [
+      "Thân nến được giới hạn bởi giá mở cửa và giá đóng cửa của phiên giao dịch đó",
+      "Bóng nến là phần nối giữa giá mở cửa và đóng cửa, còn thân nến nối tới giá cao nhất",
+      "Bóng trên nối từ đỉnh của thân nến tới mức giá cao nhất đạt được trong phiên",
+      "Nến trắng là nến có giá đóng cửa cao hơn giá mở cửa trong cùng phiên giao dịch"
+    ],
+    "a": 1,
+    "e": "Phát biểu sai là phát biểu đã đảo vai trò: thân nến mới là phần giữa giá mở cửa và giá đóng cửa, còn bóng nến là phần nhô ra ngoài thân, tới giá cao nhất (bóng trên) hoặc giá thấp nhất (bóng dưới). Ba phát biểu còn lại mô tả đúng thân nến, bóng trên và nến trắng.",
+    "basis": "Giáo trình SRTC, chương 7 (Phân tích kỹ thuật), biểu đồ nến Nhật theo quy ước thông dụng",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C32-009",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 3,
+    "q": "Nhà phân tích đếm sóng Elliott cổ phiếu M (nghìn đồng): sóng 1 từ 30 lên 40; sóng 2 từ 40 xuống 36; sóng 3 từ 36 lên 44; sóng 4 từ 44 xuống 42; sóng 5 từ 42 lên 54. Cách đếm này vi phạm quy tắc nào?",
+    "o": [
+      "Sóng 2 thoái lui sâu hơn toàn bộ sóng 1, tức giá xuống dưới điểm bắt đầu của sóng 1",
+      "Sóng 3 là sóng ngắn nhất trong ba sóng đẩy (sóng 1, sóng 3, sóng 5)",
+      "Sóng 4 chồng lấn vào vùng giá của sóng 1, tức giá xuống dưới đỉnh của sóng 1",
+      "Không vi phạm quy tắc nào, vì mọi sóng đẩy đều tăng và sóng 5 cao hơn đỉnh sóng 3"
+    ],
+    "a": 1,
+    "e": "Độ dài ba sóng đẩy: sóng 1 = 40 - 30 = 10; sóng 3 = 44 - 36 = 8; sóng 5 = 54 - 42 = 12. Sóng 3 ngắn nhất nên vi phạm quy tắc. Sóng 2 chỉ xuống 36, vẫn cao hơn 30 nên chưa quá 100% sóng 1. Sóng 4 xuống 42, cao hơn đỉnh sóng 1 (40) nên không chồng lấn.",
+    "basis": "Giáo trình SRTC, chương 7: sóng Elliott gồm 5 sóng đẩy và 3 sóng điều chỉnh (A-B-C); ba quy tắc về sóng 2, sóng 3, sóng 4",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C32-010",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 3,
+    "q": "Nhà phân tích đếm sóng Elliott cổ phiếu N (nghìn đồng): sóng 1 từ 20 lên 30; sóng 2 từ 30 xuống 18; sóng 3 từ 18 lên 45; sóng 4 từ 45 xuống 36; sóng 5 từ 36 lên 52. Cách đếm này vi phạm quy tắc nào?",
+    "o": [
+      "Sóng 3 là sóng ngắn nhất trong ba sóng đẩy, vì sóng 3 chỉ tăng ít hơn sóng 1 và sóng 5",
+      "Sóng 4 chồng lấn vào vùng giá của sóng 1, vì giá xuống dưới đỉnh của sóng 1 là 30",
+      "Không vi phạm quy tắc nào, vì sóng 5 kết thúc ở 52, cao hơn đỉnh của sóng 3 là 45",
+      "Sóng 2 thoái lui hơn 100% sóng 1, vì giá xuống 18 là thấp hơn điểm bắt đầu của sóng 1 (20)"
+    ],
+    "a": 3,
+    "e": "Độ dài các sóng đẩy: sóng 1 = 10; sóng 3 = 45 - 18 = 27; sóng 5 = 52 - 36 = 16, nên sóng 3 là sóng dài nhất. Sóng 4 xuống 36, cao hơn đỉnh sóng 1 (30) nên không chồng lấn. Chỉ có sóng 2 vi phạm: quy tắc là sóng 2 không được thoái lui quá 100% sóng 1, tức không được xuống dưới 20, nhưng ở đây giá xuống 18. Việc sóng 5 vượt đỉnh sóng 3 không sửa được lỗi này.",
+    "basis": "Giáo trình SRTC, chương 7: sóng Elliott gồm 5 sóng đẩy và 3 sóng điều chỉnh (A-B-C); ba quy tắc về sóng 2, sóng 3, sóng 4",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C32-011",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Trong chu kỳ Elliott của xu thế tăng, xét năm sóng đẩy đánh số từ 1 đến 5, những sóng nào đi ngược chiều xu thế chính (đi xuống)?",
+    "o": [
+      "Sóng 2 và sóng 4, là hai nhịp điều chỉnh nhỏ nằm xen giữa các sóng đẩy",
+      "Sóng 1, sóng 3 và sóng 5, vì ba sóng này đều là sóng điều chỉnh",
+      "Chỉ sóng 5, vì đó là sóng cuối cùng nên giá phải đảo chiều đi xuống",
+      "Sóng 3 và sóng 5, vì hai sóng này là các sóng sau cùng của chu kỳ"
+    ],
+    "a": 0,
+    "e": "Trong xu thế tăng, các sóng 1, 3, 5 là sóng đẩy hướng lên; sóng 2 và sóng 4 là hai nhịp điều chỉnh nhỏ hướng xuống xen giữa. Sóng 5 vẫn đi lên, nhịp xuống lớn sau nó là sóng điều chỉnh A-B-C thuộc phần ba sóng điều chỉnh, không phải trong năm sóng đánh số.",
+    "basis": "Giáo trình SRTC, chương 7: sóng Elliott gồm 5 sóng đẩy và 3 sóng điều chỉnh (A-B-C); ba quy tắc về sóng 2, sóng 3, sóng 4",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C32-012",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Trong chu kỳ Elliott của thị trường giá lên, sau năm sóng đẩy là ba sóng điều chỉnh liên tiếp. Sóng ở giữa trong ba sóng điều chỉnh này (thường gọi là sóng B) có hướng nào?",
+    "o": [
+      "Hướng xuống: cả ba sóng điều chỉnh đều đi xuống liên tục, không có nhịp hồi phục nào",
+      "Hướng xuống: sóng giữa là sóng giảm dài nhất, còn sóng đầu và sóng cuối hướng lên",
+      "Hướng lên: một nhịp hồi phục ngắn nằm giữa sóng đầu và sóng cuối, hai sóng này đều hướng xuống",
+      "Hướng lên: sóng giữa là sóng đầu tiên của chu kỳ tăng mới, kết thúc đợt điều chỉnh"
+    ],
+    "a": 2,
+    "e": "Giai đoạn điều chỉnh sau xu thế tăng đi xuống tổng thể nhưng gồm ba sóng: sóng đầu (A) xuống, sóng giữa (B) hồi lên một phần, sóng cuối (C) xuống tiếp. Nếu cả ba cùng xuống liên tục thì không còn là cấu trúc điều chỉnh ba sóng. Sóng giữa chỉ là nhịp hồi trong điều chỉnh, chưa phải khởi đầu của chu kỳ tăng mới.",
+    "basis": "Giáo trình SRTC, chương 7: sóng Elliott gồm 5 sóng đẩy và 3 sóng điều chỉnh (A-B-C); ba quy tắc về sóng 2, sóng 3, sóng 4",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C32-013",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Giá cổ phiếu dao động phía dưới đường MA20 trong nhiều phiên liên tiếp. Theo cách hiểu thông thường của phân tích kỹ thuật, điều này thường phản ánh điều gì?",
+    "o": [
+      "Xu hướng tăng ngắn hạn, vì giá thấp hơn đường trung bình nghĩa là cổ phiếu đang rẻ",
+      "Thị trường chắc chắn đi ngang, vì giá và đường trung bình chưa cắt nhau lần nào",
+      "Xu hướng giảm ngắn hạn, vì giá đóng cửa thấp hơn mức bình quân 20 phiên gần nhất",
+      "Cổ phiếu chắc chắn quá bán và sẽ đảo chiều tăng ngay trong các phiên kế tiếp"
+    ],
+    "a": 2,
+    "e": "MA20 là giá bình quân 20 phiên gần nhất. Giá liên tục nằm dưới mức bình quân đó cho thấy phe bán chiếm ưu thế, nên được xem là xu hướng giảm ngắn hạn. Giá thấp hơn trung bình không có nghĩa là xu hướng tăng, cũng không đủ để kết luận đi ngang hay chắc chắn sẽ đảo chiều.",
+    "basis": "Giáo trình SRTC, chương 7: đường trung bình động (SMA, EMA, MACD)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C32-014",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Các đường SMA 8 và SMA 12 đồng thời cắt đường SMA 20 từ trên xuống. Theo phân tích kỹ thuật truyền thống, đây là tín hiệu gì?",
+    "o": [
+      "Tín hiệu bán, vì các đường trung bình ngắn hạn xuống dưới đường dài hạn cho thấy xu hướng giảm đang hình thành",
+      "Tín hiệu mua, vì các đường trung bình ngắn hạn cắt đường dài hạn là dấu hiệu giao cắt vàng",
+      "Tín hiệu cổ phiếu đang quá mua, vì ba đường trung bình đã tụ lại rất gần nhau",
+      "Không mang ý nghĩa gì, vì chỉ giao cắt giữa giá và đường trung bình mới có giá trị"
+    ],
+    "a": 0,
+    "e": "Đường ngắn hạn cắt đường dài hạn từ trên xuống (giao cắt giảm) cho thấy giá gần đây yếu hơn mức bình quân dài hơn, nên là tín hiệu bán/xu hướng giảm. Giao cắt từ dưới lên (giao cắt vàng) là trường hợp ngược lại. Tín hiệu quá mua thường đọc từ chỉ báo như RSI, MFI chứ không phải từ giao cắt các đường trung bình.",
+    "basis": "Giáo trình SRTC, chương 7: đường trung bình động (SMA, EMA, MACD)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C32-015",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 3,
+    "q": "Giá đóng cửa 5 phiên gần nhất của cổ phiếu P lần lượt là 24,0; 24,6; 25,2; 24,8; 25,6 (nghìn đồng). Đường SMA 5 ngày tại phiên cuối là bao nhiêu?",
+    "o": [
+      "25,05 nghìn đồng",
+      "24,80 nghìn đồng",
+      "25,60 nghìn đồng",
+      "24,84 nghìn đồng"
+    ],
+    "a": 3,
+    "e": "SMA 5 = (24,0 + 24,6 + 25,2 + 24,8 + 25,6) / 5 = 124,2 / 5 = 24,84. Con số 25,05 là bình quân của chỉ 4 phiên gần nhất. Con số 24,80 là trung điểm của giá đầu và giá cuối (cũng trùng trung vị), không phải bình quân. Con số 25,60 chỉ là giá đóng cửa của phiên cuối.",
+    "basis": "Giáo trình SRTC, chương 7: đường trung bình động (SMA, EMA, MACD)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C32-016",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "So sánh đường MA 10 phiên và MA 50 phiên của cùng một cổ phiếu, phát biểu nào đúng?",
+    "o": [
+      "MA 10 mượt hơn và ít tín hiệu giả hơn MA 50 vì chỉ dùng số phiên ít nên dữ liệu ổn định",
+      "MA 10 bám sát giá và nhạy hơn nhưng dễ cho tín hiệu nhiễu; MA 50 mượt hơn nhưng phản ứng chậm hơn",
+      "MA 50 bám sát giá hơn MA 10 vì bình quân càng nhiều phiên càng gần với giá hiện tại",
+      "MA 10 và MA 50 luôn trùng nhau, khác biệt chỉ là số phiên tính nên đồ thị không đổi"
+    ],
+    "a": 1,
+    "e": "Bình quân càng ít phiên thì càng bị giá gần đây chi phối: MA 10 bám giá, nhạy nhưng nhiễu. Bình quân nhiều phiên như MA 50 làm trơn mạnh hơn nên mượt, ít tín hiệu giả hơn nhưng phản ứng chậm. Hai đường không bao giờ trùng nhau trừ khi giá đi ngang tuyệt đối.",
+    "basis": "Giáo trình SRTC, chương 7: đường trung bình động (SMA, EMA, MACD)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C32-017",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Vì sao tín hiệu từ các đường trung bình động thường đến muộn so với diễn biến thực tế của giá?",
+    "o": [
+      "Vì đường trung bình động chỉ cập nhật một lần mỗi tuần, nên luôn chậm hơn đồ thị giá ngày",
+      "Vì đường này được tính từ giá của các phiên đã qua nên chỉ xác nhận xu thế sau khi nó đã hình thành",
+      "Vì nó chỉ tính giá mở cửa của phiên đầu kỳ, nên không phản ánh được diễn biến cuối kỳ",
+      "Vì nó dự báo trước nhiều phiên, nên các tín hiệu phát ra luôn sớm hơn thực tế rất lâu"
+    ],
+    "a": 1,
+    "e": "Trung bình động là chỉ báo bám theo giá: nó dùng dữ liệu quá khứ nên chỉ xác nhận xu thế khi xu thế đã bắt đầu, và gây nhiều tín hiệu giả khi giá đi ngang. Nó không cập nhật theo tuần, không chỉ dùng giá mở cửa, và cũng không dự báo trước.",
+    "basis": "Giáo trình SRTC, chương 7: đường trung bình động (SMA, EMA, MACD)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C32-018",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Đường MACD được tính như thế nào?",
+    "o": [
+      "Là hiệu của đường SMA 12 phiên trừ đường SMA 26 phiên; đường tín hiệu là SMA 9 phiên của giá",
+      "Là hiệu của đường EMA 26 phiên trừ đường EMA 12 phiên; đường tín hiệu là EMA 9 phiên của giá đóng cửa",
+      "Là tổng của đường EMA 12 phiên và đường EMA 26 phiên; đường tín hiệu là SMA 9 phiên của tổng",
+      "Là hiệu của đường EMA 12 phiên trừ đường EMA 26 phiên; đường tín hiệu là EMA 9 phiên của MACD"
+    ],
+    "a": 3,
+    "e": "MACD = EMA 12 - EMA 26, tức dùng trung bình động hàm mũ chứ không phải trung bình đơn giản; đường tín hiệu là EMA 9 phiên của chính MACD. Đổi thứ tự hai đường làm đảo dấu tín hiệu, còn cộng hai đường lại không đo được độ lệch giữa xu hướng ngắn và dài.",
+    "basis": "Giáo trình SRTC, chương 7: đường trung bình động (SMA, EMA, MACD)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C32-019",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 1,
+    "q": "Mốc nào sau đây KHÔNG phải mốc thoái lui Fibonacci thường dùng trong phân tích kỹ thuật?",
+    "o": [
+      "73,2%",
+      "38,2%",
+      "50%",
+      "61,8%"
+    ],
+    "a": 0,
+    "e": "Các mốc thoái lui thường dùng là 23,6%, 38,2%, 50% và 61,8% (mốc 50% không thuộc dãy số nhưng vẫn được dùng). Mốc 73,2% không nằm trong bộ mốc này nên đây là đáp án.",
+    "basis": "Giáo trình SRTC, chương 7: mốc thoái lui Fibonacci 23,6% - 38,2% - 50% - 61,8%",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C32-022",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Tổng quan về phân tích và đầu tư",
+    "level": 2,
+    "q": "Điểm khác biệt cốt lõi giữa tài sản tài chính và tài sản thực là gì?",
+    "o": [
+      "Tài sản tài chính là quyền đòi hoặc quyền sở hữu đối với thu nhập do bên phát hành tạo ra; tài sản thực tự tạo thu nhập khi được sử dụng",
+      "Tài sản tài chính luôn có lợi suất cố định, còn tài sản thực có lợi suất thay đổi theo thị trường",
+      "Tài sản tài chính chỉ do Nhà nước phát hành, còn tài sản thực do doanh nghiệp tư nhân tạo ra",
+      "Tài sản tài chính không chịu bất kỳ rủi ro nào, còn tài sản thực luôn chịu rủi ro mất giá"
+    ],
+    "a": 0,
+    "e": "Tài sản tài chính (cổ phiếu, trái phiếu...) là tờ giấy xác nhận quyền đối với dòng tiền do bên phát hành tạo ra; giá trị phụ thuộc vào năng lực và trách nhiệm của bên phát hành. Tài sản thực như nhà xưởng, máy móc tự tạo ra thu nhập khi sử dụng. Không phải mọi tài sản tài chính đều có lợi suất cố định, không chỉ Nhà nước mới phát hành, và không có tài sản nào hoàn toàn không rủi ro.",
+    "basis": "Giáo trình SRTC, chương 1: đầu tư tài chính và đầu tư vào tài sản thực",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C32-023",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Tổng quan về phân tích và đầu tư",
+    "level": 2,
+    "q": "Chị H dùng tiền mua một căn hộ để cho thuê; anh T dùng tiền mua cổ phiếu của một công ty bất động sản niêm yết. Nhận định nào đúng?",
+    "o": [
+      "Chị H đầu tư vào tài sản tài chính, anh T đầu tư vào tài sản thực",
+      "Cả hai đều đầu tư vào tài sản thực vì đều liên quan đến bất động sản",
+      "Cả hai đều đầu tư vào tài sản tài chính vì đều mong nhận thu nhập trong tương lai",
+      "Chị H đầu tư vào tài sản thực, anh T đầu tư vào tài sản tài chính"
+    ],
+    "a": 3,
+    "e": "Căn hộ là tài sản vật chất, chị H sở hữu trực tiếp nên là tài sản thực. Cổ phiếu là quyền sở hữu một phần công ty phát hành nên là tài sản tài chính, dù công ty hoạt động trong lĩnh vực bất động sản. Việc cùng kỳ vọng thu nhập không làm hai loại tài sản này giống nhau.",
+    "basis": "Giáo trình SRTC, chương 1: đầu tư tài chính và đầu tư vào tài sản thực",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C32-024",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Tổng quan về phân tích và đầu tư",
+    "level": 2,
+    "q": "Phát biểu nào sau đây về tài sản tài chính là KHÔNG đúng?",
+    "o": [
+      "Giá trị của cổ phiếu phụ thuộc vào kết quả hoạt động của doanh nghiệp phát hành",
+      "Việc mua bán cổ phiếu giữa các nhà đầu tư trên thị trường thứ cấp trực tiếp tạo thêm nhà máy và máy móc mới cho nền kinh tế",
+      "Tài sản tài chính thường dễ chia nhỏ và dễ chuyển nhượng hơn nhiều loại tài sản thực",
+      "Chứng khoán là quyền đòi đối với thu nhập hoặc tài sản của bên phát hành"
+    ],
+    "a": 1,
+    "e": "Khi hai nhà đầu tư mua bán lại cổ phiếu trên thị trường thứ cấp, chỉ quyền sở hữu đổi chủ chứ doanh nghiệp không nhận thêm vốn, nên không trực tiếp tạo ra tài sản thực mới. Vốn mới chỉ vào doanh nghiệp khi phát hành. Ba phát biểu còn lại mô tả đúng bản chất tài sản tài chính.",
+    "basis": "Giáo trình SRTC, chương 1: đầu tư tài chính và đầu tư vào tài sản thực",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C32-025",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Tổng quan về phân tích và đầu tư",
+    "level": 2,
+    "q": "Vai trò chủ yếu của thị trường tài sản tài chính đối với nền kinh tế là gì?",
+    "o": [
+      "Thay thế hoàn toàn tài sản thực, vì chỉ cần tài sản tài chính là đủ để tạo ra hàng hóa",
+      "Chuyển vốn từ người có tiền nhàn rỗi sang nơi cần vốn để đầu tư vào tài sản thực và sản xuất",
+      "Bảo đảm lợi nhuận cố định cho mọi nhà đầu tư, nên người dân không còn rủi ro đầu tư",
+      "Giúp Nhà nước thu thuế trực tiếp từ mọi giao dịch, nên đây là mục tiêu chính của thị trường"
+    ],
+    "a": 1,
+    "e": "Tài sản tài chính cho phép người dư vốn cho người cần vốn, từ đó doanh nghiệp có tiền xây nhà xưởng, mua máy móc (tài sản thực). Hàng hóa vẫn do tài sản thực tạo ra. Thị trường không bảo đảm lợi nhuận cho nhà đầu tư, và thu thuế không phải mục tiêu chính.",
+    "basis": "Giáo trình SRTC, chương 1: đầu tư tài chính và đầu tư vào tài sản thực",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C32-026",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Tổng quan về phân tích và đầu tư",
+    "level": 2,
+    "q": "Anh P mua một cổ phiếu chỉ vì thấy khối lượng giao dịch tăng đột biến và giá vừa vượt vùng kháng cự, dự định bán trong vài ngày tới khi giá lên thêm. Hành vi của anh P gần nhất với hoạt động nào?",
+    "o": [
+      "Đầu tư giá trị: mua vì giá thấp hơn giá trị nội tại của doanh nghiệp rồi nắm giữ dài hạn",
+      "Đầu tư thụ động: mua và nắm giữ danh mục mô phỏng chỉ số trong nhiều năm",
+      "Đầu tư tổ chức: dùng nguồn vốn huy động từ nhiều khách hàng để quản lý danh mục",
+      "Đầu cơ: dựa vào biến động giá và khối lượng ngắn hạn để hưởng chênh lệch giá"
+    ],
+    "a": 3,
+    "e": "Anh P không quan tâm đến hoạt động kinh doanh của doanh nghiệp mà chỉ nhìn giá và khối lượng, nắm giữ ngắn hạn để hưởng chênh lệch giá: đó là đặc trưng của đầu cơ. Đầu tư giá trị và thụ động nắm giữ dài hạn, còn đầu tư tổ chức nói về chủ thể quản lý vốn, không phải cách ra quyết định của anh P.",
+    "basis": "Giáo trình SRTC, chương 1: đầu tư tài chính và đầu tư vào tài sản thực",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C32-029",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 2,
+    "q": "Xét mặt bằng lãi suất dài hạn (không xét một thời điểm chính sách tiền tệ đặc biệt), khi so sánh các nước phát triển với các nước đang phát triển, nhận định nào đúng?",
+    "o": [
+      "Nước phát triển thường có lãi suất danh nghĩa cao hơn, vì nền kinh tế lớn nên nhu cầu vốn rất lớn",
+      "Hai nhóm nước có lãi suất danh nghĩa như nhau, vì vốn luân chuyển tự do khắp thế giới",
+      "Nước phát triển thường có lãi suất danh nghĩa thấp hơn, vì lạm phát kỳ vọng và rủi ro đầu tư thấp hơn",
+      "Nước phát triển có lãi suất thấp hơn chỉ vì không bao giờ có lạm phát và không có rủi ro"
+    ],
+    "a": 2,
+    "e": "Lãi suất yêu cầu gồm lãi suất thực, lạm phát kỳ vọng và phần bù rủi ro. Nước phát triển thường có lạm phát ổn định, thấp và rủi ro (chính trị, tỷ giá, nợ công, thể chế) thấp hơn nên lãi suất danh nghĩa thấp hơn. Việc cho rằng không có lạm phát hay rủi ro là phóng đại. Dòng vốn dù linh hoạt vẫn không xóa được chênh lệch rủi ro và lạm phát giữa các nước.",
+    "basis": "Giáo trình SRTC, chương 1 và chương 3: lãi suất yêu cầu gồm lãi suất phi rủi ro, lạm phát kỳ vọng và phần bù rủi ro; phương trình Fisher",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C32-030",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 2,
+    "q": "Nhà đầu tư thường đòi hỏi lợi suất cao hơn khi mua trái phiếu doanh nghiệp ở một nước đang phát triển so với trái phiếu tương tự ở nước phát triển. Yếu tố nào giải thích trực tiếp nhất?",
+    "o": [
+      "Phần bù rủi ro quốc gia (rủi ro chính trị, tỷ giá, thể chế, nợ công) ở nước đang phát triển cao hơn",
+      "Mệnh giá trái phiếu ở nước đang phát triển luôn lớn hơn mệnh giá ở nước phát triển",
+      "Thị trường trái phiếu ở nước đang phát triển có thanh khoản cao hơn nên giá luôn đắt hơn",
+      "Thuế thu nhập từ trái phiếu ở nước đang phát triển luôn thấp hơn nên cần bù đắp"
+    ],
+    "a": 0,
+    "e": "Lợi suất yêu cầu cộng thêm phần bù cho các rủi ro đặc thù của quốc gia như bất ổn chính trị, biến động tỷ giá, thể chế yếu và nợ công. Các rủi ro này thường cao hơn ở nước đang phát triển. Mệnh giá không quyết định lợi suất yêu cầu, thanh khoản thường thấp hơn chứ không cao hơn, và thuế thấp hơn không đòi hỏi bù đắp.",
+    "basis": "Giáo trình SRTC, chương 1 và chương 3: lãi suất yêu cầu gồm lãi suất phi rủi ro, lạm phát kỳ vọng và phần bù rủi ro; phương trình Fisher",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C32-031",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 3,
+    "q": "Hai nước có cùng lãi suất thực kỳ vọng 3%/năm. Nước X có lạm phát kỳ vọng 2%/năm, nước Y có lạm phát kỳ vọng 8%/năm. Theo phương trình Fisher dạng chính xác, lãi suất danh nghĩa của X và Y lần lượt là bao nhiêu?",
+    "o": [
+      "5,00% và 11,00%",
+      "0,98% và -4,63%",
+      "3,00% và 3,00%",
+      "5,06% và 11,24%"
+    ],
+    "a": 3,
+    "e": "Lãi suất danh nghĩa = (1 + lãi suất thực) x (1 + lạm phát) - 1. Với X: 1,03 x 1,02 - 1 = 5,06%; với Y: 1,03 x 1,08 - 1 = 11,24%. Phép cộng đơn giản (5,00% và 11,00%) chỉ là xấp xỉ. Phép chia (0,98% và -4,63%) là đảo ngược công thức. Lãi suất thực giống nhau không có nghĩa danh nghĩa giống nhau vì lạm phát kỳ vọng khác nhau.",
+    "basis": "Phương trình Fisher dạng chính xác: (1 + r danh nghĩa) = (1 + r thực) x (1 + lạm phát); giáo trình SRTC chương 2",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C32-033",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 2,
+    "q": "Một nước đang phát triển có nhu cầu đầu tư rất lớn nhưng nguồn vốn tích lũy trong nước còn hạn chế. Các yếu tố khác tương đương, điều này thường tác động thế nào tới lãi suất thực so với nước phát triển có vốn dồi dào?",
+    "o": [
+      "Vốn dồi dào hơn nên lãi suất thực trong nước thường thấp hơn nước phát triển",
+      "Vốn khan hiếm so với nhu cầu nên lãi suất thực trong nước thường cao hơn",
+      "Không ảnh hưởng đến lãi suất, vì lãi suất chỉ phụ thuộc vào mệnh giá của chứng khoán",
+      "Làm lãi suất nhất định bằng 0, vì thiếu vốn nên không ai có thể cho vay"
+    ],
+    "a": 1,
+    "e": "Theo quy luật cung cầu về vốn, khi nhu cầu vốn đầu tư lớn so với nguồn tiết kiệm trong nước thì giá của vốn (lãi suất) có xu hướng cao hơn. Nước có vốn dồi dào và thị trường tài chính sâu thường có lãi suất thực thấp hơn. Lãi suất không phụ thuộc vào mệnh giá chứng khoán và không thể về 0 chỉ vì thiếu vốn.",
+    "basis": "Giáo trình SRTC, chương 1 và chương 3: lãi suất yêu cầu gồm lãi suất phi rủi ro, lạm phát kỳ vọng và phần bù rủi ro; phương trình Fisher",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C32-034",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 3,
+    "q": "Hệ số điều chỉnh GDP năm 2025 là 120 và năm 2026 là 114. Tỷ lệ thay đổi mức giá chung theo hệ số này là bao nhiêu?",
+    "o": [
+      "Giảm phát 6,00%",
+      "Giảm phát 5,26%",
+      "Lạm phát 5,00%",
+      "Giảm phát 5,00%"
+    ],
+    "a": 3,
+    "e": "Tỷ lệ thay đổi = 114 / 120 - 1 = -5,00%, mức giá chung giảm 5%, tức giảm phát 5%. Con số 6,00% lấy 6 điểm làm tỷ lệ phần trăm. Con số 5,26% chia nhầm cho 114 (6 / 114). Kết quả là âm nên không thể là lạm phát.",
+    "basis": "Giáo trình SRTC, chương 3: hệ số điều chỉnh GDP, lạm phát và giảm phát",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C32-035",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 3,
+    "q": "Lãi suất tiền gửi danh nghĩa là 3%/năm, trong khi mức giá chung giảm 2%/năm (giảm phát). Theo công thức chính xác, lãi suất thực là bao nhiêu?",
+    "o": [
+      "5,10%/năm",
+      "1,00%/năm",
+      "0,94%/năm",
+      "5,00%/năm"
+    ],
+    "a": 0,
+    "e": "Lãi suất thực = (1 + 0,03) / (1 - 0,02) - 1 = 1,03 / 0,98 - 1 = 5,10%. Khi giá giảm, sức mua của tiền tăng nên lãi suất thực cao hơn lãi suất danh nghĩa. Kết quả 1,00% trừ đi 2 thay vì cộng 2. Kết quả 0,94% là phép nhân 1,03 x 0,98. Kết quả 5,00% là xấp xỉ cộng đơn giản, không phải công thức chính xác.",
+    "basis": "Phương trình Fisher; giáo trình SRTC chương 2 và 3",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C32-036",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 3,
+    "q": "Chỉ số giá tiêu dùng (CPI) năm 2025 là 112,0 và năm 2026 là 116,48. Tỷ lệ lạm phát năm 2026 là bao nhiêu?",
+    "o": [
+      "4,48%",
+      "3,85%",
+      "4,00%",
+      "16,48%"
+    ],
+    "a": 2,
+    "e": "Lạm phát = CPI năm sau / CPI năm trước - 1 = 116,48 / 112,0 - 1 = 4,00%. Con số 4,48% là chênh lệch điểm chỉ số, chưa quy ra phần trăm trên mức cũ. Con số 3,85% chia cho CPI năm sau thay vì năm trước. Con số 16,48% so với năm gốc 100, không phải so với năm trước.",
+    "basis": "Giáo trình SRTC, chương 3: CPI và tỷ lệ lạm phát",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C32-037",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 3,
+    "q": "Một nền kinh tế có GDP 5.000 nghìn tỷ đồng. Công dân nước này nhận thu nhập yếu tố từ nước ngoài là 300 nghìn tỷ đồng, trong khi trả thu nhập yếu tố cho người nước ngoài là 450 nghìn tỷ đồng. Tổng sản phẩm quốc dân (GNP) là bao nhiêu?",
+    "o": [
+      "5.150 nghìn tỷ đồng",
+      "5.750 nghìn tỷ đồng",
+      "4.850 nghìn tỷ đồng",
+      "4.250 nghìn tỷ đồng"
+    ],
+    "a": 2,
+    "e": "GNP = GDP + thu nhập yếu tố nhận từ nước ngoài - thu nhập yếu tố trả ra nước ngoài = 5.000 + 300 - 450 = 4.850. Hai phương án 5.150 và 4.250 làm sai dấu hoặc cộng/trừ cả hai khoản; 5.750 là cộng cả hai khoản vào GDP.",
+    "basis": "Giáo trình SRTC, chương 3: quan hệ giữa GDP và GNP",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C32-038",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 2,
+    "q": "Đồng nội tệ tăng giá so với ngoại tệ (các yếu tố khác không đổi) thường tác động thế nào tới ngoại thương?",
+    "o": [
+      "Hàng xuất khẩu đắt hơn khi tính bằng ngoại tệ nên khó cạnh tranh hơn; hàng nhập khẩu rẻ hơn khi tính bằng nội tệ",
+      "Hàng xuất khẩu rẻ hơn khi tính bằng ngoại tệ nên xuất khẩu tăng; hàng nhập khẩu đắt hơn khi tính bằng nội tệ",
+      "Cả hàng xuất khẩu lẫn hàng nhập khẩu đều rẻ hơn, nên cả xuất khẩu và nhập khẩu cùng tăng mạnh",
+      "Không ảnh hưởng đến xuất nhập khẩu, vì giá hàng hóa không phụ thuộc vào tỷ giá"
+    ],
+    "a": 0,
+    "e": "Nội tệ tăng giá nghĩa là một đơn vị nội tệ đổi được nhiều ngoại tệ hơn: người mua nước ngoài phải trả nhiều ngoại tệ hơn cho hàng xuất khẩu (khó cạnh tranh), còn nhà nhập khẩu trong nước cần ít nội tệ hơn để mua hàng ngoại (nhập khẩu rẻ hơn). Phương án đảo chiều là trường hợp nội tệ mất giá. Giá hàng hóa quốc tế phụ thuộc rõ rệt vào tỷ giá.",
+    "basis": "Giáo trình SRTC, chương 3: tỷ giá hối đoái và ngoại thương",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  }
+]

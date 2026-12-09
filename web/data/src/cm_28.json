@@ -1,0 +1,322 @@
+[
+  {
+    "id": "C28-001",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 3,
+    "q": "Công ty dự kiến trả cổ tức cố định 4.000 đồng/cổ phiếu mỗi năm trong 5 năm tới (cổ tức đầu tiên trả cuối năm nay). Sau đó cổ tức tăng đều 6%/năm mãi mãi. Tỷ suất sinh lời yêu cầu 11%/năm. Giá trị nội tại hiện tại của cổ phiếu (làm tròn đến đồng) là",
+    "o": [
+      "70.644 đồng",
+      "99.584 đồng",
+      "62.260 đồng",
+      "65.108 đồng"
+    ],
+    "a": 3,
+    "e": "PV của 5 khoản 4.000 đồng = 4.000 × [1 − 1,11^−5]/0,11 ≈ 14.783,6. P5 = 4.000 × 1,06/(11% − 6%) = 84.800, chiết khấu 5 năm ≈ 50.324,7. P0 ≈ 14.783,6 + 50.324,7 ≈ 65.108 đồng. Lỗi thường gặp: không chiết khấu P5 (99.584), chiết khấu P5 chỉ 4 năm (70.644), quên nhân (1 + g) khi tính P5 (62.260).",
+    "basis": "Mô hình chiết khấu cổ tức nhiều giai đoạn (cổ tức đều rồi tăng trưởng đều); giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C28-002",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 2,
+    "q": "Khi tốc độ tăng trưởng cổ tức g bằng 0 (cổ tức đều mỗi năm, vĩnh viễn), giá trị cổ phiếu theo mô hình chiết khấu cổ tức được xác định như thế nào?",
+    "o": [
+      "P0 = D/(1 − r), vì không còn phần tăng trưởng để trừ",
+      "Không tính được, vì mô hình chỉ dùng được khi g dương",
+      "P0 = D × (1 + r)/r, vì phải cộng thêm một kỳ lãi",
+      "P0 = D/r, giống cách định giá niên kim vĩnh viễn"
+    ],
+    "a": 3,
+    "e": "Thay g = 0 vào P0 = D1/(r − g) thì D1 = D và P0 = D/r. Mô hình vẫn dùng được; điều kiện để mô hình có nghĩa chỉ là r lớn hơn g. Trường hợp này tương tự cổ phiếu ưu đãi cổ tức cố định.",
+    "basis": "Mô hình Gordon với g = 0 (niên kim vĩnh viễn); giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C28-003",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 2,
+    "q": "Công ty phát hành thành công 2 triệu cổ phiếu với giá 12 USD/cổ phiếu và bán hết. Sau đó giá cổ phiếu trên thị trường thứ cấp tăng lên 15 USD. Tại thời điểm này, vốn chủ sở hữu ghi trên sổ sách của công ty sẽ",
+    "o": [
+      "Tăng thêm 6 triệu USD vì giá thị trường cao hơn giá phát hành",
+      "Giảm 6 triệu USD vì giá cổ phiếu trên thị trường đã biến động",
+      "Chuyển 6 triệu USD từ nợ phải trả sang vốn chủ sở hữu",
+      "Không thay đổi, vì công ty không thu thêm tiền từ giao dịch thứ cấp"
+    ],
+    "a": 3,
+    "e": "Vốn góp trên sổ sách ghi theo số tiền công ty thực thu khi phát hành (2 triệu × 12 USD). Giao dịch trên thị trường thứ cấp diễn ra giữa các nhà đầu tư, công ty không nhận thêm tiền nên sổ sách không đổi; chỉ giá trị thị trường vốn hóa thay đổi.",
+    "basis": "Phân biệt thị trường sơ cấp với thị trường thứ cấp và vốn góp trên sổ sách; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C28-004",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 1,
+    "q": "Để so sánh phần thu nhập bằng tiền của cổ phiếu với lãi suất tiền gửi ngân hàng, nhà đầu tư thường sử dụng chỉ tiêu nào?",
+    "o": [
+      "Hệ số P/E của cổ phiếu",
+      "Tỷ suất cổ tức (cổ tức trên giá thị trường)",
+      "Tỷ lệ cổ tức tính theo phần trăm mệnh giá",
+      "Tỷ suất sinh lời trên vốn chủ sở hữu (ROE)"
+    ],
+    "a": 1,
+    "e": "Tỷ suất cổ tức = cổ tức/giá thị trường cho biết thu nhập bằng tiền trên số vốn thực bỏ ra, nên so sánh được với lãi suất tiền gửi. Cổ tức theo % mệnh giá không phản ánh số vốn nhà đầu tư thực bỏ ra.",
+    "basis": "Tỷ suất cổ tức và các chỉ tiêu thu nhập từ cổ phiếu; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C28-005",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 2,
+    "q": "Lợi nhuận ròng của công ty tăng 25% so với năm trước, đồng thời số cổ phiếu bình quân lưu hành tăng gấp rưỡi (từ S lên 1,5S). Thu nhập trên mỗi cổ phiếu (EPS) thay đổi thế nào?",
+    "o": [
+      "Giảm 25,00%",
+      "Giảm 16,67%",
+      "Tăng 20,00%",
+      "Tăng 87,50%"
+    ],
+    "a": 1,
+    "e": "EPS mới/EPS cũ = 1,25/1,5 = 0,8333 nên EPS giảm 16,67%. Lỗi thường gặp: lấy 25% − 50% (giảm 25%), lấy 1,5/1,25 (tăng 20%), nhân 1,25 với 1,5 (tăng 87,5%).",
+    "basis": "EPS và hiệu ứng pha loãng; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C28-006",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 2,
+    "q": "Khi định giá doanh nghiệp bằng cách chiết khấu dòng tiền tự do của doanh nghiệp (FCFF), cặp dữ liệu đầu vào cốt lõi là",
+    "o": [
+      "FCFF dự báo và chi phí vốn chủ sở hữu",
+      "FCFF dự báo và lãi suất vay trước thuế",
+      "Cổ tức dự kiến và chi phí vốn chủ sở hữu",
+      "FCFF dự báo và chi phí vốn bình quân gia quyền (WACC)"
+    ],
+    "a": 3,
+    "e": "FCFF là dòng tiền thuộc về cả chủ nợ và cổ đông, nên phải chiết khấu theo chi phí vốn bình quân gia quyền. Chiết khấu theo chi phí vốn chủ sở hữu chỉ phù hợp với dòng tiền của cổ đông (FCFE hoặc cổ tức); cần thêm giả định tăng trưởng dài hạn để tính giá trị cuối kỳ.",
+    "basis": "Mô hình chiết khấu dòng tiền tự do doanh nghiệp (FCFF) và WACC; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C28-007",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 2,
+    "q": "Nhận định nào sau đây về giá trị nội tại của một cổ phiếu là đúng?",
+    "o": [
+      "Luôn bằng giá thị trường, vì thị trường luôn phản ánh đầy đủ thông tin",
+      "Bằng giá trị sổ sách trên mỗi cổ phiếu của công ty",
+      "Là giá trị hiện tại của các dòng tiền kỳ vọng, và có thể lệch khỏi giá thị trường",
+      "Bằng mệnh giá cộng thặng dư vốn trên mỗi cổ phiếu"
+    ],
+    "a": 2,
+    "e": "Giá trị nội tại là giá trị hiện tại của các dòng tiền kỳ vọng nhà đầu tư nhận được từ cổ phiếu. Giá thị trường có thể cao hoặc thấp hơn giá trị nội tại, đó là cơ sở để kết luận cổ phiếu bị định giá cao hay thấp.",
+    "basis": "Khái niệm giá trị nội tại và giá thị trường; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C28-008",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 3,
+    "q": "Một ngân hàng cổ phần có tổng tài sản 300 tỷ đồng, trong đó vốn vay 200 tỷ đồng. Lãi thuần năm nay dự kiến 18 tỷ đồng, cổ tức dự kiến chi 4,5 tỷ đồng. Với giả định tăng trưởng đều, tốc độ tăng trưởng cổ tức dự báo là",
+    "o": [
+      "18,00%",
+      "4,50%",
+      "6,00%",
+      "13,50%"
+    ],
+    "a": 3,
+    "e": "Vốn chủ sở hữu = 300 − 200 = 100 tỷ; ROE = 18/100 = 18%; tỷ lệ giữ lại b = (18 − 4,5)/18 = 75%; g = 18% × 75% = 13,50%. Lỗi thường gặp: lấy ROE làm g (18%), nhân ROE với tỷ lệ chi trả (4,50%), dùng ROA thay ROE (6,00%).",
+    "basis": "Tốc độ tăng trưởng bền vững g = ROE × b với ROE suy ra từ cơ cấu vốn; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C28-009",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 3,
+    "q": "Cổ tức vừa trả của công ty là 10.000 đồng/cổ phiếu; cổ tức tăng 20%/năm trong 3 năm tới, sau đó tăng đều 6%/năm. Tỷ suất sinh lời yêu cầu 13%/năm; cổ tức trả vào cuối mỗi năm. Giá cổ phiếu mà nhà đầu tư chấp nhận mua vào đầu năm thứ ba (tức cuối năm thứ hai), làm tròn đến đồng, là",
+    "o": [
+      "261.669 đồng",
+      "215.222 đồng",
+      "246.857 đồng",
+      "231.201 đồng"
+    ],
+    "a": 2,
+    "e": "D3 = 17.280; D4 = 18.316,8; P3 = D4/(13% − 6%) ≈ 261.668,6. Đầu năm thứ ba là cuối năm thứ hai nên P2 = (D3 + P3)/1,13 ≈ 246.857 đồng. Lỗi thường gặp: lấy luôn P3 (261.669), lấy giá hiện tại P0 (215.222), lấy giá cuối năm thứ nhất P1 (231.201).",
+    "basis": "Giá cổ phiếu tại các thời điểm trong tương lai theo mô hình nhiều giai đoạn; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C28-010",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 3,
+    "q": "Cổ tức mỗi cổ phiếu của công ty năm 1 là 1,50 USD và năm 5 là 2,40 USD. Tốc độ tăng cổ tức bình quân hằng năm theo trung bình nhân trong giai đoạn từ năm 1 đến năm 5 (làm tròn 2 chữ số thập phân) là",
+    "o": [
+      "15,00%",
+      "9,86%",
+      "60,00%",
+      "12,47%"
+    ],
+    "a": 3,
+    "e": "Từ năm 1 đến năm 5 có 4 khoảng tăng: g = (2,40/1,50)^(1/4) − 1 = 1,6^0,25 − 1 = 12,47%. Lỗi thường gặp: lấy trung bình cộng 60%/4 (15,00%), dùng 5 kỳ thay vì 4 (9,86%), lấy tổng mức tăng (60,00%).",
+    "basis": "Tốc độ tăng trưởng cổ tức bình quân nhân; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C28-011",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 3,
+    "q": "Công ty vừa trả cổ tức 3 USD; cổ tức tăng đều 9%/năm mãi mãi; tỷ suất sinh lời yêu cầu 16%/năm. Phần giá trị nội tại của cổ phiếu có được nhờ giả định cổ tức tăng trưởng (so với trường hợp cổ tức giữ nguyên 3 USD mỗi năm) xấp xỉ là",
+    "o": [
+      "26,28 USD",
+      "18,75 USD",
+      "27,96 USD",
+      "46,71 USD"
+    ],
+    "a": 2,
+    "e": "Có tăng trưởng: P = 3 × 1,09/(16% − 9%) = 46,71 USD. Không tăng trưởng: P = 3/16% = 18,75 USD. Phần do tăng trưởng đóng góp = 46,71 − 18,75 = 27,96 USD. Lỗi thường gặp: trừ đi 3,27/16% thay cho 3/16% (26,28), chỉ lấy giá trị không tăng trưởng (18,75), lấy cả giá trị có tăng trưởng (46,71).",
+    "basis": "Giá trị cổ phiếu có tăng trưởng so với cổ tức đều (niên kim vĩnh viễn); giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C28-012",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 3,
+    "q": "Công ty hiện chưa trả cổ tức; khoản cổ tức đầu tiên là 5 USD sẽ được trả sau 6 năm nữa (t = 6), sau đó tăng đều 5%/năm mãi mãi. Tỷ suất sinh lời yêu cầu 11%/năm. Giá trị nội tại hiện tại của cổ phiếu là",
+    "o": [
+      "44,55 USD",
+      "83,33 USD",
+      "54,89 USD",
+      "49,45 USD"
+    ],
+    "a": 3,
+    "e": "Cổ tức đầu tiên D6 = 5 USD nên giá tại thời điểm t = 5 là P5 = D6/(r − g) = 5/(11% − 5%) = 83,33 USD. P0 = 83,33/1,11^5 = 49,45 USD. Lỗi thường gặp: chiết khấu 6 năm (44,55), không chiết khấu (83,33), chiết khấu 4 năm (54,89).",
+    "basis": "Định giá cổ phiếu có cổ tức bắt đầu trả muộn; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C28-013",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 3,
+    "q": "Công ty B có EPS năm tới dự kiến 2 USD, cổ tức năm tới 0,8 USD (cuối năm), lợi nhuận và cổ tức tăng đều 7%/năm; giá cổ phiếu hiện tại 24 USD. Giả sử hệ số P/E tính theo EPS năm tới giữ nguyên. Mua cổ phiếu ở giá 24 USD và nắm giữ 1 năm, mức sinh lời kỳ nắm giữ và cách phân tách của nó là",
+    "o": [
+      "10,00% = 6,67% (tăng giá) + 3,33% (lợi suất cổ tức)",
+      "10,33% = 3,33% (tăng giá) + 7,00% (lợi suất cổ tức)",
+      "7,00% = toàn bộ từ tăng giá, cổ tức không tính vào mức sinh lời",
+      "10,33% = 7,00% (tăng giá) + 3,33% (lợi suất cổ tức)"
+    ],
+    "a": 3,
+    "e": "P/E = 24/2 = 12; EPS năm sau = 2 × 1,07 = 2,14 nên P1 = 12 × 2,14 = 25,68 USD. Mức sinh lời = (25,68 − 24 + 0,8)/24 = 10,33%, gồm tăng giá 1,68/24 = 7,00% (đúng bằng g) và lợi suất cổ tức 0,8/24 = 3,33%.",
+    "basis": "Mức sinh lời kỳ nắm giữ gồm lãi vốn và lợi suất cổ tức; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C28-014",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 3,
+    "q": "Công ty có lợi nhuận ròng 2.400 triệu đồng, cổ tức ưu đãi phải trả 300 triệu đồng, vốn cổ phần thường cuối năm 14.000 triệu đồng và vốn cổ phần ưu đãi 2.800 triệu đồng. ROE dành cho cổ đông thường (tính theo vốn cuối năm) là",
+    "o": [
+      "17,14%",
+      "12,50%",
+      "14,29%",
+      "15,00%"
+    ],
+    "a": 3,
+    "e": "Lợi nhuận dành cho cổ đông thường = 2.400 − 300 = 2.100 triệu; ROE cổ đông thường = 2.100/14.000 = 15,00%. Lỗi thường gặp: không trừ cổ tức ưu đãi (17,14%), chia cho cả vốn ưu đãi (12,50%), vừa không trừ cổ tức ưu đãi vừa chia cho cả vốn ưu đãi (14,29%).",
+    "basis": "ROE của cổ đông thường; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C28-015",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 3,
+    "q": "Công ty có giá vốn hàng bán trong năm 36.000 triệu đồng, doanh thu thuần 48.000 triệu đồng; hàng tồn kho đầu năm 5.000 triệu đồng và cuối năm 7.000 triệu đồng. Vòng quay hàng tồn kho (tính theo hàng tồn kho bình quân) là",
+    "o": [
+      "5,14 vòng",
+      "7,20 vòng",
+      "8,00 vòng",
+      "6,00 vòng"
+    ],
+    "a": 3,
+    "e": "Hàng tồn kho bình quân = (5.000 + 7.000)/2 = 6.000; vòng quay = giá vốn/hàng tồn kho bình quân = 36.000/6.000 = 6,00 vòng. Lỗi thường gặp: chia cho tồn kho cuối năm (5,14), chia cho tồn kho đầu năm (7,20), dùng doanh thu thay giá vốn (8,00).",
+    "basis": "Vòng quay hàng tồn kho; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C28-016",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 3,
+    "q": "Công ty có lợi nhuận ròng 2.000 triệu đồng, cổ tức ưu đãi 200 triệu đồng và cổ tức thường 540 triệu đồng. Tỷ lệ chi trả cổ tức cho cổ đông thường (tính trên lợi nhuận dành cho cổ đông thường) là",
+    "o": [
+      "27,00%",
+      "37,00%",
+      "70,00%",
+      "30,00%"
+    ],
+    "a": 3,
+    "e": "Lợi nhuận dành cho cổ đông thường = 2.000 − 200 = 1.800 triệu; tỷ lệ chi trả = 540/1.800 = 30,00%. Lỗi thường gặp: chia cho toàn bộ lợi nhuận ròng (27,00%), cộng cả cổ tức ưu đãi vào tử số (37,00%), lấy tỷ lệ giữ lại (70,00%).",
+    "basis": "Tỷ lệ chi trả cổ tức của cổ đông thường; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  }
+]

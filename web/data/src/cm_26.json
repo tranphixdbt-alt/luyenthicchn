@@ -1,0 +1,302 @@
+[
+  {
+    "id": "C26-001",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Chứng khoán phái sinh",
+    "level": 2,
+    "q": "Giá trị lý thuyết của một quyền chọn bán theo mô hình Black–Scholes là 8,20 nghìn đồng, trong khi giá đang giao dịch trên thị trường là 7,10 nghìn đồng (cùng điều khoản hợp đồng). Nếu tin vào mô hình, nhận định nào hợp lý?",
+    "o": [
+      "Quyền chọn đang bị định giá cao so với giá trị lý thuyết, nhà đầu tư có thể cân nhắc bán",
+      "Quyền chọn đang bị định giá thấp so với giá trị lý thuyết, nhà đầu tư có thể cân nhắc mua",
+      "Quyền chọn được định giá hợp lý nên hoàn toàn không có cơ hội chênh lệch giá",
+      "Chênh lệch này cho thấy người mua quyền chọn chắc chắn thua lỗ khi đến ngày đáo hạn"
+    ],
+    "a": 1,
+    "e": "Giá thị trường (7,10) thấp hơn giá trị lý thuyết (8,20) nên quyền chọn đang rẻ so với mô hình; người tin mô hình sẽ cân nhắc mua để hưởng chênh lệch khi giá trở về giá trị hợp lý. Ngược lại, giá thị trường cao hơn giá trị lý thuyết thì quyền chọn đang đắt.",
+    "basis": "So sánh giá thị trường với giá trị lý thuyết của quyền chọn (mô hình Black–Scholes); Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C26-003",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Chứng khoán phái sinh",
+    "level": 2,
+    "q": "Nhà đầu tư M mua một quyền chọn mua, nhà đầu tư N mua một hợp đồng tương lai trên cùng tài sản cơ sở. Nếu giá tài sản cơ sở giảm rất mạnh trước ngày đáo hạn, nhận định nào đúng về mức lỗ?",
+    "o": [
+      "M lỗ không giới hạn vì bị buộc mua tài sản ở giá thực hiện; N chỉ lỗ tối đa bằng số tiền ký quỹ ban đầu",
+      "M và N đều chỉ lỗ tối đa bằng khoản tiền đã nộp lúc mở vị thế (phí hoặc ký quỹ ban đầu)",
+      "M và N đều không bị lỗ vì giá giảm không ảnh hưởng đến người đang ở vị thế mua trước ngày đáo hạn",
+      "M lỗ tối đa bằng phí quyền chọn đã trả; N có thể lỗ vượt số ký quỹ ban đầu và phải ký quỹ bổ sung"
+    ],
+    "a": 3,
+    "e": "Người mua quyền chọn trả phí để có quyền chứ không có nghĩa vụ, nên có thể bỏ không thực hiện và lỗ tối đa bằng phí. Hợp đồng tương lai là cam kết hai chiều, lãi lỗ được thanh toán hằng ngày; khi giá giảm mạnh, bên mua phải bổ sung ký quỹ và khoản lỗ có thể vượt số ký quỹ ban đầu.",
+    "basis": "So sánh quyền chọn và hợp đồng tương lai (quyền – nghĩa vụ, phí, ký quỹ); Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C26-004",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Tổng quan về phân tích và đầu tư",
+    "level": 1,
+    "q": "Trên thị trường phi tập trung (OTC), giá giao dịch chứng khoán được xác lập chủ yếu bằng cách nào?",
+    "o": [
+      "Các bên thương lượng, thỏa thuận trực tiếp với nhau, thường thông qua nhà tạo lập thị trường hoặc nhà môi giới",
+      "Mọi lệnh mua và lệnh bán được tập trung về một sở giao dịch để khớp theo nguyên tắc ưu tiên giá và thời gian",
+      "Giá do cơ quan quản lý thị trường ấn định mỗi ngày và các bên bắt buộc phải giao dịch theo mức giá đó",
+      "Giá được xác định bằng một đợt đấu giá chung cho tất cả nhà đầu tư vào một thời điểm cố định trong ngày"
+    ],
+    "a": 0,
+    "e": "Thị trường OTC không có địa điểm giao dịch tập trung; giá hình thành qua thương lượng giữa các bên (thường có nhà tạo lập thị trường báo giá mua – bán). Khớp lệnh tập trung và đấu giá là đặc trưng của sở giao dịch.",
+    "basis": "Phân loại thị trường theo hình thức tổ chức: tập trung và phi tập trung (OTC); Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C26-005",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Tổng quan về phân tích và đầu tư",
+    "level": 2,
+    "q": "Chỉ số giá cổ phiếu theo phương pháp Paasche khác phương pháp Laspeyres ở điểm cơ bản nào?",
+    "o": [
+      "Paasche dùng khối lượng của kỳ gốc làm quyền số, còn Laspeyres dùng khối lượng của kỳ tính toán",
+      "Paasche dùng khối lượng của kỳ tính toán (kỳ báo cáo) làm quyền số, còn Laspeyres cố định khối lượng của kỳ gốc",
+      "Paasche dùng giá của kỳ gốc làm quyền số, còn Laspeyres dùng giá của kỳ tính toán",
+      "Paasche không dùng quyền số mà lấy bình quân giản đơn thị giá, còn Laspeyres có dùng quyền số"
+    ],
+    "a": 1,
+    "e": "Chỉ số Paasche: I_P = Σ(q_t·p_t)/Σ(q_t·p_0), quyền số là khối lượng kỳ tính toán nên luôn phản ánh cơ cấu hiện tại. Chỉ số Laspeyres: I_L = Σ(q_0·p_t)/Σ(q_0·p_0), quyền số là khối lượng kỳ gốc.",
+    "basis": "Phương pháp tính chỉ số giá cổ phiếu: Paasche và Laspeyres; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C26-006",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Tổng quan về phân tích và đầu tư",
+    "level": 3,
+    "q": "Với cùng kỳ gốc, chỉ số Paasche của một rổ cổ phiếu là 130 điểm và chỉ số Laspeyres là 110 điểm. Chỉ số Fisher của rổ này xấp xỉ bao nhiêu điểm?",
+    "o": [
+      "120,00",
+      "118,18",
+      "143,00",
+      "119,58"
+    ],
+    "a": 3,
+    "e": "Chỉ số Fisher là bình quân nhân (trung bình nhân) của hai chỉ số: I_F = √(I_P × I_L) = √(130 × 110) ≈ 119,58. Trung bình cộng cho 120,00; tỷ số hai chỉ số cho 118,18.",
+    "basis": "Chỉ số Fisher = căn bậc hai của tích chỉ số Paasche và Laspeyres; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C26-007",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Tổng quan về phân tích và đầu tư",
+    "level": 2,
+    "q": "Chỉ số giá cổ phiếu tính bằng cách cộng thị giá các cổ phiếu trong rổ rồi chia cho số cổ phiếu (bình quân giản đơn) cho kết quả đáng tin cậy nhất trong trường hợp nào?",
+    "o": [
+      "Mức giá của các cổ phiếu trong rổ phân tán mạnh, có mã giá rất cao và mã giá rất thấp",
+      "Khối lượng niêm yết của các cổ phiếu trong rổ chênh lệch rất lớn và thay đổi liên tục",
+      "Mức giá của các cổ phiếu trong rổ khá đồng đều, độ phân tán giá thấp",
+      "Rổ gồm toàn bộ cổ phiếu niêm yết có vốn hóa chênh lệch lớn giữa các doanh nghiệp"
+    ],
+    "a": 2,
+    "e": "Bình quân giản đơn thị giá bị chi phối bởi các cổ phiếu có giá cao, nên chỉ phù hợp khi giá các cổ phiếu trong rổ gần nhau. Khi giá phân tán mạnh nên dùng bình quân nhân giản đơn hoặc phương pháp gia quyền.",
+    "basis": "Ưu – nhược điểm của chỉ số bình quân giản đơn thị giá; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C26-008",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Tổng quan về phân tích và đầu tư",
+    "level": 2,
+    "q": "Khi chọn cổ phiếu vào rổ đại diện để tính chỉ số giá của thị trường, nhóm tiêu thức nào sau đây được xem là quan trọng?",
+    "o": [
+      "Tốc độ tăng trưởng lợi nhuận, tỷ lệ cổ tức và hệ số P/E của từng cổ phiếu",
+      "Số lượng cổ phiếu niêm yết, giá trị niêm yết và tỷ lệ giao dịch (về khối lượng, giá trị)",
+      "Số năm hoạt động, số lượng cổ đông và vốn điều lệ tối thiểu của doanh nghiệp",
+      "Ngành nghề kinh doanh, địa bàn đặt trụ sở và tỷ lệ sở hữu của Nhà nước"
+    ],
+    "a": 1,
+    "e": "Rổ đại diện cần phản ánh đúng quy mô và mức độ giao dịch của thị trường nên xét số lượng và giá trị niêm yết cùng tỷ lệ giao dịch. Với thị trường mới có ít mã, rổ có thể gồm tất cả cổ phiếu, tạm loại các mã lâu không giao dịch.",
+    "basis": "Tiêu thức chọn rổ cổ phiếu tính chỉ số giá; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C26-011",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 3,
+    "q": "Danh mục gồm 4 cổ phiếu, mỗi loại 1 cổ phiếu: M (giá 120.000 đồng, mức sinh lời 6%); N (50.000 đồng, 12%); P (80.000 đồng, 10%); Q (50.000 đồng, 18%). Mức sinh lời của cả danh mục là:",
+    "o": [
+      "11,50%",
+      "9,47%",
+      "10,07%",
+      "10,47%"
+    ],
+    "a": 2,
+    "e": "Mức sinh lời danh mục là bình quân gia quyền theo giá trị: (120×6 + 50×12 + 80×10 + 50×18)/300 = 3.020/300 ≈ 10,07%. Bình quân cộng đơn giản (không tính tỷ trọng) cho 11,50%, là cách tính sai.",
+    "basis": "Mức sinh lời của danh mục là bình quân gia quyền theo tỷ trọng giá trị; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C26-013",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 2,
+    "q": "Phát biểu nào sau đây về hệ số beta của một tài sản là đúng?",
+    "o": [
+      "Beta không bao giờ âm vì phương sai của thị trường luôn là số dương",
+      "Beta bằng 0 có nghĩa là tổng rủi ro của tài sản (độ lệch chuẩn) cũng bằng 0",
+      "Beta có thể âm khi lợi suất của tài sản thường biến động ngược chiều với thị trường",
+      "Beta lớn hơn 1 cho biết rủi ro riêng của tài sản cao hơn rủi ro riêng của thị trường"
+    ],
+    "a": 2,
+    "e": "Beta = Cov(Rᵢ, Rₘ)/Var(Rₘ). Phương sai thị trường dương nhưng hiệp phương sai có thể âm nên beta có thể âm (tài sản phòng thủ ngược chiều thị trường). Beta chỉ đo rủi ro hệ thống, không phản ánh rủi ro riêng hay tổng rủi ro; beta lớn hơn 1 nghĩa là biến động mạnh hơn thị trường.",
+    "basis": "Ý nghĩa và dấu của hệ số beta trong CAPM; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C26-014",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 3,
+    "q": "Giá cổ phiếu F hiện là 40.000 đồng. Khảo sát 50 chuyên gia về giá sau 1 năm (không tính cổ tức): 20 người dự báo 48.000 đồng; 15 người dự báo 44.000 đồng; 10 người dự báo 40.000 đồng; 5 người dự báo 34.000 đồng. Mức sinh lời kỳ vọng và độ lệch chuẩn khi đầu tư vào F lần lượt là:",
+    "o": [
+      "9,50% và 11,06%",
+      "9,50% và 122,25 (%²)",
+      "3,75% và 12,93%",
+      "9,50% và 14,58%"
+    ],
+    "a": 0,
+    "e": "Mức sinh lời các kịch bản: +20%; +10%; 0%; −15% với xác suất 0,4; 0,3; 0,2; 0,1. E(R) = 9,50%. Phương sai = Σ pᵢ(Rᵢ − E)² = 0,012225 ⇒ σ = 11,06%. 122,25 (%²) là phương sai chưa lấy căn; 3,75% và 12,93% là kết quả khi coi các kịch bản có xác suất bằng nhau; 14,58% là độ lệch so với 0 thay vì so với kỳ vọng.",
+    "basis": "Mức sinh lời kỳ vọng và rủi ro từ phân bố xác suất; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C26-015",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 3,
+    "q": "Còn 25 năm nữa bạn về hưu và muốn từ lúc đó có thêm 3 triệu đồng mỗi tháng, nhận vĩnh viễn, chỉ từ tiền lãi (không động tới gốc). Trong 25 năm tới lãi suất là 8%/năm; sau khi về hưu lãi suất là 0,4%/tháng. Mỗi năm (gửi vào cuối năm) bạn cần gửi khoảng bao nhiêu?",
+    "o": [
+      "10,26 triệu đồng",
+      "9,50 triệu đồng",
+      "30,00 triệu đồng",
+      "6,16 triệu đồng"
+    ],
+    "a": 0,
+    "e": "Số tiền cần có khi về hưu = 3/0,4% = 750 triệu đồng (niên kim vĩnh viễn theo tháng). Gửi cuối mỗi năm: C × [(1,08²⁵ − 1)/0,08] = 750 ⇒ C = 750/73,1059 ≈ 10,26 triệu đồng. 9,50 là gửi đầu năm; 30,00 là chia đều không tính lãi; 6,16 là dùng lãi suất 8%/năm cho dòng tiền vĩnh viễn.",
+    "basis": "Niên kim vĩnh viễn và quỹ tích lũy hưu trí; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C26-016",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 3,
+    "q": "Nhà đầu tư mua 3.000 cổ phiếu giá 20.000 đồng/cổ phiếu, nhận cổ tức tiền mặt 1.500.000 đồng (trước thuế) rồi bán toàn bộ với giá 20.600 đồng/cổ phiếu. Phí giao dịch 0,15% giá trị mỗi lần mua và bán; thuế giao dịch khi bán 0,1%; thuế thu nhập từ cổ tức 5%. Mức sinh lời của khoản đầu tư là:",
+    "o": [
+      "5,50%",
+      "5,08%",
+      "5,12%",
+      "4,96%"
+    ],
+    "a": 3,
+    "e": "Vốn bỏ ra = 3.000 × 20.000 × 1,0015 = 60.090.000 đồng. Thu về = 3.000 × 20.600 × (1 − 0,25%) + 1.500.000 × 95% = 63.070.500 đồng. Mức sinh lời = (63.070.500 − 60.090.000)/60.090.000 ≈ 4,96%. 5,50% bỏ qua mọi chi phí và thuế; 5,08% quên thuế cổ tức; 5,12% không tính phí mua vào vốn.",
+    "basis": "Mức sinh lời thực tế sau phí và thuế; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C26-018",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 3,
+    "q": "Ông K cân nhắc mua một lô đất giá 3.000 triệu đồng, kỳ vọng bán được 5.400 triệu đồng sau 8 năm. Ông cho rằng mức sinh lời hợp lý của khoản đầu tư này phải là 9%/năm. Mức sinh lời nội hoàn (IRR) và quyết định hợp lý của ông K là:",
+    "o": [
+      "7,62%/năm; không nên đầu tư vì thấp hơn mức yêu cầu 9%/năm",
+      "7,62%/năm; nên đầu tư vì mức sinh lời dương",
+      "10,00%/năm; nên đầu tư vì cao hơn mức yêu cầu 9%/năm",
+      "6,75%/năm; không nên đầu tư vì thấp hơn mức yêu cầu 9%/năm"
+    ],
+    "a": 0,
+    "e": "IRR = (5.400/3.000)^(1/8) − 1 = 1,8^(0,125) − 1 ≈ 7,62%/năm < 9% yêu cầu (tương đương 3.000 × 1,09⁸ ≈ 5.978 triệu đồng > 5.400 triệu đồng) ⇒ không nên đầu tư. 10,00% là lấy 80%/8 năm (lãi đơn); 6,75% là nhầm n = 9.",
+    "basis": "Mức sinh lời nội hoàn và quyết định đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C26-020",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 2,
+    "q": "Chỉ tiêu nào sau đây KHÔNG phải là thước đo rủi ro của một chứng khoán?",
+    "o": [
+      "Mức sinh lời kỳ vọng (bình quân) của chứng khoán",
+      "Độ lệch chuẩn của mức sinh lời",
+      "Phương sai của mức sinh lời",
+      "Hệ số beta so với thị trường"
+    ],
+    "a": 0,
+    "e": "Độ lệch chuẩn và phương sai đo tổng rủi ro (mức biến động của mức sinh lời), beta đo rủi ro hệ thống. Mức sinh lời kỳ vọng là thước đo lợi ích, không phải rủi ro.",
+    "basis": "Các thước đo rủi ro của chứng khoán; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C26-021",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 2,
+    "q": "Có bốn loại rủi ro: (I) rủi ro lãi suất, (II) rủi ro kinh doanh, (III) rủi ro sức mua, (IV) rủi ro tài chính. Những loại rủi ro riêng của doanh nghiệp, mà doanh nghiệp có thể kiểm soát ở mức độ tương đối là:",
+    "o": [
+      "Rủi ro lãi suất và rủi ro kinh doanh",
+      "Rủi ro kinh doanh và rủi ro sức mua",
+      "Rủi ro sức mua và rủi ro tài chính",
+      "Rủi ro kinh doanh và rủi ro tài chính"
+    ],
+    "a": 3,
+    "e": "Rủi ro kinh doanh (biến động doanh thu, chi phí) và rủi ro tài chính (đòn bẩy nợ) gắn với từng doanh nghiệp nên có thể kiểm soát tương đối. Rủi ro lãi suất và rủi ro sức mua (lạm phát) là rủi ro hệ thống, tác động lên cả thị trường.",
+    "basis": "Phân loại rủi ro: hệ thống và riêng của doanh nghiệp; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  }
+]

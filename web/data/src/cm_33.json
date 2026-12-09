@@ -1,0 +1,262 @@
+[
+  {
+    "id": "C33-002",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 3,
+    "q": "Công ty vừa trả cổ tức 2.400 đồng/cổ phiếu, giá thị trường hiện tại 60.000 đồng, mức sinh lời yêu cầu 14%/năm. Nếu thị trường định giá theo mô hình tăng trưởng cổ tức đều, tốc độ tăng trưởng cổ tức mà giá hiện tại ngầm định xấp xỉ là:",
+    "o": [
+      "9,62%",
+      "10,00%",
+      "9,23%",
+      "4,00%"
+    ],
+    "a": 0,
+    "e": "P0 = D0(1+g)/(r − g) ⇒ 60.000(0,14 − g) = 2.400(1 + g) ⇒ 8.400 − 2.400 = 62.400g ⇒ g = 6.000/62.400 = 9,62%. Kết quả 10% xảy ra khi coi 2.400 là cổ tức năm tới (r − D/P); 4% là tỷ suất cổ tức.",
+    "basis": "Mô hình Gordon tăng trưởng cổ tức đều, giải ngược tìm g; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C33-003",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá trái phiếu",
+    "level": 3,
+    "q": "Trái phiếu Chính phủ kỳ hạn 2 năm có lợi suất đáo hạn 5,0%/năm, trái phiếu cùng loại kỳ hạn 6 năm có lợi suất 7,0%/năm. Dùng nội suy tuyến tính, lợi suất ước tính của trái phiếu kỳ hạn 5 năm là:",
+    "o": [
+      "6,00%",
+      "6,50%",
+      "6,67%",
+      "5,75%"
+    ],
+    "a": 1,
+    "e": "Nội suy: 5% + (7% − 5%) × (5 − 2)/(6 − 2) = 5% + 2% × 0,75 = 6,5%. Lấy trung bình hai đầu ra 6,0%; chia cho 5/6 thay vì 3/4 ra 6,67%.",
+    "basis": "Nội suy tuyến tính lợi suất theo kỳ hạn; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C33-004",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Chứng khoán phái sinh",
+    "level": 2,
+    "q": "Một quỹ đang nắm danh mục trái phiếu dài hạn và lo ngại mặt bằng lãi suất sắp tăng. Để phòng vệ rủi ro bằng hợp đồng tương lai trái phiếu (lãi suất), quỹ nên:",
+    "o": [
+      "Mở vị thế bán hợp đồng tương lai, vì lãi suất tăng làm giá hợp đồng giảm và khoản lãi bù được lỗ trên danh mục",
+      "Mở vị thế mua hợp đồng tương lai, vì lãi suất tăng làm giá hợp đồng tăng và khoản lãi bù được lỗ trên danh mục",
+      "Mở vị thế mua hợp đồng tương lai, vì khi lãi suất tăng thì danh mục trái phiếu hiện có cũng tăng giá theo",
+      "Không dùng hợp đồng tương lai, vì loại hợp đồng này chỉ phục vụ mục đích đầu cơ chứ không phòng vệ được"
+    ],
+    "a": 0,
+    "e": "Lãi suất tăng thì giá trái phiếu và giá hợp đồng tương lai trên trái phiếu cùng giảm. Quỹ cần vị thế bán hợp đồng tương lai: khi giá giảm, vị thế bán có lãi, bù cho khoản lỗ của danh mục đang nắm giữ. Vị thế mua sẽ lỗ thêm.",
+    "basis": "Phòng vệ rủi ro lãi suất bằng hợp đồng tương lai; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C33-005",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá trái phiếu",
+    "level": 2,
+    "q": "Đường cong lợi suất đảo ngược (lợi suất trái phiếu dài hạn thấp hơn lợi suất ngắn hạn) thường được giới đầu tư xem là:",
+    "o": [
+      "Tín hiệu cảnh báo nền kinh tế có thể suy thoái",
+      "Dấu hiệu kinh tế đang tăng trưởng rất nóng",
+      "Trạng thái bình thường của thị trường trái phiếu",
+      "Hiện tượng không mang ý nghĩa dự báo nào"
+    ],
+    "a": 0,
+    "e": "Khi thị trường kỳ vọng lãi suất tương lai giảm (thường do kinh tế suy yếu) thì lợi suất dài hạn thấp hơn ngắn hạn, đường cong dốc xuống. Trạng thái bình thường là đường cong dốc lên.",
+    "basis": "Cấu trúc kỳ hạn của lãi suất; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C33-006",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá trái phiếu",
+    "level": 1,
+    "q": "Nhà đầu tư mua trái phiếu có lãi suất cố định, sau đó phải bán trước hạn đúng lúc lãi suất thị trường tăng nên bán thấp hơn giá mua. Khoản thiệt hại này thuộc loại rủi ro nào?",
+    "o": [
+      "Rủi ro lãi suất",
+      "Rủi ro tái đầu tư",
+      "Rủi ro tín dụng",
+      "Rủi ro mua lại"
+    ],
+    "a": 0,
+    "e": "Rủi ro lãi suất là rủi ro giá trái phiếu giảm khi lãi suất thị trường tăng, ảnh hưởng người phải bán trước hạn. Rủi ro tái đầu tư là việc phải đầu tư lại coupon ở lãi suất thấp hơn; rủi ro tín dụng liên quan khả năng trả nợ của người phát hành.",
+    "basis": "Các loại rủi ro của trái phiếu; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C33-007",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Trong phân tích kỹ thuật, kênh xu thế (trend channel) của một xu thế tăng được tạo thành bằng cách nào?",
+    "o": [
+      "Vẽ thêm đường song song với đường xu thế qua các đỉnh",
+      "Nối các đỉnh thấp dần của đường giá cùng giai đoạn",
+      "Vẽ đường nằm ngang qua đỉnh cao nhất của giai đoạn",
+      "Lấy trung bình giá đóng cửa 20 phiên gần nhất"
+    ],
+    "a": 0,
+    "e": "Kênh xu thế gồm đường xu thế (nối các đáy cao dần) và một đường song song đi qua các đỉnh; giá thường dao động trong kênh này.",
+    "basis": "Đường xu thế và kênh xu thế trong phân tích kỹ thuật; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C33-008",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Theo phân tích kỹ thuật, khi một mức hỗ trợ bị giá phá vỡ xuống dưới một cách dứt khoát (kèm khối lượng lớn) thì mức giá đó thường:",
+    "o": [
+      "Trở thành mức kháng cự khi giá hồi lên trở lại",
+      "Mất hoàn toàn ý nghĩa và không còn tác dụng gì nữa",
+      "Trở thành mức hỗ trợ mạnh hơn trước",
+      "Chỉ còn ý nghĩa trên biểu đồ tháng"
+    ],
+    "a": 0,
+    "e": "Mức hỗ trợ bị phá vỡ thường chuyển vai trò thành kháng cự (và ngược lại): những người mua ở vùng giá đó đang lỗ sẽ bán khi giá hồi lại.",
+    "basis": "Hỗ trợ và kháng cự trong phân tích kỹ thuật; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C33-009",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 1,
+    "q": "Trong phân tích và đầu tư chứng khoán, rủi ro của một khoản đầu tư được hiểu là:",
+    "o": [
+      "Mức bất định của mức sinh lời thực tế so với kỳ vọng",
+      "Khả năng chắc chắn bị mất toàn bộ số vốn đã đầu tư",
+      "Phần tiền bị thất thoát do chi phí giao dịch và thuế phí",
+      "Mức chênh lệch giữa giá mua và giá bán khi bị lỗ"
+    ],
+    "a": 0,
+    "e": "Rủi ro là sự không chắc chắn của kết quả đầu tư, thể hiện ở mức dao động của mức sinh lời quanh giá trị kỳ vọng (có thể cao hơn hoặc thấp hơn), không chỉ là khả năng thua lỗ.",
+    "basis": "Khái niệm rủi ro trong đầu tư; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C33-010",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 1,
+    "q": "Ông K sẽ nhận 1 tỷ đồng sau 5 năm nữa từ một ngân hàng không có rủi ro tín dụng, trong điều kiện lãi suất thị trường dương. Giá trị hiện tại của khoản tiền đó:",
+    "o": [
+      "Nhỏ hơn 1 tỷ đồng",
+      "Đúng bằng 1 tỷ đồng",
+      "Lớn hơn 1 tỷ đồng",
+      "Không thể so sánh với 1 tỷ đồng"
+    ],
+    "a": 0,
+    "e": "Tiền có giá trị theo thời gian: PV = 1 tỷ/(1 + r)^5 và với r > 0 thì PV nhỏ hơn 1 tỷ đồng.",
+    "basis": "Giá trị thời gian của tiền; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C33-011",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 1,
+    "q": "Tỷ suất chiết khấu dùng để quy các dòng tiền tương lai về giá trị hiện tại thực chất chính là:",
+    "o": [
+      "Mức sinh lời yêu cầu của nhà đầu tư ứng với rủi ro của dòng tiền",
+      "Tỷ suất cổ tức mà doanh nghiệp công bố cho cổ đông hằng năm",
+      "Mức sinh lời kế toán trên vốn chủ sở hữu của công ty phát hành",
+      "Lãi suất tái chiết khấu do ngân hàng trung ương ấn định"
+    ],
+    "a": 0,
+    "e": "Tỷ suất chiết khấu phản ánh mức sinh lời tối thiểu nhà đầu tư đòi hỏi cho mức rủi ro của dòng tiền; rủi ro càng cao thì tỷ suất này càng lớn.",
+    "basis": "Chiết khấu dòng tiền và mức sinh lời yêu cầu; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C33-012",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 2,
+    "q": "Nhà đầu tư X có hệ số ngại rủi ro A = 3, nhà đầu tư Y có A = 5. Với cùng một khoản đầu tư rủi ro, so sánh mức bù rủi ro mà hai người đòi hỏi:",
+    "o": [
+      "Y đòi mức bù cao hơn X",
+      "X đòi mức bù cao hơn Y",
+      "Hai người đòi mức bù bằng nhau",
+      "Không thể so sánh nếu thiếu độ lệch chuẩn"
+    ],
+    "a": 0,
+    "e": "Hệ số ngại rủi ro càng lớn thì người đầu tư càng cần được bù nhiều hơn cho cùng một lượng rủi ro (hữu dụng U = E(r) − ½Aσ² giảm nhanh hơn khi A lớn).",
+    "basis": "Hàm hữu dụng và mức ngại rủi ro; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C33-013",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 1,
+    "q": "Trong vòng đời của một ngành, giai đoạn nào có doanh số tăng trưởng ổn định, xấp xỉ tốc độ tăng của toàn nền kinh tế?",
+    "o": [
+      "Giai đoạn chín muồi",
+      "Giai đoạn khởi đầu",
+      "Giai đoạn tăng trưởng nhanh",
+      "Giai đoạn suy thoái"
+    ],
+    "a": 0,
+    "e": "Ở giai đoạn chín muồi, thị trường đã bão hòa nên doanh số tăng đều quanh mức tăng của nền kinh tế. Giai đoạn tăng trưởng nhanh có tốc độ vượt xa nền kinh tế; giai đoạn suy thoái doanh số giảm.",
+    "basis": "Vòng đời ngành; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C33-014",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Thị trường hiệu quả và tài chính hành vi",
+    "level": 2,
+    "q": "Nhà đầu tư thấy thông tin \"quỹ có 90% khả năng không bị lỗ\" hấp dẫn hơn \"quỹ có 10% khả năng bị lỗ\", dù hai thông tin tương đương nhau. Đây là biểu hiện của:",
+    "o": [
+      "Hiệu ứng khung (framing)",
+      "Hiệu ứng neo đậu (anchoring)",
+      "Hiệu ứng bầy đàn (herding)",
+      "Thiên kiến quá tự tin"
+    ],
+    "a": 0,
+    "e": "Cùng một nội dung nhưng cách trình bày (khung) khác nhau khiến quyết định thay đổi: đó là hiệu ứng khung.",
+    "basis": "Tài chính hành vi: hiệu ứng khung; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  }
+]

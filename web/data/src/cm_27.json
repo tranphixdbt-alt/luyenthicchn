@@ -1,0 +1,322 @@
+[
+  {
+    "id": "C27-003",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 3,
+    "q": "Mức sinh lời dự báo của hai cổ phiếu X và Y theo ba kịch bản: kịch bản 1 (xác suất 0,3): X = 20%, Y = 4%; kịch bản 2 (xác suất 0,5): X = 8%, Y = −3%; kịch bản 3 (xác suất 0,2): X = −10%, Y = 10%. Biết E(X) = 8%, E(Y) = 1,7%, σ(X) ≈ 10,39%, σ(Y) ≈ 5,14%. Hiệp phương sai và hệ số tương quan giữa X và Y lần lượt xấp xỉ:",
+    "o": [
+      "Cov = −21,6; ρ ≈ −0,40, hai cổ phiếu biến động ngược chiều ở mức vừa phải",
+      "Cov = 21,6; ρ ≈ 0,40, hai cổ phiếu biến động cùng chiều ở mức vừa phải",
+      "Cov = −21,6; ρ ≈ −1,00, hai cổ phiếu biến động ngược chiều hoàn toàn",
+      "Cov = −2,16; ρ ≈ −0,04, hai cổ phiếu gần như độc lập với nhau"
+    ],
+    "a": 0,
+    "e": "Cov = 0,3×(20−8)×(4−1,7) + 0,5×(8−8)×(−3−1,7) + 0,2×(−10−8)×(10−1,7) = 8,28 + 0 − 29,88 = −21,6. ρ = −21,6/(10,39×5,14) ≈ −0,40. Hiệp phương sai âm và ρ nằm giữa −1 và 0 nên hai cổ phiếu biến động ngược chiều ở mức vừa phải, kết hợp chúng giúp giảm rủi ro đáng kể nhưng chưa triệt tiêu.",
+    "basis": "Hiệp phương sai, hệ số tương quan và lợi ích đa dạng hóa; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C27-004",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 3,
+    "q": "Lợi suất hằng năm của hai cổ phiếu X và Y trong 4 năm: năm 1: X = 6%, Y = 2%; năm 2: X = −2%, Y = −4%; năm 3: X = 9%, Y = 5%; năm 4: X = −5%, Y = −1%. Lợi suất bình quân và độ lệch chuẩn mẫu (chia cho n − 1) của X và Y lần lượt là:",
+    "o": [
+      "X: 2% và ≈ 5,70%; Y: 0,5% và ≈ 3,35%",
+      "X: 2% và ≈ 6,58%; Y: 0,5% và ≈ 3,87%",
+      "X: 4% và ≈ 6,58%; Y: 1,0% và ≈ 3,87%",
+      "X: 2% và ≈ 43,33%; Y: 0,5% và ≈ 15,00%"
+    ],
+    "a": 1,
+    "e": "Bình quân X = (6 − 2 + 9 − 5)/4 = 2%; Y = (2 − 4 + 5 − 1)/4 = 0,5%. Tổng bình phương độ lệch của X = 16 + 16 + 49 + 49 = 130, chia cho n − 1 = 3 được phương sai 43,33, σ(X) ≈ 6,58%. Của Y: 2,25 + 20,25 + 20,25 + 2,25 = 45, chia 3 = 15, σ(Y) ≈ 3,87%. Chia cho n (độ lệch chuẩn tổng thể) cho 5,70% và 3,35%; còn 43,33 và 15,00 là phương sai chưa khai căn.",
+    "basis": "Lợi suất bình quân và độ lệch chuẩn mẫu từ số liệu lịch sử; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C27-005",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 3,
+    "q": "Với số liệu lợi suất 4 năm của hai cổ phiếu X và Y: X = 6%; −2%; 9%; −5% và Y = 2%; −4%; 5%; −1% (bình quân X = 2%, Y = 0,5%; độ lệch chuẩn mẫu X ≈ 6,58%, Y ≈ 3,87%). Hiệp phương sai mẫu (chia cho n − 1) và hệ số tương quan giữa X và Y lần lượt là:",
+    "o": [
+      "Cov ≈ 22,0; ρ ≈ 0,86",
+      "Cov ≈ 22,0; ρ ≈ −0,86",
+      "Cov ≈ 16,5; ρ ≈ 0,65",
+      "Cov ≈ 66,0; ρ ≈ 2,59"
+    ],
+    "a": 0,
+    "e": "Tích các độ lệch: (4)(1,5) + (−4)(−4,5) + (7)(4,5) + (−7)(−1,5) = 6 + 18 + 31,5 + 10,5 = 66. Cov mẫu = 66/3 = 22,0. ρ = 22,0/(6,58×3,87) ≈ 0,86, hai cổ phiếu biến động cùng chiều khá mạnh nên kết hợp chúng chỉ giảm được ít rủi ro. Cov = 16,5 là chia cho n; ρ = 2,59 vượt quá 1 là dấu hiệu quên chia cho n − 1.",
+    "basis": "Hiệp phương sai mẫu và hệ số tương quan; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C27-006",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 1,
+    "q": "Hiệp phương sai giữa mức sinh lời của hai chứng khoán mang giá trị dương cho biết điều gì?",
+    "o": [
+      "Mức sinh lời của hai chứng khoán có xu hướng biến động cùng chiều với nhau",
+      "Mức sinh lời của hai chứng khoán có xu hướng biến động ngược chiều với nhau",
+      "Hai chứng khoán hoàn toàn độc lập, kết hợp chúng sẽ loại bỏ mọi rủi ro",
+      "Rủi ro riêng của từng chứng khoán trong kỳ quan sát bằng không"
+    ],
+    "a": 0,
+    "e": "Hiệp phương sai dương nghĩa là khi lợi suất chứng khoán này cao hơn kỳ vọng thì lợi suất chứng khoán kia cũng thường cao hơn kỳ vọng (cùng chiều); âm là ngược chiều; bằng 0 là không có quan hệ tuyến tính. Dấu của hiệp phương sai không nói gì về việc rủi ro riêng bằng không.",
+    "basis": "Ý nghĩa dấu của hiệp phương sai; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C27-007",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 3,
+    "q": "Bà Hoa gửi 200 triệu đồng với lãi suất 8%/năm trong 5 năm. Số tiền có được sau 5 năm nếu tính lãi đơn và nếu tính lãi gộp theo năm lần lượt là:",
+    "o": [
+      "293,87 triệu đồng và 280,00 triệu đồng",
+      "264,00 triệu đồng và 293,87 triệu đồng",
+      "280,00 triệu đồng và 297,19 triệu đồng",
+      "280,00 triệu đồng và 293,87 triệu đồng"
+    ],
+    "a": 3,
+    "e": "Lãi đơn: F = P(1 + i×n) = 200 × (1 + 0,08×5) = 280 triệu đồng. Lãi gộp năm: F = P(1 + i)^n = 200 × 1,08^5 ≈ 293,87 triệu đồng. 297,19 là kết quả khi ghép lãi theo quý; 264,00 là đếm thiếu một năm lãi đơn.",
+    "basis": "Lãi đơn và lãi gộp; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C27-008",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 3,
+    "q": "Khoản tiền gửi 5.000 USD được áp dụng lãi suất gộp liên tục 4%/năm. Số dư trên tài khoản sau 3 năm là bao nhiêu?",
+    "o": [
+      "5.600,00 USD",
+      "5.204,05 USD",
+      "5.637,48 USD",
+      "5.624,32 USD"
+    ],
+    "a": 2,
+    "e": "Lãi gộp liên tục: FV = PV × e^(r×t) = 5.000 × e^(0,04×3) = 5.000 × e^0,12 ≈ 5.637,48 USD. 5.624,32 là ghép lãi hằng năm; 5.600,00 là lãi đơn; 5.204,05 là chỉ dùng thời hạn 1 năm.",
+    "basis": "Lãi gộp liên tục FV = PV·e^(rt); Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C27-009",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 3,
+    "q": "Ông Dũng cân nhắc mua một mảnh đất đang chào bán 800 triệu đồng, kỳ vọng bán lại được 1.900 triệu đồng sau 8 năm. Mức sinh lời tối thiểu ông yêu cầu là 11%/năm (gộp hằng năm). Kết luận nào đúng?",
+    "o": [
+      "PV ≈ 666,1 triệu đồng thấp hơn 800 triệu đồng, nên không đầu tư",
+      "PV ≈ 1.010,6 triệu đồng cao hơn 800 triệu đồng, nên đầu tư",
+      "PV ≈ 824,5 triệu đồng cao hơn 800 triệu đồng, nên đầu tư",
+      "PV ≈ 742,8 triệu đồng thấp hơn 800 triệu đồng, nên không đầu tư"
+    ],
+    "a": 2,
+    "e": "Chiết khấu giá bán kỳ vọng về hiện tại: PV = 1.900/1,11^8 ≈ 824,5 triệu đồng, cao hơn giá mua 800 triệu đồng nên khoản đầu tư đạt yêu cầu sinh lời 11%. 1.010,6 là chiết khấu theo lãi đơn; 742,8 là chiết khấu 9 năm; 666,1 là dùng nhầm lãi suất 14%.",
+    "basis": "Giá trị hiện tại và quyết định đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C27-012",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Thị trường hiệu quả và tài chính hành vi",
+    "level": 2,
+    "q": "Theo giả thuyết thị trường hiệu quả dạng trung bình, giá chứng khoán đã phản ánh đầy đủ nhóm thông tin nào?",
+    "o": [
+      "Chỉ giá và khối lượng giao dịch trong quá khứ",
+      "Thông tin về giá quá khứ và mọi thông tin đã được công bố công khai",
+      "Mọi thông tin kể cả thông tin nội bộ chưa công bố",
+      "Chỉ báo cáo tài chính đã được kiểm toán"
+    ],
+    "a": 1,
+    "e": "Dạng yếu phản ánh thông tin giá quá khứ; dạng trung bình phản ánh thêm toàn bộ thông tin công khai; dạng mạnh phản ánh cả thông tin nội bộ. Vì vậy ở dạng trung bình, phân tích cơ bản dựa trên tin công khai không tạo lợi nhuận vượt trội ổn định.",
+    "basis": "Ba dạng hiệu quả của thị trường; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C27-013",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Thị trường hiệu quả và tài chính hành vi",
+    "level": 2,
+    "q": "Theo ý tưởng cân bằng thông tin hiệu quả (Grossman – Stiglitz), ở trạng thái cân bằng của thị trường tài chính thì:",
+    "o": [
+      "Nhà đầu tư có thông tin luôn đạt lợi nhuận ròng cao hơn hẳn người không có thông tin",
+      "Nhà đầu tư có thông tin chỉ đạt lợi nhuận ròng ngang người không có thông tin vì chi phí thu thập thông tin",
+      "Số nhà đầu tư có thông tin luôn bằng đúng số nhà đầu tư không có thông tin",
+      "Giá chứng khoán hình thành hoàn toàn ngẫu nhiên, không liên quan đến thông tin"
+    ],
+    "a": 1,
+    "e": "Người có thông tin thu lợi nhuận gộp cao hơn nhưng phải bỏ chi phí thu thập, phân tích thông tin; ở trạng thái cân bằng, lợi nhuận ròng của hai nhóm bằng nhau nên không còn động lực chênh lệch. Không có yêu cầu hai nhóm bằng nhau về số lượng, và giá không hình thành ngẫu nhiên.",
+    "basis": "Cân bằng thông tin hiệu quả; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C27-014",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Thị trường hiệu quả và tài chính hành vi",
+    "level": 2,
+    "q": "Cách làm nào sau đây KHÔNG giúp nhà đầu tư kiềm chế lòng tham và nỗi sợ hãi khi ra quyết định đầu tư?",
+    "o": [
+      "Lập kế hoạch đầu tư và rà soát lại định kỳ",
+      "Đặt quy tắc mua bán rõ ràng và tuân thủ",
+      "Mua bán theo đám đông khi giá biến động mạnh",
+      "Xác định trước mức lời, mức lỗ có thể chấp nhận"
+    ],
+    "a": 2,
+    "e": "Lòng tham và nỗi sợ hãi được kiềm chế bằng kỷ luật: có mục tiêu lợi nhuận, rủi ro, kế hoạch và quy tắc rõ ràng. Chạy theo đám đông khi thị trường biến động mạnh chính là biểu hiện của tâm lý bầy đàn, khuếch đại cảm xúc.",
+    "basis": "Kỷ luật đầu tư trong tài chính hành vi; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C27-015",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 3,
+    "q": "Chính phủ đặt mục tiêu GDP tăng gấp ba lần sau 15 năm. GDP cần tăng trưởng bình quân khoảng bao nhiêu % mỗi năm để đạt mục tiêu?",
+    "o": [
+      "13,33%",
+      "7,60%",
+      "6,67%",
+      "11,61%"
+    ],
+    "a": 1,
+    "e": "3 = (1 + g)^15 nên g = 3^(1/15) − 1 ≈ 7,60%/năm. 13,33% là lấy tăng 200% chia cho 15 năm; 6,67% là lấy 100% chia 15; 11,61% là dùng nhầm căn bậc 10.",
+    "basis": "Tốc độ tăng trưởng gộp; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C27-016",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 3,
+    "q": "GDP thực tế năm hiện hành (tính theo giá năm gốc) là 3.200 nghìn tỷ đồng; chỉ số điều chỉnh GDP là 112,5 (năm gốc = 100). GDP danh nghĩa năm hiện hành là:",
+    "o": [
+      "2.844,44 nghìn tỷ đồng",
+      "3.312,50 nghìn tỷ đồng",
+      "360,00 nghìn tỷ đồng",
+      "3.600,00 nghìn tỷ đồng"
+    ],
+    "a": 3,
+    "e": "Chỉ số điều chỉnh GDP = GDP danh nghĩa/GDP thực tế × 100, nên GDP danh nghĩa = 3.200 × 112,5/100 = 3.600 nghìn tỷ đồng. 2.844,44 là chia thay vì nhân; 3.312,50 là cộng 112,5; 360 là nhân với 11,25%.",
+    "basis": "Chỉ số điều chỉnh GDP; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C27-018",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 3,
+    "q": "Rổ hàng tính CPI có lượng cố định theo năm gốc: 60 hộp sữa và 200 quả trứng. Giá năm gốc: sữa 30.000 đồng/hộp, trứng 3.000 đồng/quả. Giá năm hiện hành: sữa 33.000 đồng/hộp, trứng 4.200 đồng/quả. CPI năm hiện hành (năm gốc = 100) là:",
+    "o": [
+      "125,00",
+      "117,50",
+      "85,11",
+      "110,00"
+    ],
+    "a": 1,
+    "e": "Chi phí rổ năm gốc = 60×30.000 + 200×3.000 = 2,4 triệu đồng; năm hiện hành = 60×33.000 + 200×4.200 = 2,82 triệu đồng. CPI = 2,82/2,4 × 100 = 117,5. 125,00 là bình quân giản đơn hai chỉ số giá (110 và 140), không theo quyền số của rổ; 85,11 là đảo tử và mẫu; 110 chỉ tính riêng mặt hàng sữa.",
+    "basis": "Chỉ số giá tiêu dùng; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C27-020",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 3,
+    "q": "Một nền kinh tế đóng có thu nhập Y = 1.000, thuế T = 150, tiêu dùng hộ gia đình C = 620 và chi tiêu chính phủ G = 180 (nghìn tỷ đồng). Tiết kiệm quốc gia là:",
+    "o": [
+      "230",
+      "200",
+      "380",
+      "−30"
+    ],
+    "a": 1,
+    "e": "Tiết kiệm quốc gia = thu nhập − tiêu dùng − chi tiêu chính phủ = 1.000 − 620 − 180 = 200 (bằng tiết kiệm tư nhân 1.000 − 150 − 620 = 230 cộng tiết kiệm chính phủ 150 − 180 = −30). Trong nền kinh tế đóng, tiết kiệm quốc gia bằng đầu tư. 230 chỉ là tiết kiệm tư nhân; 380 là thu nhập trừ tiêu dùng, bỏ qua chi tiêu chính phủ; −30 chỉ là tiết kiệm chính phủ.",
+    "basis": "Tiết kiệm quốc gia; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C27-021",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 2,
+    "q": "Các nguyên tắc cơ bản của hệ thống thương mại WTO gồm những nội dung sau, NGOẠI TRỪ:",
+    "o": [
+      "Không phân biệt đối xử giữa các thành viên",
+      "Thương mại ngày càng tự do hơn nhờ đàm phán",
+      "Đối xử y hệt nhau, không ưu đãi nước đang phát triển",
+      "Minh bạch, ổn định và có thể dự đoán được"
+    ],
+    "a": 2,
+    "e": "WTO dựa trên các nguyên tắc không phân biệt đối xử, tự do hóa thương mại dần dần, minh bạch và có thể dự đoán, thúc đẩy cạnh tranh công bằng, đồng thời có ưu đãi, đối xử đặc biệt cho nước đang phát triển và chậm phát triển. Vì vậy việc đối xử như nhau, không ưu đãi nước đang phát triển không phải nguyên tắc của WTO.",
+    "basis": "Nguyên tắc cơ bản của WTO; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C27-023",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 2,
+    "q": "Khi một công ty tăng tỷ lệ sử dụng nợ vay (đòn bẩy tài chính tăng), các yếu tố khác không đổi, mức sinh lời yêu cầu của cổ đông đối với cổ phiếu công ty sẽ thay đổi như thế nào?",
+    "o": [
+      "Tăng, vì rủi ro tài chính mà cổ đông gánh chịu tăng lên",
+      "Giảm, vì nợ vay có chi phí thấp hơn vốn chủ sở hữu",
+      "Không đổi, vì chi phí vốn bình quân của công ty không đổi",
+      "Không xác định được, vì thiếu số liệu cụ thể của công ty"
+    ],
+    "a": 0,
+    "e": "Nợ vay phải trả cố định nên làm lợi nhuận của cổ đông biến động mạnh hơn; rủi ro tài chính tăng nên cổ đông đòi hỏi mức sinh lời cao hơn bù cho rủi ro đó (chi phí vốn chủ sở hữu tăng theo đòn bẩy).",
+    "basis": "Đòn bẩy tài chính và mức sinh lời yêu cầu; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  }
+]

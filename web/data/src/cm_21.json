@@ -1,0 +1,902 @@
+[
+  {
+    "id": "C21-001",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 2,
+    "q": "Theo mô hình tăng trưởng Solow, những yếu tố nào sau đây nâng được năng lực sản xuất của nền kinh tế trong dài hạn?\nI. Tích lũy thêm vốn, lao động và nguyên liệu đầu vào\nII. Tiến bộ công nghệ giúp các yếu tố đầu vào hiệu quả hơn\nIII. Giá hàng hóa tăng khiến doanh nghiệp kéo dài giờ làm của lao động hiện có",
+    "o": [
+      "I và II",
+      "Chỉ I",
+      "II và III",
+      "I, II và III"
+    ],
+    "a": 0,
+    "e": "Mô hình Solow (Y = A × F(L, K)): sản lượng tiềm năng dài hạn tăng nhờ tích lũy yếu tố đầu vào (K, L) và tiến bộ công nghệ (A). Tăng giờ làm khi giá lên chỉ là phản ứng ngắn hạn, không nâng năng lực sản xuất.",
+    "basis": "Mô hình tăng trưởng Solow; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-002",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 2,
+    "q": "Khi giá bán hàng hóa trên thị trường tăng, doanh nghiệp thuê thêm công nhân và kéo dài ca làm để tăng sản lượng. Theo phân tích tổng cung, phần sản lượng tăng thêm này",
+    "o": [
+      "Được duy trì lâu dài vì năng lực sản xuất của nền kinh tế đã được nâng lên",
+      "Chỉ xuất hiện trong dài hạn, khi công nghệ sản xuất được đổi mới",
+      "Chỉ mang tính tạm thời, sẽ quay về mức cân bằng khi tiền lương điều chỉnh theo giá",
+      "Làm đường tổng cung dài hạn dịch chuyển sang phải ngay lập tức"
+    ],
+    "a": 2,
+    "e": "Trong ngắn hạn, tổng cung phản ứng với giá nên sản lượng tăng tạm thời. Về dài hạn, tiền lương và chi phí tăng theo giá, sản lượng trở về mức cân bằng ban đầu; đường tổng cung dài hạn chỉ dịch chuyển khi năng lực sản xuất thay đổi.",
+    "basis": "Phân tích hàm tổng cung ngắn hạn và dài hạn; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-003",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 1,
+    "q": "Công cụ nào sau đây KHÔNG thuộc bộ công cụ điều hành chính sách tiền tệ của ngân hàng trung ương?",
+    "o": [
+      "Điều chỉnh thuế suất thuế giá trị gia tăng",
+      "Nghiệp vụ thị trường mở",
+      "Quy định tỷ lệ dự trữ bắt buộc",
+      "Công bố mức lãi suất tái cấp vốn"
+    ],
+    "a": 0,
+    "e": "Công cụ chính sách tiền tệ gồm nghiệp vụ thị trường mở, lãi suất điều hành và dự trữ bắt buộc. Thuế là công cụ của chính sách tài khóa.",
+    "basis": "Công cụ chính sách tiền tệ; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-004",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 2,
+    "q": "Ngân hàng trung ương nâng tỷ lệ dự trữ bắt buộc đối với các ngân hàng thương mại. Diễn biến có nhiều khả năng xảy ra nhất là",
+    "o": [
+      "Số nhân tiền giảm, cung tiền thu hẹp, lãi suất có xu hướng tăng, giá cổ phiếu chịu áp lực",
+      "Số nhân tiền tăng, cung tiền mở rộng, lãi suất giảm, giá cổ phiếu được hỗ trợ",
+      "Số nhân tiền không đổi, cung tiền mở rộng, lãi suất tăng, giá cổ phiếu tăng",
+      "Tiền cơ sở tăng, tín dụng mở rộng, lãi suất giảm, giá trái phiếu giảm"
+    ],
+    "a": 0,
+    "e": "Số nhân tiền = (cr + 1)/(cr + rr); rr tăng làm số nhân giảm, cung tiền và tín dụng thu hẹp, lãi suất tăng, bất lợi cho giá chứng khoán.",
+    "basis": "Số nhân tiền và dự trữ bắt buộc; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-005",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 2,
+    "q": "Khi ngân hàng trung ương hạ lãi suất điều hành, chuỗi diễn biến nào sau đây phản ánh đúng cơ chế truyền dẫn của chính sách tiền tệ?",
+    "o": [
+      "Lãi suất thị trường tăng, giá tài sản giảm, tổng cầu giảm",
+      "Lãi suất thị trường giảm, giá tài sản tăng, tổng cầu tăng",
+      "Lãi suất thị trường giảm, giá tài sản giảm, lạm phát giảm",
+      "Lãi suất thị trường tăng, tổng cầu tăng, lạm phát giảm"
+    ],
+    "a": 1,
+    "e": "Hạ lãi suất điều hành làm lãi suất thị trường giảm, giá tài sản tăng, chi tiêu và tổng cầu tăng, kéo theo áp lực lạm phát tăng.",
+    "basis": "Cơ chế truyền dẫn chính sách tiền tệ; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-006",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 2,
+    "q": "Chính sách tài khóa (chi tiêu chính phủ và thuế) tác động đến những khía cạnh nào sau đây của nền kinh tế?\nI. Tổng cầu, qua đó tác động đến hoạt động kinh tế thực\nII. Phân phối thu nhập giữa các nhóm dân cư\nIII. Phân bổ nguồn lực giữa các ngành và các chủ thể kinh tế\nIV. Lượng tiền cơ sở thông qua mua bán giấy tờ có giá trên thị trường mở",
+    "o": [
+      "I, II và IV",
+      "I, II và III",
+      "II, III và IV",
+      "I, II, III và IV"
+    ],
+    "a": 1,
+    "e": "Chính sách tài khóa ảnh hưởng đến tổng cầu, phân phối thu nhập và phân bổ nguồn lực. Điều chỉnh tiền cơ sở bằng mua bán giấy tờ có giá là nghiệp vụ thị trường mở của chính sách tiền tệ.",
+    "basis": "Chính sách tài khóa; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-007",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 3,
+    "q": "Chính phủ nới lỏng tài khóa (tăng chi tiêu, giảm thuế) trong khi ngân hàng trung ương thắt chặt tiền tệ (giảm cung tiền). Kết quả chắc chắn nhất của sự phối hợp này là",
+    "o": [
+      "Lãi suất tăng, đầu tư tư nhân bị lấn át, tỷ trọng khu vực công trong GDP tăng",
+      "Lãi suất giảm, đầu tư tư nhân được kích thích, tỷ trọng khu vực tư nhân tăng",
+      "Lãi suất giữ nguyên vì hai chính sách triệt tiêu tác động của nhau lên thị trường vốn",
+      "Tổng cầu của cả khu vực công và tư nhân cùng sụt giảm, lãi suất tăng mạnh"
+    ],
+    "a": 0,
+    "e": "Nới lỏng tài khóa làm tăng nhu cầu vốn vay của Chính phủ; thắt chặt tiền tệ làm giảm nguồn cung vốn. Hai tác động cùng đẩy lãi suất lên, khu vực tư nhân bị chèn lấn, tỷ trọng khu vực công tăng.",
+    "basis": "Phối hợp chính sách tài khóa và tiền tệ; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-008",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 1,
+    "q": "Chu kỳ ngắn hạn của nền kinh tế (còn gọi là chu kỳ hàng tồn kho) thường kéo dài khoảng",
+    "o": [
+      "2 – 4 năm",
+      "Dưới 6 tháng",
+      "9 – 11 năm",
+      "15 – 25 năm"
+    ],
+    "a": 0,
+    "e": "Theo giáo trình, chu kỳ hàng tồn kho dài khoảng 2 – 4 năm, trong khi chu kỳ kinh doanh dài hạn khoảng 9 – 11 năm.",
+    "basis": "Chu kỳ kinh tế; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-009",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 1,
+    "q": "Theo quy ước phổ biến, nền kinh tế được xem là rơi vào suy thoái khi",
+    "o": [
+      "Lạm phát cả năm cao hơn tốc độ tăng trưởng GDP",
+      "Tỷ lệ thất nghiệp tăng trong hai tháng liên tiếp",
+      "GDP thực giảm liên tiếp trong hai quý",
+      "Chỉ số chứng khoán giảm hơn 20% so với đỉnh gần nhất"
+    ],
+    "a": 2,
+    "e": "Quy ước thường dùng: GDP sụt giảm trong hai quý liên tục thì nền kinh tế được coi là suy thoái.",
+    "basis": "Pha suy thoái của chu kỳ kinh doanh; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-010",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 2,
+    "q": "Ở giai đoạn đầu của pha hồi phục trong chu kỳ kinh doanh, bức tranh thị trường vốn thường là",
+    "o": [
+      "Lãi suất ngắn hạn và lợi suất trái phiếu đạt đỉnh, giá cổ phiếu dần suy giảm",
+      "Lãi suất ngắn hạn thấp và đi xuống, lợi suất trái phiếu chạm đáy, giá cổ phiếu tăng mạnh",
+      "Lãi suất ngắn hạn tăng, giá cổ phiếu đạt đỉnh và biến động lớn, chính sách thắt chặt",
+      "Lãi suất ngắn hạn tăng, lợi suất trái phiếu ổn định, giá cổ phiếu tiếp tục tăng nhẹ"
+    ],
+    "a": 1,
+    "e": "Đầu pha hồi phục: lạm phát thấp, chính sách tiền tệ và tài khóa còn nới lỏng nên lãi suất ngắn hạn thấp, lợi suất trái phiếu ở đáy, giá cổ phiếu tăng mạnh.",
+    "basis": "Chu kỳ kinh doanh và thị trường vốn; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-011",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 2,
+    "q": "Những chỉ báo nào sau đây thuộc nhóm chỉ báo trễ của chu kỳ kinh tế?\nI. Thời gian thất nghiệp trung bình\nII. Tỷ lệ hàng tồn kho trên doanh thu\nIII. Tốc độ tăng cung tiền M2",
+    "o": [
+      "Chỉ I",
+      "II và III",
+      "I và II",
+      "I, II và III"
+    ],
+    "a": 2,
+    "e": "Chỉ báo trễ gồm thời gian thất nghiệp trung bình, tỷ lệ tồn kho trên doanh thu, lãi suất cho vay ngân hàng. Tăng trưởng cung tiền M2 là chỉ báo sớm.",
+    "basis": "Chỉ báo sớm, đồng thời, trễ; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-012",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 2,
+    "q": "Vì sao doanh nghiệp có tỷ trọng định phí cao trong cơ cấu chi phí thì chịu rủi ro hoạt động lớn hơn?",
+    "o": [
+      "Định phí tăng theo tỷ lệ với sản lượng nên chi phí rất khó kiểm soát",
+      "Định phí cao khiến doanh nghiệp không thể vay thêm nợ để duy trì hoạt động",
+      "Định phí chỉ phát sinh khi sản lượng tăng nên lợi nhuận biến động thất thường",
+      "Khi doanh thu giảm, phần lớn chi phí vẫn phải chi nên lợi nhuận giảm mạnh hơn mức giảm doanh thu"
+    ],
+    "a": 3,
+    "e": "Định phí gần như không đổi trong ngắn hạn, nên khi doanh thu sụt giảm chi phí không giảm theo, lợi nhuận biến động mạnh (đòn bẩy hoạt động cao).",
+    "basis": "Đòn bẩy hoạt động; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-013",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 2,
+    "q": "Theo quy tắc lợi suất biên giảm dần trong quyết định đầu tư của doanh nghiệp, mỗi đồng vốn đầu tư thêm còn tạo ra giá trị chừng nào",
+    "o": [
+      "Chi phí vốn bình quân (WACC) vẫn lớn hơn mức sinh lời biên trên vốn đầu tư",
+      "Mức sinh lời biên trên vốn đầu tư (ROIC) vẫn lớn hơn chi phí vốn bình quân (WACC)",
+      "Mức sinh lời biên trên vốn đầu tư đã giảm dần về đúng bằng 0",
+      "Lãi suất vay nợ của doanh nghiệp cao hơn mức sinh lời trên vốn đầu tư"
+    ],
+    "a": 1,
+    "e": "Dòng vốn đầu tư gia tăng chỉ tạo thêm giá trị khi ROIC biên còn cao hơn WACC; quy mô vốn tối ưu là điểm hai đường này gặp nhau.",
+    "basis": "Quyết định đầu tư của doanh nghiệp; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-014",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 2,
+    "q": "Đặc điểm nào sau đây phù hợp với thị trường độc quyền nhóm?",
+    "o": [
+      "Một số ít công ty chi phối, khả năng áp đặt giá phụ thuộc mức độ thỏa hiệp giữa họ",
+      "Rất nhiều người bán với sản phẩm khác biệt hóa ở mức nhất định",
+      "Chỉ có một người bán duy nhất và không có sản phẩm thay thế gần",
+      "Sản phẩm đồng nhất và mọi doanh nghiệp đều là người chấp nhận giá"
+    ],
+    "a": 0,
+    "e": "Độc quyền nhóm dựa trên một nhóm nhỏ công ty; khả năng áp đặt giá không rõ ràng, phụ thuộc vào mức thỏa hiệp giữa các bên.",
+    "basis": "Cấu trúc thị trường; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-015",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 1,
+    "q": "Trong cán cân thanh toán quốc tế, bộ phận phản ánh chủ yếu dòng chu chuyển hàng hóa và dịch vụ giữa trong nước với nước ngoài là",
+    "o": [
+      "Cán cân vãng lai",
+      "Cán cân vốn",
+      "Cán cân tài chính",
+      "Cán cân ngân sách nhà nước"
+    ],
+    "a": 0,
+    "e": "Cán cân vãng lai ghi nhận dòng hàng hóa, dịch vụ; cán cân vốn và tài chính ghi nhận dòng vốn, đầu tư. Cán cân ngân sách thuộc chính sách tài khóa, không nằm trong cán cân thanh toán.",
+    "basis": "Cán cân thanh toán quốc tế; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-016",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 2,
+    "q": "Vai trò nổi bật của dòng vốn đầu tư gián tiếp nước ngoài (FII) đối với nền kinh tế là",
+    "o": [
+      "Trực tiếp xây dựng nhà máy và mở rộng năng lực sản xuất",
+      "Bù đắp thâm hụt ngân sách bằng viện trợ không hoàn lại",
+      "Tăng thanh khoản cho thị trường thứ cấp, góp phần phát triển thị trường chứng khoán",
+      "Thay thế hoàn toàn nguồn tín dụng ngân hàng của doanh nghiệp"
+    ],
+    "a": 2,
+    "e": "FDI hỗ trợ trực tiếp năng lực sản xuất; FII mua bán chứng khoán nên giúp thị trường thứ cấp thêm thanh khoản và phát triển.",
+    "basis": "Dòng vốn đầu tư nước ngoài; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-017",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 2,
+    "q": "Lỗi đào dữ liệu (data mining) trong phân tích kinh tế thuộc nhóm hạn chế nào?",
+    "o": [
+      "Sai lệch do thiên lệch tâm lý của người phân tích",
+      "Sai lệch về phương pháp, liên quan đến cách xử lý dữ liệu",
+      "Hạn chế của bản thân dữ liệu do độ trễ thời gian công bố",
+      "Hạn chế do sai sót khi đo lường dữ liệu gốc"
+    ],
+    "a": 1,
+    "e": "Sai lệch phương pháp gồm lỗi xử lý dữ liệu (đào dữ liệu, thiên lệch chuỗi thời gian); độ trễ và sai sót đo lường là hạn chế của chính dữ liệu.",
+    "basis": "Hạn chế của phân tích kinh tế; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-019",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 3,
+    "q": "Một nền kinh tế có tỷ lệ tiền mặt so với tiền gửi (cr) là 20%, tỷ lệ dự trữ thực tế (rr) là 10%. Ngân hàng trung ương mua vào 6 nghìn tỷ đồng trái phiếu. Cung tiền thay đổi bao nhiêu nghìn tỷ đồng?",
+    "o": [
+      "Tăng 20,00",
+      "Tăng 24,00",
+      "Tăng 60,00",
+      "Tăng 72,00"
+    ],
+    "a": 1,
+    "e": "Số nhân tiền = (cr + 1)/(cr + rr) = 1,2/0,3 = 4; ΔMS = 4 × 6 = 24 nghìn tỷ đồng. Dùng 1/(cr + rr) ra 20; dùng 1/rr ra 60.",
+    "basis": "Số nhân tiền; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-020",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 3,
+    "q": "Trong nền kinh tế, tiền mặt người dân nắm giữ là 90 nghìn tỷ đồng, dự trữ của các ngân hàng thương mại là 45 nghìn tỷ đồng, tỷ lệ dự trữ bắt buộc 8% và tỷ lệ dự trữ dư thừa 2%. Ngân hàng trung ương giảm tỷ lệ dự trữ bắt buộc xuống 6% (các yếu tố khác không đổi). Cung tiền tăng thêm khoảng bao nhiêu nghìn tỷ đồng?",
+    "o": [
+      "44,51",
+      "562,50",
+      "578,57",
+      "38,57"
+    ],
+    "a": 3,
+    "e": "Dự trữ/tiền gửi = 10% nên tiền gửi = 45/0,10 = 450; cr = 90/450 = 0,2; MB = 135. MS cũ = (1,2/0,30) × 135 = 540; rr mới tổng 8% nên MS mới = (1,2/0,28) × 135 ≈ 578,57; tăng thêm ≈ 38,57. Bỏ qua dự trữ dư thừa sẽ ra 44,51.",
+    "basis": "Số nhân tiền với dự trữ dư thừa; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-021",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 3,
+    "q": "Trong một năm, GDP danh nghĩa tăng 7%, tỷ lệ lợi nhuận doanh nghiệp trên GDP (E/GDP) giảm 2%, hệ số P/E thị trường tăng 3%. Theo công thức %ΔP ≈ %ΔGDP + %Δ(E/GDP) + %Δ(P/E), mức thay đổi của giá thị trường chứng khoán xấp xỉ",
+    "o": [
+      "Tăng 6,0%",
+      "Tăng 12,0%",
+      "Tăng 8,0%",
+      "Tăng 2,0%"
+    ],
+    "a": 2,
+    "e": "%ΔP ≈ 7% + (−2%) + 3% = 8,0%.",
+    "basis": "Phân rã biến động giá thị trường; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-022",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 3,
+    "q": "Giá một mặt hàng tăng 5% làm lượng tiêu thụ giảm 8%. Hệ số co giãn của cầu theo giá (EDP) và nhận định phù hợp là",
+    "o": [
+      "−0,63; cầu co giãn nhiều theo giá",
+      "−1,60; cầu co giãn nhiều theo giá",
+      "−0,63; cầu ít co giãn theo giá",
+      "−1,60; cầu ít co giãn theo giá"
+    ],
+    "a": 1,
+    "e": "EDP = %ΔQ/%ΔP = −8%/5% = −1,6; |EDP| > 1 nên cầu co giãn nhiều theo giá.",
+    "basis": "Độ co giãn của cầu; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-023",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 3,
+    "q": "Một doanh nghiệp có giá bán 4 triệu đồng/sản phẩm, biến phí đơn vị 2,5 triệu đồng/sản phẩm, tổng định phí 15.000 triệu đồng. Sản lượng hòa vốn của doanh nghiệp là",
+    "o": [
+      "6.000 sản phẩm",
+      "10.000 sản phẩm",
+      "3.750 sản phẩm",
+      "2.308 sản phẩm"
+    ],
+    "a": 1,
+    "e": "QBE = F/(P − v) = 15.000/(4 − 2,5) = 10.000 sản phẩm. Chia cho giá bán ra 3.750; chia cho biến phí ra 6.000.",
+    "basis": "Phân tích hòa vốn; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-024",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 3,
+    "q": "Doanh nghiệp có giá bán 4 triệu đồng/sản phẩm, biến phí đơn vị 2,5 triệu đồng/sản phẩm, tổng định phí 15.000 triệu đồng. Nếu sản lượng tăng từ 12.000 lên 15.000 sản phẩm thì EBIT tăng bao nhiêu phần trăm?",
+    "o": [
+      "60,00%",
+      "25,00%",
+      "150,00%",
+      "75,00%"
+    ],
+    "a": 2,
+    "e": "EBIT = Q × (P − v) − F: tại 12.000 sp EBIT = 12.000 × 1,5 − 15.000 = 3.000; tại 15.000 sp EBIT = 7.500. Tăng (7.500 − 3.000)/3.000 = 150%, trong khi sản lượng chỉ tăng 25% (đòn bẩy hoạt động).",
+    "basis": "Đòn bẩy hoạt động; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-025",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 3,
+    "q": "Một nền kinh tế có số liệu (nghìn tỷ đồng): tiền mặt trong lưu thông 250; dự trữ của ngân hàng thương mại (tiền tại két và tiền gửi tại ngân hàng trung ương) 90; tiền gửi không kỳ hạn 600; tiền gửi có kỳ hạn 1.100. Khối tiền M1 là bao nhiêu nghìn tỷ đồng?",
+    "o": [
+      "850",
+      "340",
+      "940",
+      "1.950"
+    ],
+    "a": 0,
+    "e": "M1 = tiền mặt + tiền gửi không kỳ hạn = 250 + 600 = 850. Tiền cơ sở = 250 + 90 = 340; M2 = M1 + 1.100 = 1.950.",
+    "basis": "Các khối tiền; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-026",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 1,
+    "q": "Mục đích chính của phân tích cơ bản đối với chứng khoán là",
+    "o": [
+      "Định giá doanh nghiệp và ước lượng giá trị nội tại của chứng khoán từ các yếu tố kinh tế, tài chính",
+      "Dự báo xu hướng giá ngắn hạn dựa trên đồ thị giá và khối lượng",
+      "Xác định thời điểm giao dịch dựa trên tâm lý đám đông của thị trường",
+      "Đo mức độ thanh khoản của cổ phiếu trên sở giao dịch"
+    ],
+    "a": 0,
+    "e": "Phân tích cơ bản nghiên cứu các yếu tố kinh tế, tài chính, định tính và định lượng để định giá doanh nghiệp và đo giá trị nội tại. Dựa vào đồ thị giá là phân tích kỹ thuật.",
+    "basis": "Phân tích cơ bản; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-027",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 1,
+    "q": "Cổ phiếu là loại chứng khoán thể hiện",
+    "o": [
+      "Quyền sở hữu đối với tài sản ròng (sau khi trừ nợ) của công ty phát hành",
+      "Nghĩa vụ nợ của công ty phát hành đối với người nắm giữ",
+      "Quyền nhận lãi cố định ưu tiên trước các chủ nợ của công ty",
+      "Quyền sở hữu đối với toàn bộ tài sản kể cả phần tài trợ bằng nợ"
+    ],
+    "a": 0,
+    "e": "Cổ đông là người sở hữu phần còn lại (tài sản trừ nợ) của công ty, nên cổ phiếu là chứng khoán vốn.",
+    "basis": "Đặc điểm cổ phiếu; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-028",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 2,
+    "q": "Cổ phiếu ưu đãi có thể được mô tả là loại chứng khoán",
+    "o": [
+      "Có quyền biểu quyết cao hơn cổ phiếu phổ thông trong mọi trường hợp",
+      "Mang đặc tính kết hợp giữa chứng khoán nợ và cổ phiếu phổ thông",
+      "Được hoàn trả vốn gốc trước các chủ nợ khi công ty giải thể",
+      "Có cổ tức biến động hoàn toàn theo lợi nhuận như cổ phiếu phổ thông"
+    ],
+    "a": 1,
+    "e": "Cổ phiếu ưu đãi thường có cổ tức cố định như trái phiếu nhưng là vốn chủ sở hữu như cổ phiếu phổ thông, nên mang tính chất lai.",
+    "basis": "Cổ phiếu ưu đãi; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-029",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 1,
+    "q": "Giá trị nội tại của cổ phiếu được hiểu là",
+    "o": [
+      "Giá trị hiện tại của các dòng tiền kỳ vọng mà cổ phiếu mang lại trong tương lai",
+      "Chênh lệch giữa tổng tài sản và tổng nợ phải trả ghi trên sổ sách",
+      "Mức giá khớp lệnh gần nhất của cổ phiếu trên sở giao dịch",
+      "Mệnh giá cổ phiếu ghi trên giấy chứng nhận sở hữu"
+    ],
+    "a": 0,
+    "e": "Giá trị nội tại là giá trị chiết khấu của các dòng tiền kỳ vọng (DDM, FCFE, FCFF). Tài sản trừ nợ trên sổ là giá trị sổ sách; giá khớp lệnh là giá thị trường.",
+    "basis": "Giá trị nội tại; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-030",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 2,
+    "q": "Trong nhóm định giá dựa trên tài sản, phương pháp giá trị sổ sách điều chỉnh đòi hỏi",
+    "o": [
+      "Đánh giá lại toàn bộ tài sản và nợ theo giá trị thị trường",
+      "Lấy nguyên giá trị vốn chủ sở hữu trên bảng cân đối kế toán",
+      "Bán toàn bộ tài sản để trả nợ rồi trừ chi phí thanh lý",
+      "Chiết khấu dòng cổ tức kỳ vọng về hiện tại theo chi phí vốn"
+    ],
+    "a": 0,
+    "e": "Giá trị sổ sách điều chỉnh: đánh giá lại tài sản và nợ theo giá thị trường. Bán tài sản trả nợ rồi trừ chi phí là giá trị thanh lý.",
+    "basis": "Định giá dựa trên tài sản; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-031",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 2,
+    "q": "Mô hình chiết khấu cổ tức nhiều giai đoạn phù hợp nhất với công ty nào?",
+    "o": [
+      "Công ty đang tăng trưởng nhanh, sau đó tốc độ giảm dần và ổn định ở mức thấp hơn",
+      "Công ty có cổ tức không đổi mãi mãi như cổ phiếu ưu đãi",
+      "Công ty đã bão hòa, tăng trưởng ổn định vĩnh viễn từ hiện tại",
+      "Công ty không trả cổ tức và không có kế hoạch trả cổ tức"
+    ],
+    "a": 0,
+    "e": "Mô hình nhiều giai đoạn dùng cho công ty có giai đoạn tăng trưởng cao rồi chuyển sang tăng trưởng thấp, ổn định.",
+    "basis": "Mô hình chiết khấu cổ tức nhiều giai đoạn; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-032",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 2,
+    "q": "Khi định giá theo mô hình chiết khấu dòng tiền tự do, tỷ lệ chiết khấu phù hợp là",
+    "o": [
+      "FCFF chiết khấu theo chi phí vốn chủ sở hữu, FCFE chiết khấu theo WACC",
+      "FCFF chiết khấu theo WACC, FCFE chiết khấu theo chi phí vốn chủ sở hữu",
+      "FCFF và FCFE đều chiết khấu theo lãi suất phi rủi ro",
+      "FCFF và FCFE đều chiết khấu theo chi phí nợ vay sau thuế"
+    ],
+    "a": 1,
+    "e": "FCFF là dòng tiền cho cả chủ nợ và cổ đông nên dùng WACC; FCFE chỉ thuộc cổ đông nên dùng chi phí vốn chủ sở hữu.",
+    "basis": "FCFF, FCFE và tỷ lệ chiết khấu; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-033",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 2,
+    "q": "Tốc độ tăng trưởng g trong các mô hình chiết khấu có thể được ước lượng bằng những cách nào sau đây?\nI. Dựa vào mức tăng cổ tức và thu nhập trong quá khứ (trung bình cộng hoặc nhân)\nII. Dựa vào mức tăng trưởng phổ biến của ngành\nIII. Dùng tỷ lệ tăng trưởng bền vững g = ROE × tỷ lệ lợi nhuận giữ lại\nIV. Lấy bằng mức bù rủi ro thị trường (rM − rf)",
+    "o": [
+      "I, II và III",
+      "I, III và IV",
+      "II, III và IV",
+      "I và III"
+    ],
+    "a": 0,
+    "e": "g có thể ước lượng từ lịch sử, từ ngành hoặc g bền vững. Mức bù rủi ro thị trường dùng để ước lượng r trong CAPM, không phải g.",
+    "basis": "Ước lượng tốc độ tăng trưởng; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-034",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 2,
+    "q": "Nhược điểm của phương pháp định giá bằng hệ số nhân là",
+    "o": [
+      "Đòi hỏi rất nhiều thông tin, giả định và tính toán phức tạp",
+      "Kết quả bị chi phối bởi trạng thái thị trường và dễ thiếu nhất quán",
+      "Khó hiểu đối với nhà đầu tư không chuyên về tài chính",
+      "Không phản ánh được trạng thái hiện thời của thị trường"
+    ],
+    "a": 1,
+    "e": "Giá trị ước lượng dễ bị thị trường chi phối, thiếu nhất quán và bị tác động do giả định cơ sở thiếu minh bạch.",
+    "basis": "Định giá bằng hệ số nhân; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-035",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 1,
+    "q": "Phương pháp nào sau đây thuộc nhóm định giá tương đối?",
+    "o": [
+      "Chiết khấu cổ tức (DDM)",
+      "Chiết khấu dòng tiền (DCF)",
+      "Thu nhập thặng dư (RI)",
+      "Hệ số EV/EBITDA"
+    ],
+    "a": 3,
+    "e": "Nhóm tương đối gồm P/E, PEG, P/B, EV/EBITDA, EV/EBIT. DDM, DCF, RI thuộc nhóm định giá cơ bản (chiết khấu). Trong các hệ số: P/E, PEG dựa trên lợi nhuận, EV/EBITDA dựa trên dòng tiền, P/B dựa trên tài sản.",
+    "basis": "Phân loại phương pháp định giá; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-036",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 1,
+    "q": "Trong phân tích SWOT, những yếu tố nào là yếu tố bên ngoài công ty?",
+    "o": [
+      "Điểm mạnh (S) và điểm yếu (W)",
+      "Cơ hội (O) và thách thức (T)",
+      "Điểm mạnh (S) và cơ hội (O)",
+      "Điểm yếu (W) và thách thức (T)"
+    ],
+    "a": 1,
+    "e": "S và W là yếu tố nội tại của công ty; O và T là yếu tố từ môi trường bên ngoài.",
+    "basis": "Phân tích SWOT; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-037",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 1,
+    "q": "Tỷ suất trang trải lãi vay được tính bằng",
+    "o": [
+      "Lợi nhuận sau thuế chia cho lãi vay phải thanh toán",
+      "Tổng nợ chia cho vốn chủ sở hữu",
+      "Tổng tài sản bình quân chia cho vốn chủ sở hữu bình quân",
+      "EBIT chia cho lãi vay phải thanh toán"
+    ],
+    "a": 3,
+    "e": "Tỷ suất trang trải lãi = EBIT/Lãi vay. Tổng tài sản bình quân/Vốn chủ bình quân là hệ số đòn bẩy tài chính.",
+    "basis": "Phân tích tỷ suất tài chính; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-038",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 1,
+    "q": "Theo các tiêu chuẩn giá trị, \"giá trị đầu tư\" là",
+    "o": [
+      "Giá trị đối với một nhà đầu tư cụ thể, dựa trên yêu cầu và kỳ vọng riêng của họ",
+      "Số tiền tài sản được trao đổi giữa các bên hiểu biết, tự nguyện và độc lập",
+      "Giá trị ghi trên sổ sách kế toán sau khi trừ khấu hao lũy kế",
+      "Phần giá trị ròng còn lại sau khi bán tài sản trả nợ và trừ chi phí thanh lý"
+    ],
+    "a": 0,
+    "e": "Giá trị đầu tư gắn với một nhà đầu tư nhất định; giá trị trao đổi giữa các bên độc lập là giá trị hợp lý.",
+    "basis": "Các tiêu chuẩn giá trị; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-039",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 2,
+    "q": "Theo công thức P/E = Tỷ lệ chi trả cổ tức/(r − g), với các yếu tố khác không đổi, hệ số P/E hợp lý của cổ phiếu sẽ TĂNG khi\nI. Tốc độ tăng trưởng g tăng\nII. Mức sinh lời yêu cầu r tăng\nIII. Hệ số beta của cổ phiếu giảm",
+    "o": [
+      "I và III",
+      "I và II",
+      "Chỉ II",
+      "I, II và III"
+    ],
+    "a": 0,
+    "e": "g tăng làm mẫu số (r − g) giảm nên P/E tăng; beta giảm làm r theo CAPM giảm nên P/E tăng; r tăng làm P/E giảm.",
+    "basis": "P/E hợp lý theo mô hình tăng trưởng; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-041",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 3,
+    "q": "Cổ phiếu U có EPS kỳ vọng năm tới 4.500 đồng, mức sinh lời yêu cầu 10%, giá thị trường hiện tại 60.000 đồng. Giả định giá thị trường phản ánh đúng giá trị, giá trị hiện tại của các cơ hội tăng trưởng (PVGO) là",
+    "o": [
+      "45.000 đồng",
+      "55.500 đồng",
+      "105.000 đồng",
+      "15.000 đồng"
+    ],
+    "a": 3,
+    "e": "P0 = EPS1/r + PVGO ⇒ PVGO = 60.000 − 4.500/0,10 = 60.000 − 45.000 = 15.000 đồng.",
+    "basis": "Giá trị cơ hội tăng trưởng (PVGO); giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-042",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 2,
+    "q": "Cổ phiếu V có hệ số P/E 18 lần, tốc độ tăng trưởng EPS kỳ vọng 15%/năm. Hệ số PEG của cổ phiếu V là",
+    "o": [
+      "0,83",
+      "1,20",
+      "2,70",
+      "3,00"
+    ],
+    "a": 1,
+    "e": "PEG = P/E ÷ tốc độ tăng trưởng EPS (tính theo số %) = 18/15 = 1,20.",
+    "basis": "Hệ số PEG; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-043",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 3,
+    "q": "Công ty X có vốn chủ sở hữu đầu kỳ 800 tỷ đồng, lợi nhuận sau thuế trong kỳ 120 tỷ đồng, chi phí vốn chủ sở hữu 11%. Thu nhập thặng dư (RI) của kỳ là",
+    "o": [
+      "88 tỷ đồng",
+      "120 tỷ đồng",
+      "32 tỷ đồng",
+      "208 tỷ đồng"
+    ],
+    "a": 2,
+    "e": "RI = NI − E × re = 120 − 800 × 11% = 120 − 88 = 32 tỷ đồng.",
+    "basis": "Mô hình thu nhập thặng dư; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-044",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 3,
+    "q": "Cổ phiếu Y có giá hiện tại 36.000 đồng, EPS kỳ vọng năm tới 3.000 đồng, tỷ lệ chi trả cổ tức 50%, EPS và cổ tức tăng đều 6%/năm. Giả sử hệ số P/E (P0/EPS1) không đổi theo thời gian, tổng mức sinh lời cho kỳ đầu tư 1 năm là (làm tròn 2 chữ số thập phân)",
+    "o": [
+      "10,17%",
+      "6,00%",
+      "4,17%",
+      "8,33%"
+    ],
+    "a": 0,
+    "e": "P/E = 36.000/3.000 = 12; EPS2 = 3.180; P1 = 12 × 3.180 = 38.160; D1 = 1.500; R = (38.160 − 36.000 + 1.500)/36.000 = 10,17% = lợi suất cổ tức 4,17% + g 6%.",
+    "basis": "Tổng mức sinh lời kỳ vọng; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-045",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 3,
+    "q": "Cổ phiếu Z có D1 = 2.000 đồng, g = 6%/năm, beta 1,2; lãi suất phi rủi ro 5%, mức bù rủi ro thị trường 7%; giá thị trường 24.000 đồng. Theo mô hình chiết khấu cổ tức, giá trị nội tại và khuyến nghị là",
+    "o": [
+      "27.027 đồng; bị định giá thấp, nên mua",
+      "27.027 đồng; bị định giá cao, không nên mua",
+      "10.309 đồng; bị định giá cao, không nên mua",
+      "142.857 đồng; bị định giá thấp, nên mua"
+    ],
+    "a": 0,
+    "e": "r = 5% + 1,2 × 7% = 13,4%; P0 = 2.000/(0,134 − 0,06) ≈ 27.027 > 24.000 nên cổ phiếu bị định giá thấp. Coi 7% là lợi suất thị trường ra r = 7,4% và giá 142.857.",
+    "basis": "CAPM kết hợp mô hình Gordon; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-046",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá trái phiếu",
+    "level": 1,
+    "q": "Trái phiếu được hiểu là",
+    "o": [
+      "Nghĩa vụ nợ của tổ chức phát hành, cam kết hoàn trả khoản tiền nhất định vào những thời điểm xác định trong tương lai",
+      "Chứng nhận quyền sở hữu một phần vốn điều lệ của tổ chức phát hành, được chia lợi nhuận theo kết quả kinh doanh",
+      "Hợp đồng cho phép người nắm giữ mua một lượng tài sản cơ sở với giá xác định trước trong thời hạn nhất định",
+      "Chứng chỉ xác nhận phần vốn góp vào quỹ đầu tư, được hưởng lợi nhuận tương ứng tỷ lệ vốn góp"
+    ],
+    "a": 0,
+    "e": "Trái phiếu là công cụ nợ: tổ chức phát hành cam kết trả lãi và hoàn trả vốn theo lịch xác định. Quyền sở hữu vốn là cổ phiếu; quyền mua tài sản là quyền chọn.",
+    "basis": "Đặc điểm của trái phiếu; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C21-047",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá trái phiếu",
+    "level": 2,
+    "q": "Trong cấu trúc lãi suất yêu cầu của trái phiếu, \"lãi suất cơ bản\" (lãi suất làm nền, chưa cộng các mức bù rủi ro) được xác định bằng",
+    "o": [
+      "Lợi suất trái phiếu chính phủ cùng kỳ hạn, không trả lãi coupon",
+      "Lãi suất coupon do tổ chức phát hành công bố tại ngày phát hành",
+      "Lãi suất huy động kỳ hạn 12 tháng bình quân của các ngân hàng",
+      "Lợi suất trái phiếu doanh nghiệp được xếp hạng tín nhiệm cao nhất"
+    ],
+    "a": 0,
+    "e": "Lãi suất yêu cầu = lãi suất cơ bản (trái phiếu chính phủ cùng kỳ hạn không trả coupon) + các mức bù rủi ro (tín dụng, thanh khoản...).",
+    "basis": "Cấu trúc lãi suất yêu cầu của trái phiếu; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  }
+]

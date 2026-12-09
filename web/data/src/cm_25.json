@@ -1,0 +1,862 @@
+[
+  {
+    "id": "C25-001",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá trái phiếu",
+    "level": 1,
+    "q": "Rủi ro người phát hành không trả được lãi hoặc gốc đúng hạn cho trái chủ còn được gọi là",
+    "o": [
+      "Rủi ro tín dụng (rủi ro thanh toán)",
+      "Rủi ro thanh khoản (khó bán đúng giá)",
+      "Rủi ro lãi suất (giá đổi ngược chiều lãi suất)",
+      "Rủi ro tái đầu tư (lãi coupon nhận về bị đặt lại ở lãi suất thấp)"
+    ],
+    "a": 0,
+    "e": "Khả năng bên phát hành vỡ nợ, không thanh toán đủ lãi hoặc gốc là rủi ro thanh toán, còn gọi là rủi ro tín dụng; ba loại rủi ro còn lại là các rủi ro khác của trái phiếu.",
+    "basis": "Phân loại rủi ro trái phiếu; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-002",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá trái phiếu",
+    "level": 2,
+    "q": "Nhà quản lý danh mục trái phiếu dự báo mặt bằng lãi suất thị trường sắp tăng mạnh. Điều chỉnh nào phù hợp với dự báo này?",
+    "o": [
+      "Kéo dài duration của danh mục, mua thêm trái phiếu kỳ hạn dài",
+      "Giữ nguyên danh mục vì giá trái phiếu không phụ thuộc lãi suất",
+      "Đổi sang trái phiếu coupon thấp, kỳ hạn dài để hưởng lợi",
+      "Rút ngắn duration của danh mục, chuyển bớt sang trái phiếu kỳ hạn ngắn"
+    ],
+    "a": 3,
+    "e": "Lãi suất tăng làm giá trái phiếu giảm, duration càng lớn thì giá càng giảm mạnh; vì vậy khi dự báo lãi suất tăng nên rút ngắn duration (ngược lại, dự báo lãi suất giảm thì kéo dài duration). Đây là hoán đổi dự báo lãi suất.",
+    "basis": "Quản lý danh mục trái phiếu chủ động (dự báo lãi suất); Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-003",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá trái phiếu",
+    "level": 1,
+    "q": "Một quỹ lập danh mục trái phiếu sao chép chỉ số trái phiếu tham chiếu, hầu như không thay đổi danh mục theo dự báo lãi suất. Quỹ này theo đuổi chiến lược",
+    "o": [
+      "Chủ động dự báo lãi suất",
+      "Chủ động hoán đổi thay thế",
+      "Thụ động (mô phỏng chỉ số)",
+      "Chủ động cưỡi đường cong lợi suất"
+    ],
+    "a": 2,
+    "e": "Mua và nắm giữ hoặc mô phỏng chỉ số là chiến lược thụ động, không dựa vào dự báo lãi suất hay tìm trái phiếu bị định giá sai; ba chiến lược còn lại đều là chiến lược chủ động.",
+    "basis": "Chiến lược quản lý danh mục trái phiếu; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-004",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá trái phiếu",
+    "level": 2,
+    "q": "Quỹ bán trái phiếu M và mua trái phiếu N có cùng kỳ hạn, cùng lãi suất coupon và cùng xếp hạng tín nhiệm, chỉ vì N đang có lợi suất cao hơn tạm thời do bị định giá thấp, kỳ vọng chênh lệch sẽ thu hẹp. Đây là chiến lược",
+    "o": [
+      "Miễn dịch danh mục",
+      "Hoán đổi thay thế",
+      "Mô phỏng chỉ số",
+      "Hoán đổi dự báo lãi suất"
+    ],
+    "a": 1,
+    "e": "Hoán đổi thay thế là đổi sang trái phiếu gần như giống hệt nhưng đang bị định giá thấp, hưởng lợi khi chênh lệch lợi suất thu hẹp; không dựa vào dự báo lãi suất chung.",
+    "basis": "Chiến lược trái phiếu chủ động; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-005",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá trái phiếu",
+    "level": 2,
+    "q": "Danh mục trái phiếu đã được miễn dịch (duration bằng kỳ đầu tư) vẫn phải được tái cân bằng định kỳ. Lý do chính là",
+    "o": [
+      "Duration thay đổi theo thời gian và theo lãi suất nên lệch dần khỏi kỳ đầu tư còn lại",
+      "Coupon của trái phiếu được điều chỉnh mỗi kỳ theo lãi suất thị trường",
+      "Mệnh giá trái phiếu tăng theo lạm phát nên cần mua thêm",
+      "Pháp luật bắt buộc danh mục giữ nguyên tỷ trọng ban đầu"
+    ],
+    "a": 0,
+    "e": "Duration không giảm đúng bằng thời gian trôi qua và còn đổi khi lãi suất đổi. Muốn duy trì duration bằng kỳ đầu tư còn lại thì phải tái cân bằng danh mục.",
+    "basis": "Chiến lược miễn dịch; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-006",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá trái phiếu",
+    "level": 2,
+    "q": "Đường cong lợi suất dốc lên và được kỳ vọng giữ nguyên. Nhà đầu tư có kỳ đầu tư 2 năm mua trái phiếu kỳ hạn 5 năm rồi bán sau 2 năm, hưởng lợi vì lợi suất trái phiếu giảm dần khi kỳ hạn còn lại rút ngắn. Chiến lược này là",
+    "o": [
+      "Miễn dịch danh mục",
+      "Hoán đổi thay thế",
+      "Hoán đổi dự báo lãi suất",
+      "Cưỡi đường cong lợi suất"
+    ],
+    "a": 3,
+    "e": "Khi đường cong dốc lên và ổn định, trái phiếu 'trượt' về kỳ hạn ngắn hơn có lợi suất thấp hơn nên giá tăng; nhà đầu tư bán trước hạn để hưởng thêm lãi vốn.",
+    "basis": "Chiến lược trái phiếu chủ động; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-007",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá trái phiếu",
+    "level": 2,
+    "q": "Khi lãi suất thị trường tăng mạnh, trái phiếu có quyền bán lại (putable bond) thường giảm giá ít hơn trái phiếu thường cùng điều kiện, vì",
+    "o": [
+      "Tổ chức phát hành được mua lại ở giá thực hiện, tạo mức trần cho giá",
+      "Lãi suất coupon tự động tăng theo lãi suất thị trường",
+      "Trái chủ được bán lại cho tổ chức phát hành ở giá thực hiện, tạo mức sàn cho giá",
+      "Trái chủ được đổi trái phiếu thành cổ phiếu khi giá cổ phiếu tăng"
+    ],
+    "a": 2,
+    "e": "Quyền bán lại thuộc về trái chủ nên giá trái phiếu khó giảm sâu dưới giá thực hiện của quyền này: giá trái phiếu có quyền bán lại bằng giá trái phiếu thường cộng giá trị quyền bán.",
+    "basis": "Trái phiếu có quyền chọn; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-008",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá trái phiếu",
+    "level": 3,
+    "q": "Trái phiếu chuyển đổi mệnh giá 1.000.000 đồng, tỷ lệ chuyển đổi 40 cổ phiếu/trái phiếu, đang giao dịch ở giá 1.150.000 đồng. Giá cổ phiếu cơ sở hiện là 22.000 đồng. Phần bù chuyển đổi (so với giá trị chuyển đổi) là",
+    "o": [
+      "15,00%",
+      "30,68%",
+      "23,48%",
+      "−12,00%"
+    ],
+    "a": 1,
+    "e": "Giá trị chuyển đổi = 40 × 22.000 = 880.000 đồng; phần bù = (1.150.000 − 880.000)/880.000 = 30,68%. 15,00% là so với mệnh giá; 23,48% là chia cho giá trái phiếu; −12,00% là giá trị chuyển đổi so với mệnh giá.",
+    "basis": "Trái phiếu chuyển đổi: giá trị chuyển đổi và phần bù; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-010",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá trái phiếu",
+    "level": 2,
+    "q": "Trái phiếu mệnh giá 100, kỳ hạn 3 năm, coupon 6%/năm, lãi suất thị trường 8%/năm có Macaulay duration khoảng 2,83 năm. Ý nghĩa đúng của kết quả này là",
+    "o": [
+      "Trái phiếu sẽ đáo hạn sớm hơn kỳ hạn danh nghĩa, sau khoảng 2,83 năm",
+      "Giá trái phiếu giảm đúng 2,83% khi lãi suất thị trường tăng thêm 1%",
+      "Sau 2,83 năm, tổng coupon nhận được đúng bằng giá mua trái phiếu",
+      "Thời gian bình quân (gia quyền theo hiện giá) để thu hồi các khoản lãi và gốc là khoảng 2,83 năm"
+    ],
+    "a": 3,
+    "e": "Duration là bình quân gia quyền theo hiện giá của thời điểm nhận từng khoản thanh toán. Mức giảm giá khi lãi suất tăng 1% dùng duration điều chỉnh = 2,83/1,08 ≈ 2,62, không phải 2,83.",
+    "basis": "Macaulay duration; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-012",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Quản lý danh mục đầu tư",
+    "level": 3,
+    "q": "Lãi suất phi rủi ro 4%, mức sinh lời kỳ vọng của danh mục thị trường 12%, độ lệch chuẩn danh mục thị trường 16%. Một danh mục hiệu quả nằm trên đường thị trường vốn (CML) có độ lệch chuẩn 24%. Mức sinh lời kỳ vọng của danh mục này là",
+    "o": [
+      "22,00%",
+      "16,00%",
+      "18,00%",
+      "9,33%"
+    ],
+    "a": 1,
+    "e": "CML: E(Rp) = Rf + [(E(Rm) − Rf)/σm] × σp = 4% + (8%/16%) × 24% = 16%. 22% là dùng 12%/16% làm độ dốc; 18% là nhân 12% với 24/16; 9,33% là đảo tỷ lệ độ lệch chuẩn.",
+    "basis": "Đường thị trường vốn (CML); Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-013",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Quản lý danh mục đầu tư",
+    "level": 2,
+    "q": "Danh mục thị trường (danh mục M) trong lý thuyết danh mục là",
+    "o": [
+      "Danh mục nằm trên đường hiệu quả, tại tiếp điểm với đường kẻ từ lãi suất phi rủi ro",
+      "Danh mục có độ lệch chuẩn nhỏ nhất trên đường hiệu quả Markowitz",
+      "Danh mục chỉ gồm tài sản phi rủi ro như tín phiếu Kho bạc",
+      "Danh mục có mức sinh lời kỳ vọng cao nhất trên đường hiệu quả"
+    ],
+    "a": 0,
+    "e": "Đường thị trường vốn xuất phát từ lãi suất phi rủi ro và tiếp xúc với đường hiệu quả tại danh mục thị trường M; M không phải điểm rủi ro nhỏ nhất hay lợi suất cao nhất.",
+    "basis": "Danh mục thị trường và CML; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-014",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 1,
+    "q": "Trên biểu đồ then chắn (Bar Chart), mỗi thanh biểu diễn giá một phiên như thế nào?",
+    "o": [
+      "Đầu trên và đầu dưới là giá mở cửa và đóng cửa; vạch trái là giá cao nhất, vạch phải là giá thấp nhất",
+      "Đầu trên và đầu dưới là giá cao nhất và thấp nhất; vạch trái là giá đóng cửa, vạch phải là giá mở cửa",
+      "Chiều cao thanh là khối lượng; vạch trái và vạch phải là giá tham chiếu và giá trần",
+      "Đầu trên và đầu dưới là giá cao nhất và thấp nhất; vạch trái là giá mở cửa, vạch phải là giá đóng cửa"
+    ],
+    "a": 3,
+    "e": "Thanh dọc nối giá thấp nhất với giá cao nhất; vạch ngang bên trái là giá mở cửa, vạch ngang bên phải là giá đóng cửa.",
+    "basis": "Biểu đồ then chắn; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-015",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 1,
+    "q": "Trên biểu đồ nến Nhật, thân nến màu xanh (giá lên) cho biết điều gì?",
+    "o": [
+      "Giá đóng cửa thấp hơn giá mở cửa; cạnh trên thân là giá mở, cạnh dưới là giá đóng",
+      "Giá cao nhất bằng giá đóng cửa và giá thấp nhất bằng giá mở cửa của phiên",
+      "Giá đóng cửa cao hơn giá mở cửa; cạnh dưới thân là giá mở, cạnh trên là giá đóng",
+      "Khối lượng phiên này tăng so với phiên trước, bất kể diễn biến giá"
+    ],
+    "a": 2,
+    "e": "Nến giá lên có giá đóng cửa cao hơn giá mở cửa: giá mở nằm ở cạnh dưới thân, giá đóng ở cạnh trên. Nến giá xuống thì ngược lại.",
+    "basis": "Biểu đồ nến Nhật; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-016",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá trái phiếu",
+    "level": 2,
+    "q": "Phát biểu nào đúng về trái phiếu chuyển đổi?",
+    "o": [
+      "Giá trị chuyển đổi hoàn toàn không phụ thuộc vào biến động giá cổ phiếu cơ sở",
+      "Giá cổ phiếu cơ sở tăng thì giá trị chuyển đổi tăng, kéo giá trái phiếu tăng theo",
+      "Khi giá cổ phiếu giảm mạnh, giá trái phiếu chuyển đổi giảm dần về đúng 0 đồng",
+      "Giá trị chuyển đổi luôn lớn hơn mệnh giá của trái phiếu chuyển đổi"
+    ],
+    "a": 1,
+    "e": "Giá trị chuyển đổi = tỷ lệ chuyển đổi × giá cổ phiếu nên tăng khi giá cổ phiếu tăng. Khi giá cổ phiếu giảm, giá trái phiếu chuyển đổi có cận dưới là giá của trái phiếu thường tương đương, nên không về 0; giá trị chuyển đổi nhỏ hơn mệnh giá khi giá cổ phiếu thấp hơn giá chuyển đổi.",
+    "basis": "Trái phiếu chuyển đổi; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-017",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá trái phiếu",
+    "level": 1,
+    "q": "Thay đổi nào sau đây KHÔNG trực tiếp làm giá thị trường của một trái phiếu thay đổi (các yếu tố khác giữ nguyên)?",
+    "o": [
+      "Doanh nghiệp phát hành đổi biểu tượng và màu sắc thương hiệu",
+      "Lãi suất thị trường tăng lên",
+      "Xếp hạng tín nhiệm của tổ chức phát hành bị hạ",
+      "Quan hệ cung cầu trái phiếu trên thị trường thay đổi"
+    ],
+    "a": 0,
+    "e": "Giá trái phiếu chịu tác động của lãi suất thị trường, thời gian đến đáo hạn, mức tín nhiệm của tổ chức phát hành và quan hệ cung cầu; việc đổi nhận diện thương hiệu không làm đổi dòng tiền hay rủi ro nên không ảnh hưởng trực tiếp.",
+    "basis": "Các yếu tố ảnh hưởng giá trái phiếu; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-018",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá trái phiếu",
+    "level": 2,
+    "q": "Các yếu tố khác không đổi, khi lãi suất yêu cầu (lợi suất đáo hạn) của một trái phiếu tăng lên thì độ lồi của trái phiếu đó nhìn chung",
+    "o": [
+      "Tăng, vì độ lồi biến đổi cùng chiều với lãi suất yêu cầu",
+      "Không đổi, vì độ lồi chỉ phụ thuộc kỳ hạn trái phiếu",
+      "Bằng không, vì đường giá và lãi suất trở thành đường thẳng",
+      "Giảm, vì độ lồi biến đổi ngược chiều với lãi suất yêu cầu"
+    ],
+    "a": 3,
+    "e": "Độ lồi lớn khi lãi suất yêu cầu thấp và giảm dần khi lãi suất yêu cầu tăng (đường giá–lãi suất bớt cong), tức biến đổi ngược chiều với lãi suất yêu cầu.",
+    "basis": "Độ lồi trái phiếu; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-019",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 1,
+    "q": "Doanh nghiệp thép, xi măng có lợi nhuận và giá cổ phiếu biến động mạnh cùng chiều với chu kỳ kinh tế. Cổ phiếu của các doanh nghiệp này thường được xếp vào nhóm cổ phiếu",
+    "o": [
+      "Phòng vệ",
+      "Tăng trưởng",
+      "Chu kỳ",
+      "Thu nhập (cổ tức cao)"
+    ],
+    "a": 2,
+    "e": "Cổ phiếu chu kỳ có kết quả kinh doanh biến động theo chu kỳ kinh tế; cổ phiếu phòng vệ ít bị ảnh hưởng khi suy thoái; cổ phiếu tăng trưởng có lợi nhuận tăng nhanh hơn bình quân.",
+    "basis": "Phân loại cổ phiếu; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-020",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 3,
+    "q": "Một công ty có giá trị tài sản ròng 800 tỷ đồng, giá trị lợi thế được xác định là 150 tỷ đồng, số cổ phiếu đã phát hành là 25 triệu. Theo phương pháp định giá dựa trên tài sản ròng có tính lợi thế, giá cổ phiếu là",
+    "o": [
+      "32.000 đồng",
+      "38.000 đồng",
+      "26.000 đồng",
+      "6.000 đồng"
+    ],
+    "a": 1,
+    "e": "Giá = (tài sản ròng + lợi thế)/số cổ phiếu = 950 tỷ/25 triệu = 38.000 đồng. 32.000 bỏ lợi thế; 26.000 trừ lợi thế; 6.000 chỉ lấy phần lợi thế.",
+    "basis": "Định giá theo tài sản ròng và lợi thế; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-021",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá cổ phiếu",
+    "level": 3,
+    "q": "Để ước tính giá trị lợi thế, tính tỷ suất lợi nhuận bình quân 3 năm của doanh nghiệp: năm 1 lợi nhuận 24 tỷ trên vốn kinh doanh 240 tỷ; năm 2 là 33 tỷ trên 300 tỷ; năm 3 là 45 tỷ trên 360 tỷ. Theo công thức tổng lợi nhuận chia tổng vốn kinh doanh, tỷ suất bình quân là (làm tròn 2 chữ số thập phân)",
+    "o": [
+      "11,33%",
+      "11,17%",
+      "12,50%",
+      "34,00%"
+    ],
+    "a": 0,
+    "e": "Tổng lợi nhuận = 24 + 33 + 45 = 102; tổng vốn = 240 + 300 + 360 = 900; 102/900 = 11,33%. 11,17% là trung bình cộng các tỷ suất từng năm; 12,50% chỉ là năm 3; 34,00% là tổng lợi nhuận chia vốn bình quân.",
+    "basis": "Xác định giá trị lợi thế; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-022",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Câu châm ngôn 'mua tin đồn, bán sự thật' minh họa nguyên lý nào của lý thuyết Dow?",
+    "o": [
+      "Xu thế tồn tại cho đến khi có tín hiệu đảo chiều rõ ràng",
+      "Khối lượng giao dịch phải xác nhận xu thế",
+      "Thị trường có ba xu thế: cơ bản, thứ hai và nhỏ",
+      "Chỉ số thị trường đã phản ánh mọi thông tin"
+    ],
+    "a": 3,
+    "e": "Mọi thông tin, kể cả tin đồn, đã được đưa vào giá trước khi tin chính thức công bố; khi tin ra thì giá thường đã phản ánh xong.",
+    "basis": "Lý thuyết Dow; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-023",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Theo lý thuyết Dow, xu thế cơ bản (xu thế chính) của thị trường có đặc điểm nào?",
+    "o": [
+      "Biến động ngược chiều xu thế chính, mang tính điều chỉnh trong vài tuần đến vài tháng",
+      "Biến động nhỏ hằng ngày bên trong các nhịp điều chỉnh, chủ yếu do tâm lý ngắn hạn",
+      "Biến động quy mô lớn, kéo dài từ một năm trở lên, làm giá tăng hoặc giảm đáng kể",
+      "Biến động chỉ hình thành khi khối lượng tăng đột biến trong một phiên duy nhất"
+    ],
+    "a": 2,
+    "e": "Dow chia ba xu thế: cơ bản (lớn, kéo dài từ một năm, ví như thủy triều), thứ hai (điều chỉnh ngược chiều, vài tuần đến vài tháng, ví như đợt sóng) và nhỏ (dao động hằng ngày, ví như gợn sóng).",
+    "basis": "Lý thuyết Dow; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-024",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Theo lý thuyết Dow, thị trường giá lên (Bull Market) lần lượt trải qua các giai đoạn nào?",
+    "o": [
+      "Phân phối, rồi giảm giá, rồi giảm hoảng loạn",
+      "Tích tụ, rồi tăng giá, rồi tăng khốc liệt",
+      "Tăng khốc liệt, rồi tích tụ, rồi tăng giá",
+      "Tích tụ, rồi phân phối, rồi tăng khốc liệt"
+    ],
+    "a": 1,
+    "e": "Thị trường giá lên gồm tích tụ, tăng giá, tăng khốc liệt; thị trường giá xuống (Bear Market) đi ngược lại: phân phối, giảm giá, giảm hoảng loạn.",
+    "basis": "Lý thuyết Dow: các giai đoạn thị trường; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-025",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Theo học thuyết về khối lượng giao dịch, một xu hướng tăng giá bền vững thường đi kèm đặc điểm nào về khối lượng?",
+    "o": [
+      "Khối lượng tăng ở các nhịp giá lên và co lại ở các nhịp điều chỉnh",
+      "Khối lượng thấp ở các nhịp giá lên và tăng lên ở các nhịp điều chỉnh",
+      "Khối lượng không đổi ở cả nhịp giá lên lẫn nhịp điều chỉnh",
+      "Khối lượng giảm dần mỗi khi giá lập đỉnh mới cao hơn"
+    ],
+    "a": 0,
+    "e": "Khối lượng xác nhận sức mạnh xu hướng: xu hướng tăng khỏe có khối lượng lớn ở nhịp tăng và nhỏ ở nhịp điều chỉnh. Khối lượng giảm khi giá lập đỉnh mới là dấu hiệu xu hướng yếu đi.",
+    "basis": "Học thuyết khối lượng; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-026",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Học thuyết về sự tăng giảm (advance–decline) trong phân tích kỹ thuật dựa trên dữ liệu nào để nhận định hướng đi của thị trường?",
+    "o": [
+      "Chênh lệch giữa giá cao nhất và thấp nhất của chỉ số trong phiên",
+      "Khối lượng bán khống so với tổng khối lượng toàn thị trường",
+      "Tỷ lệ giữa giá đóng cửa và giá mở cửa của chỉ số qua các phiên",
+      "Số lượng cổ phiếu tăng giá và số lượng cổ phiếu giảm giá trong một khoảng thời gian"
+    ],
+    "a": 3,
+    "e": "Học thuyết này đếm số cổ phiếu tăng và giảm giá; nếu chỉ số tăng nhưng số mã tăng ngày càng ít thì thị trường đang yếu đi.",
+    "basis": "Học thuyết tăng giảm; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-028",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 3,
+    "q": "Nhà phân tích đếm sóng Elliott cổ phiếu K (nghìn đồng): sóng 1 từ 50 lên 62; sóng 2 từ 62 xuống 55; sóng 3 từ 55 lên 80; sóng 4 từ 80 xuống 60; sóng 5 từ 60 lên 85. Cách đếm này vi phạm quy tắc nào?",
+    "o": [
+      "Sóng 2 thoái lui vượt quá 100% của sóng 1",
+      "Sóng 4 chồng lấn vào vùng giá của sóng 1",
+      "Sóng 3 là sóng ngắn nhất trong ba sóng đẩy",
+      "Không vi phạm quy tắc nào của sóng Elliott"
+    ],
+    "a": 1,
+    "e": "Đáy sóng 4 là 60, thấp hơn đỉnh sóng 1 là 62 nên bị chồng lấn. Sóng 2 thoái lui 7/12 ≈ 58% (< 100%); sóng 3 dài 25 là sóng dài nhất (sóng 1 dài 12, sóng 5 dài 25).",
+    "basis": "Quy tắc sóng Elliott; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-029",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 1,
+    "q": "Trong các mức thoái lui Fibonacci (Fibonacci Retracement), mức nào thường chỉ là hỗ trợ hoặc kháng cự yếu?",
+    "o": [
+      "0,236",
+      "0,382",
+      "0,500",
+      "0,618"
+    ],
+    "a": 0,
+    "e": "Mức 0,236 thường yếu; giá hay bật lại ở các mức 0,382, 0,500 và 0,618.",
+    "basis": "Fibonacci Retracement; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-030",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 3,
+    "q": "Cổ phiếu ở xu hướng tăng: tăng từ 40 lên 55 nghìn đồng, rồi điều chỉnh về 48 nghìn đồng. Theo công cụ Fibonacci Projection (mở rộng), mức giá mục tiêu ứng với tỷ lệ 1,618 là bao nhiêu (nghìn đồng)?",
+    "o": [
+      "57,27",
+      "63,00",
+      "79,27",
+      "72,27"
+    ],
+    "a": 3,
+    "e": "Mục tiêu = giá điều chỉnh + 1,618 × (đỉnh − đáy) = 48 + 1,618 × 15 = 72,27. Mức 57,27 ứng với 0,618; 63,00 ứng với 1,000; 79,27 là tính từ đỉnh thay vì từ điểm điều chỉnh.",
+    "basis": "Fibonacci Projection; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-031",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 1,
+    "q": "Công cụ Fibonacci nào gồm các đường thẳng đứng đặt theo trật tự dãy Fibonacci (1, 2, 3, 5, 8, 13…) để dự báo thời điểm giá gặp hỗ trợ hoặc kháng cự?",
+    "o": [
+      "Fibonacci Fan",
+      "Fibonacci Arc",
+      "Fibonacci Time Zones",
+      "Fibonacci Projection"
+    ],
+    "a": 2,
+    "e": "Time Zones là các đường đứng theo dãy Fibonacci (trục thời gian). Fan là ba đường chéo, Arc là ba cung tròn, Projection là các mức giá mở rộng.",
+    "basis": "Các công cụ Fibonacci; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-032",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Biểu đồ đường (Line Chart) phù hợp nhất với loại thị trường nào?",
+    "o": [
+      "Thị trường hiện đại khớp lệnh liên tục, biên độ giá trong phiên lớn",
+      "Thị trường mới hoạt động, khớp lệnh theo phương thức định kỳ",
+      "Thị trường khớp lệnh liên tục cần thể hiện giá mở cửa và đóng cửa",
+      "Thị trường phái sinh giao dịch nhiều phiên trong ngày"
+    ],
+    "a": 1,
+    "e": "Biểu đồ đường đơn giản, phù hợp thị trường mới, khớp lệnh định kỳ; thị trường hiện đại khớp lệnh liên tục thường dùng biểu đồ then chắn hoặc nến Nhật.",
+    "basis": "Biểu đồ đường; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-033",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Ưu điểm nào sau đây là của phân tích kỹ thuật?",
+    "o": [
+      "Dữ liệu đầu vào dễ thu thập, không phụ thuộc báo cáo tài chính, giúp xác định thời điểm mua bán",
+      "Xác định được giá trị nội tại của doanh nghiệp từ dòng tiền kỳ vọng",
+      "Loại bỏ hoàn toàn yếu tố tâm lý khỏi quyết định mua bán",
+      "Tín hiệu luôn đi trước giá nên không có độ trễ"
+    ],
+    "a": 0,
+    "e": "Phân tích kỹ thuật dùng dữ liệu giá và khối lượng dễ có, xử lý nhanh, hỗ trợ chọn thời điểm giao dịch; không xác định giá trị nội tại và tín hiệu có thể trễ hoặc sai.",
+    "basis": "Ưu, nhược điểm phân tích kỹ thuật; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-035",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Mức hỗ trợ hoặc kháng cự nào có độ tin cậy cao nhất?",
+    "o": [
+      "Hình thành nhanh trong vài phiên, khối lượng không đổi đáng kể",
+      "Hình thành ở mức giá tròn số dù khối lượng thấp hơn bình quân",
+      "Hình thành với khối lượng rất lớn và giá dao động quanh mức đó trong thời gian dài",
+      "Hình thành khi giá chạm một lần rồi đảo chiều với khối lượng rất nhỏ"
+    ],
+    "a": 2,
+    "e": "Giá dao động quanh mức hỗ trợ/kháng cự càng lâu và khối lượng càng lớn thì mức đó càng quan trọng; nếu không có thay đổi khối lượng thì độ tin cậy thấp.",
+    "basis": "Hỗ trợ và kháng cự; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-036",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Nhóm nào gồm toàn các hình mẫu kỹ thuật đảo chiều xu thế?",
+    "o": [
+      "Tam giác hướng lên, tam giác cân, cờ chữ nhật, cờ đuôi nheo",
+      "Đầu vai, hai đỉnh, ba đỉnh, đáy vòng cung",
+      "Đầu vai, tam giác cân, cờ chữ nhật, ba đỉnh",
+      "Hai đỉnh, tam giác hướng xuống, cờ đuôi nheo, đáy vòng cung"
+    ],
+    "a": 1,
+    "e": "Hình mẫu đảo chiều gồm đầu vai, hai đỉnh, ba đỉnh, đáy vòng cung; hình mẫu củng cố (tiếp diễn) gồm các dạng tam giác, hình chữ nhật, hình nêm, cờ chữ nhật và cờ đuôi nheo.",
+    "basis": "Hình mẫu giá; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-038",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 1,
+    "q": "Chỉ báo Williams %R có miền giá trị và ngưỡng siêu mua, siêu bán như thế nào?",
+    "o": [
+      "Từ 0 đến 100; siêu mua gần 80, siêu bán gần 20",
+      "Từ 0 đến −100; siêu mua gần −80, siêu bán gần −20",
+      "Từ −100 đến +100; siêu mua gần +20, siêu bán gần −20",
+      "Từ 0 đến −100; siêu mua gần −20, siêu bán gần −80"
+    ],
+    "a": 3,
+    "e": "Williams %R nhận giá trị âm từ 0 đến −100; gần 0 (từ −20 trở lên) là siêu mua, gần −100 (từ −80 trở xuống) là siêu bán.",
+    "basis": "Chỉ báo Williams %R; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-039",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 3,
+    "q": "Trong 14 phiên gần nhất, giá cao nhất của cổ phiếu là 80, giá thấp nhất là 50 và giá hiện hành là 62 nghìn đồng. Theo công thức của chỉ báo Stochastic, %K bằng",
+    "o": [
+      "60,00%",
+      "77,50%",
+      "40,00%",
+      "19,35%"
+    ],
+    "a": 2,
+    "e": "%K = (giá hiện hành − giá thấp nhất)/(giá cao nhất − giá thấp nhất) = (62 − 50)/(80 − 50) = 40%. 60% là tính từ giá cao nhất; 77,5% là 62/80; 19,35% là 12/62.",
+    "basis": "Chỉ báo Stochastic; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-040",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Tín hiệu nào của chỉ báo CCI (Commodity Channel Index) thường được dùng để xác nhận việc mua?",
+    "o": [
+      "CCI cắt đường 0 từ trên xuống",
+      "CCI cắt đường 0 từ dưới lên",
+      "CCI đi ngang quanh đường 0 nhiều phiên",
+      "CCI giảm sâu dưới đường 0 rồi đi ngang"
+    ],
+    "a": 1,
+    "e": "CCI đo mức giá hiện tại so với mức bình quân: cắt đường 0 từ dưới lên xác nhận mua, từ trên xuống xác nhận bán.",
+    "basis": "Chỉ báo CCI; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-041",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Phát biểu nào đúng về chỉ báo Parabolic SAR (PSAR)?",
+    "o": [
+      "PSAR nằm dưới đường giá là tín hiệu mua; nhược điểm là không cho biết khi thị trường đi ngang không có xu hướng",
+      "PSAR nằm trên đường giá là tín hiệu mua; chỉ báo dùng tốt nhất khi thị trường đi ngang",
+      "PSAR phản ứng rất chậm với xu hướng mới nên chủ yếu xác nhận xu hướng dài hạn",
+      "PSAR nằm dưới đường giá là tín hiệu bán; nhạy nhất khi thị trường đi ngang"
+    ],
+    "a": 0,
+    "e": "PSAR nhạy với sự xuất hiện của xu hướng: nằm dưới giá là mua, nằm trên giá là bán; vì chỉ báo luôn chọn một hướng nên không phản ánh được trạng thái không xu hướng.",
+    "basis": "Chỉ báo PSAR; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-042",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Theo chỉ báo ADX (thuộc hệ thống DMI), khi ADX tăng từ dưới lên vượt mức 20 thì hàm ý điều gì?",
+    "o": [
+      "Thị trường không có xu hướng rõ ràng",
+      "Xu hướng hiện tại đã cực kỳ mạnh",
+      "Xu hướng hiện tại sắp đảo chiều",
+      "Có dấu hiệu một xu hướng mới đang hình thành"
+    ],
+    "a": 3,
+    "e": "ADX dưới 20 cho thấy thị trường không có xu hướng; vượt lên 20 báo hiệu một xu hướng mới bắt đầu; trên 40 là xu hướng rất mạnh. ADX đo độ mạnh xu hướng, không cho biết hướng.",
+    "basis": "Chỉ báo ADX; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-043",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Với chỉ báo DMI, tín hiệu mua xuất hiện khi nào?",
+    "o": [
+      "Đường DI− cắt lên trên đường DI+",
+      "Đường ADX giảm xuống dưới mức 20",
+      "Đường DI+ cắt lên trên đường DI−",
+      "Cả hai đường DI+ và DI− cùng đi xuống dưới 20"
+    ],
+    "a": 2,
+    "e": "DI+ đo lực tăng và DI− đo lực giảm: mua khi DI+ cắt lên trên DI−, bán khi DI− cắt lên trên DI+.",
+    "basis": "Chỉ báo DMI; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-044",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 2,
+    "q": "Điểm khác biệt chính giữa chỉ báo MFI và RSI là gì?",
+    "o": [
+      "MFI chỉ dựa trên giá đóng cửa, còn RSI tính thêm khối lượng",
+      "MFI tính thêm khối lượng giao dịch (dòng tiền), còn RSI chỉ dựa trên giá",
+      "MFI là chỉ báo xu hướng, còn RSI đo sức mạnh dòng tiền",
+      "MFI dao động từ 0 đến −100, còn RSI từ 0 đến 100"
+    ],
+    "a": 1,
+    "e": "MFI là chỉ báo động lượng có kèm khối lượng (dòng tiền vào ra), liên quan chặt với RSI nhưng RSI chỉ dùng giá; cả hai đều dao động từ 0 đến 100.",
+    "basis": "Chỉ báo MFI và RSI; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-045",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Chứng khoán phái sinh",
+    "level": 3,
+    "q": "Cổ phiếu Z giá 50 nghìn đồng (không cổ tức). Quyền chọn mua kỳ hạn 6 tháng có giá thực hiện 48, phí 5 nghìn đồng. Nhà đầu tư có 5.000 nghìn đồng và chọn dùng toàn bộ để mua quyền chọn mua (1.000 quyền). Nếu sau 6 tháng giá cổ phiếu là 60 nghìn đồng, tỷ suất lợi nhuận của nhà đầu tư là",
+    "o": [
+      "140,0%",
+      "20,0%",
+      "240,0%",
+      "100,0%"
+    ],
+    "a": 0,
+    "e": "Giá trị = 1.000 × (60 − 48) = 12.000; lãi = 12.000 − 5.000 = 7.000; ROI = 7.000/5.000 = 140%. Nếu mua cổ phiếu thì chỉ lãi 20%. 240% là quên trừ phí; 100% là nhầm giá thực hiện bằng 50.",
+    "basis": "Đòn bẩy của quyền chọn; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-046",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Chứng khoán phái sinh",
+    "level": 3,
+    "q": "Nhà đầu tư mua 200 cổ phiếu giá 40 nghìn đồng và mua thêm 200 quyền chọn bán với giá thực hiện 40, phí 1,5 nghìn đồng/cổ phiếu. Sau đó giá cổ phiếu còn 30 nghìn đồng. Lãi lỗ (nghìn đồng) nếu chỉ mua cổ phiếu và nếu mua cả cổ phiếu lẫn quyền chọn bán lần lượt là",
+    "o": [
+      "Lỗ 2.000 và lãi 1.700",
+      "Lỗ 2.300 và lỗ 300",
+      "Lỗ 2.000 và lỗ 2.300",
+      "Lỗ 2.000 và lỗ 300"
+    ],
+    "a": 3,
+    "e": "Chỉ cổ phiếu: (30 − 40) × 200 = −2.000. Có quyền chọn bán: −2.000 + (40 − 30) × 200 − 1,5 × 200 = −300, tức chỉ mất phí. Giá trị danh mục được bảo đảm tối thiểu bằng giá thực hiện.",
+    "basis": "Chiến lược bảo vệ bằng quyền chọn bán; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-047",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Chứng khoán phái sinh",
+    "level": 3,
+    "q": "Nhà đầu tư mua quyền chọn mua 200 cổ phiếu V với giá thực hiện 48 nghìn đồng, phí 3 nghìn đồng/cổ phiếu (giá cổ phiếu lúc mua là 46). Khi thực hiện, giá cổ phiếu là 56 nghìn đồng. Giá trị và lãi lỗ của hợp đồng (nghìn đồng) là",
+    "o": [
+      "Giá trị 1.600; lãi 1.600",
+      "Giá trị 2.000; lãi 1.400",
+      "Giá trị 1.600; lãi 1.000",
+      "Giá trị 2.200; lãi 1.600"
+    ],
+    "a": 2,
+    "e": "Giá trị = (56 − 48) × 200 = 1.600; phí = 3 × 200 = 600; lãi = 1.600 − 600 = 1.000. Lãi 1.600 là quên trừ phí; 2.200 là tính chênh lệch với giá lúc mua (56 − 45) thay vì giá thực hiện.",
+    "basis": "Quyền chọn mua: giá trị và lãi lỗ; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C25-048",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Chứng khoán phái sinh",
+    "level": 2,
+    "q": "Chiến lược mua đồng thời một quyền chọn mua và một quyền chọn bán cùng cổ phiếu, cùng giá thực hiện, cùng ngày đáo hạn (straddle) có lợi nhất khi nhà đầu tư dự đoán",
+    "o": [
+      "Giá cổ phiếu sẽ tăng mạnh và chắc chắn không giảm",
+      "Giá cổ phiếu sẽ biến động mạnh nhưng chưa biết theo chiều nào",
+      "Giá cổ phiếu sẽ đi ngang, gần như không đổi",
+      "Giá cổ phiếu sẽ giảm nhẹ và cần bảo vệ danh mục đang giữ"
+    ],
+    "a": 1,
+    "e": "Straddle lãi khi |S − X| lớn hơn tổng phí hai quyền chọn; lỗ tối đa bằng tổng phí khi giá đáo hạn đúng bằng giá thực hiện.",
+    "basis": "Chiến lược straddle; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  }
+]

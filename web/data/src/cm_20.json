@@ -1,0 +1,962 @@
+[
+  {
+    "id": "C20-001",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Tổng quan về phân tích và đầu tư",
+    "level": 1,
+    "q": "Hiểu đúng bản chất, đầu tư là hoạt động nào sau đây?",
+    "o": [
+      "Dùng nguồn lực tài chính hôm nay với kỳ vọng đạt mục tiêu tài chính trong tương lai, có đánh đổi giữa tiền, thời gian và rủi ro",
+      "Mua đi bán lại tài sản trong thời gian rất ngắn để ăn chênh lệch giá, ưu tiên dùng vốn vay lớn",
+      "Giữ tiền mặt hoặc tiền gửi thanh toán để đối phó với các khoản chi tiêu đột xuất",
+      "Gửi tiền tại tổ chức tín dụng để nhận lãi cố định và được bảo hiểm tiền gửi"
+    ],
+    "a": 0,
+    "e": "Đầu tư là cam kết nguồn lực tài chính ở hiện tại để đạt mục tiêu tài chính ở tương lai, gắn với ba yếu tố: tiền, thời gian (kỳ đầu tư) và rủi ro. Mua bán ngắn hạn với đòn bẩy là đầu cơ; giữ tiền dự phòng và gửi tiền lấy lãi cố định là tiết kiệm.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-002",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Tổng quan về phân tích và đầu tư",
+    "level": 2,
+    "q": "Khi so sánh tiết kiệm với đầu tư, nhận định nào sau đây ĐÚNG?",
+    "o": [
+      "Đầu tư thường có thanh khoản cao hơn và thời gian thực hiện ngắn hơn tiết kiệm",
+      "Đầu tư thường được bảo đảm mức sinh lời tối thiểu giống như tiền gửi tiết kiệm",
+      "Tiết kiệm nhằm các mục tiêu tài chính dài hạn hơn so với đầu tư",
+      "Tiết kiệm thường có thanh khoản cao hơn, rủi ro thấp hơn và thu nhập ổn định ở mức thấp"
+    ],
+    "a": 3,
+    "e": "Tiết kiệm: thời gian ngắn hơn, thanh khoản cao, rủi ro thấp, thu nhập thấp và thường cố định. Đầu tư: kỳ hạn dài hơn, rủi ro cao hơn, không có bảo đảm lợi nhuận nhưng kỳ vọng sinh lời cao hơn.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-003",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Tổng quan về phân tích và đầu tư",
+    "level": 2,
+    "q": "Nội dung nào sau đây KHÔNG phải là nguyên tắc cơ bản trong đầu tư?",
+    "o": [
+      "Dồn toàn bộ vốn vào loại tài sản có mức sinh lời quá khứ cao nhất",
+      "Đa dạng hóa danh mục giữa các nhóm tài sản và ngay trong từng nhóm",
+      "Phân bổ tài sản theo mục tiêu, khẩu vị rủi ro và định kỳ tái cân bằng",
+      "Kiểm soát chi phí, thuế, phí và giữ kỷ luật khi thực hiện kế hoạch"
+    ],
+    "a": 0,
+    "e": "Các nguyên tắc gồm: quan hệ rủi ro - sinh lời, kỳ đầu tư, đa dạng hóa, phân bổ tài sản và tái cân bằng, giảm chi phí, kỷ luật, điều chỉnh và thích nghi. Dồn hết vốn vào một tài sản trái nguyên tắc đa dạng hóa, và mức sinh lời quá khứ không bảo đảm tương lai.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-004",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Tổng quan về phân tích và đầu tư",
+    "level": 1,
+    "q": "Nhóm nào sau đây gồm toàn các nhà đầu tư tổ chức?",
+    "o": [
+      "Quỹ đầu tư, công ty bảo hiểm và cá nhân tự quản lý tiền của mình",
+      "Quỹ đầu tư, công ty bảo hiểm và quỹ hưu trí",
+      "Cá nhân đầu tư vốn riêng, hộ gia đình gửi tiết kiệm và nhà đầu tư nhỏ lẻ",
+      "Công ty bảo hiểm, nhà đầu tư cá nhân và hộ gia đình có vốn nhàn rỗi"
+    ],
+    "a": 1,
+    "e": "Nhà đầu tư tổ chức gồm quỹ đầu tư, ngân hàng, công ty bảo hiểm, quỹ hưu trí... thường đầu tư nhân danh người khác. Cá nhân đầu tư bằng tiền của chính mình là nhà đầu tư cá nhân.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-005",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Tổng quan về phân tích và đầu tư",
+    "level": 1,
+    "q": "Quá tự tin, ngại thua lỗ và làm theo đám đông thuộc nhóm yếu tố nào ảnh hưởng đến quyết định đầu tư?",
+    "o": [
+      "Môi trường pháp lý và chính sách quản lý thị trường",
+      "Đặc điểm nhân khẩu học như tuổi và mức thu nhập",
+      "Mức độ ứng dụng công nghệ trong giao dịch",
+      "Các sai lệch về hành vi (tâm lý) của nhà đầu tư"
+    ],
+    "a": 3,
+    "e": "Quá tự tin, ngại thua lỗ, hành xử theo đám đông là các sai lệch về hành vi, một trong những yếu tố tác động đến quyết định đầu tư bên cạnh pháp lý, nhân khẩu học, công nghệ.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-006",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Tổng quan về phân tích và đầu tư",
+    "level": 1,
+    "q": "Cách phân tích bắt đầu từ việc đánh giá từng doanh nghiệp cụ thể, rồi mới xét đến ngành và nền kinh tế, được gọi là gì?",
+    "o": [
+      "Phân tích từ dưới lên (bottom-up)",
+      "Phân tích từ trên xuống (top-down)",
+      "Phân tích kỹ thuật dựa trên đồ thị giá",
+      "Phân tích định tính thuần túy"
+    ],
+    "a": 0,
+    "e": "Bottom-up đi từ doanh nghiệp lên ngành và vĩ mô; top-down đi theo chiều ngược lại: nền kinh tế, ngành, rồi doanh nghiệp.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-007",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Tổng quan về phân tích và đầu tư",
+    "level": 2,
+    "q": "Phân tích cơ bản dựa trên giả định nền tảng nào?",
+    "o": [
+      "Giá đã phản ánh đầy đủ mọi thông tin nên không cần xác định giá trị hợp lý",
+      "Giá thị trường có thể lệch khỏi giá trị nội tại nhưng về dài hạn sẽ quay về gần giá trị đó",
+      "Giá vận động theo xu hướng và các mô hình giá trong quá khứ sẽ lặp lại",
+      "Biến động giá hoàn toàn ngẫu nhiên nên mọi phân tích đều vô nghĩa"
+    ],
+    "a": 1,
+    "e": "Phân tích cơ bản tìm giá trị nội tại và giả định chứng khoán có thể bị định giá cao hoặc thấp nhưng sẽ trở về giá trị nội tại trong dài hạn. Giá theo xu hướng và lịch sử lặp lại là giả định của phân tích kỹ thuật.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-008",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Tổng quan về phân tích và đầu tư",
+    "level": 1,
+    "q": "Việc đánh giá mô hình kinh doanh, lợi thế cạnh tranh và năng lực ban lãnh đạo của doanh nghiệp chủ yếu thuộc loại phân tích nào?",
+    "o": [
+      "Phân tích định lượng thuần túy dựa trên số liệu",
+      "Phân tích kỹ thuật dựa trên đồ thị giá",
+      "Phân tích định tính",
+      "Phân tích xu thế giá và khối lượng giao dịch"
+    ],
+    "a": 2,
+    "e": "Phân tích định tính xem xét các yếu tố khó lượng hóa như mô hình kinh doanh, chiến lược cạnh tranh, chất lượng ban lãnh đạo, môi trường pháp lý.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-009",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Tổng quan về phân tích và đầu tư",
+    "level": 1,
+    "q": "Thông tin dùng cho phân tích đầu tư cần đáp ứng ba yêu cầu nào?",
+    "o": [
+      "Miễn phí, đầy đủ và đã được kiểm toán độc lập",
+      "Mang tính định lượng, được công khai và có lịch sử dài",
+      "Do cơ quan nhà nước công bố, chính thức và ổn định",
+      "Đáng tin cậy, có liên quan đến mục tiêu phân tích và kịp thời"
+    ],
+    "a": 3,
+    "e": "Thông tin phân tích đầu tư phải đáng tin cậy (chính xác, toàn diện, không thiên lệch), có liên quan (phù hợp mục tiêu, nhu cầu) và kịp thời (được cập nhật thường xuyên).",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-010",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 2,
+    "q": "Nhận định nào ĐÚNG về mức sinh lời bình quân cộng và bình quân nhân (hình học) của cùng một chuỗi mức sinh lời?",
+    "o": [
+      "Bình quân cộng phản ánh đúng tốc độ tăng trưởng gộp thực tế của vốn đầu tư",
+      "Bình quân nhân không lớn hơn bình quân cộng, bằng nhau khi các mức sinh lời bằng nhau",
+      "Bình quân nhân luôn lớn hơn bình quân cộng khi chuỗi có kỳ sinh lời âm",
+      "Hai cách tính luôn cho cùng một kết quả với mọi chuỗi số liệu quá khứ"
+    ],
+    "a": 1,
+    "e": "Ví dụ chuỗi +100% và -40%: bình quân cộng 30% nhưng bình quân nhân chỉ khoảng 9,54%. Bình quân nhân phản ánh tăng trưởng gộp thực tế và luôn không lớn hơn bình quân cộng.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-011",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 2,
+    "q": "Phát biểu nào sau đây về beta điều chỉnh (adjusted beta) là ĐÚNG?",
+    "o": [
+      "Beta điều chỉnh luôn nằm xa mức 1 hơn so với beta ước lượng từ dữ liệu lịch sử",
+      "Beta điều chỉnh đo phần rủi ro phi hệ thống còn lại sau khi đa dạng hóa",
+      "Beta điều chỉnh bằng độ lệch chuẩn của cổ phiếu chia cho độ lệch chuẩn thị trường",
+      "Beta điều chỉnh được kéo gần về mức 1 so với beta ước lượng từ dữ liệu lịch sử"
+    ],
+    "a": 3,
+    "e": "Beta điều chỉnh = (1 - k) x beta lịch sử + k x 1, phản ánh xu hướng beta quay về mức trung bình của thị trường (bằng 1) theo thời gian. Beta vẫn đo rủi ro hệ thống, không phải rủi ro phi hệ thống.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-012",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 2,
+    "q": "Một tài sản được xem là phi rủi ro (mức sinh lời thực tế chắc chắn bằng kỳ vọng) khi thỏa mãn điều kiện nào?",
+    "o": [
+      "Được niêm yết và giao dịch liên tục hằng ngày trên sở giao dịch",
+      "Không có rủi ro mất khả năng thanh toán và không có rủi ro tái đầu tư",
+      "Có beta bằng 1 và độ lệch chuẩn bằng độ lệch chuẩn của thị trường",
+      "Có mức sinh lời kỳ vọng cao hơn mức sinh lời của danh mục thị trường"
+    ],
+    "a": 1,
+    "e": "Tài sản phi rủi ro không có rủi ro vỡ nợ và rủi ro tái đầu tư; thường đại diện bởi chứng khoán nợ chính phủ có kỳ hạn trùng với kỳ đầu tư.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-013",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 2,
+    "q": "Yếu tố nào sau đây thuộc \"sự sẵn sàng chấp nhận rủi ro\" (thái độ) chứ không phải \"khả năng chấp nhận rủi ro\" của nhà đầu tư?",
+    "o": [
+      "Độ dài kỳ đầu tư dự kiến",
+      "Tình hình tài chính và mục tiêu tài chính hiện tại",
+      "Tâm lý, mức độ thoải mái của cá nhân khi giá tài sản biến động",
+      "Nhu cầu rút tiền (thanh khoản) trong thời gian tới"
+    ],
+    "a": 2,
+    "e": "Khả năng chấp nhận rủi ro dựa vào yếu tố khách quan: nhu cầu thanh khoản, kỳ đầu tư, tình hình và mục tiêu tài chính. Sự sẵn sàng chấp nhận rủi ro là thái độ, tâm lý của từng cá nhân.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-015",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 3,
+    "q": "Gửi 300 triệu đồng với lãi suất danh nghĩa 9%/năm, ghép lãi hằng tháng. Số dư tài khoản sau 2 năm là bao nhiêu (làm tròn 2 chữ số thập phân)?",
+    "o": [
+      "358,92 triệu đồng",
+      "356,43 triệu đồng",
+      "354,00 triệu đồng",
+      "359,17 triệu đồng"
+    ],
+    "a": 0,
+    "e": "FV = PV x (1 + i/m)^(m x n) = 300 x (1 + 0,09/12)^24 = 300 x 1,1964 = 358,92 triệu đồng. Ghép lãi năm cho 356,43, lãi đơn cho 354,00, gộp liên tục cho 359,17 triệu đồng.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-017",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 3,
+    "q": "Nhà đầu tư sẽ nhận 800 triệu đồng sau 6 năm nữa. Với lãi suất chiết khấu 8%/năm (ghép lãi hằng năm), giá trị hiện tại của khoản tiền này là bao nhiêu (làm tròn 2 chữ số thập phân)?",
+    "o": [
+      "544,47 triệu đồng",
+      "416,00 triệu đồng",
+      "504,14 triệu đồng",
+      "740,74 triệu đồng"
+    ],
+    "a": 2,
+    "e": "PV = FV / (1 + r)^n = 800 / 1,08^6 = 800 / 1,5869 = 504,14 triệu đồng. Chiết khấu 5 kỳ cho 544,47; chiết khấu 1 kỳ cho 740,74 triệu đồng.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-019",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 3,
+    "q": "Một cổ phiếu đem lại mức sinh lời 2% trong kỳ nắm giữ 3 tháng. Mức sinh lời gộp quy đổi theo năm là bao nhiêu (làm tròn 2 chữ số thập phân)?",
+    "o": [
+      "8,00%",
+      "0,50%",
+      "8,24%",
+      "26,82%"
+    ],
+    "a": 2,
+    "e": "R = (1 + HPR)^(m/n) - 1 = (1 + 0,02)^(12/3) - 1 = 8,24%. 8,00% là cách nhân đơn giản 2% x 4, bỏ qua tính gộp.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-020",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Mức sinh lời và rủi ro",
+    "level": 3,
+    "q": "Mức sinh lời 5 năm gần nhất của cổ phiếu M lần lượt là 5%, -3%, 7%, 11% và 0%. Độ lệch chuẩn mức sinh lời ước lượng từ dữ liệu quá khứ (phương sai mẫu, chia cho N - 1) là (làm tròn 2 chữ số thập phân):",
+    "o": [
+      "4,98%",
+      "31,00%",
+      "11,14%",
+      "5,57%"
+    ],
+    "a": 3,
+    "e": "Mức sinh lời trung bình = 4%. Tổng bình phương độ lệch = 1 + 49 + 9 + 49 + 16 = 124 (%^2). Phương sai mẫu = 124 / 4 = 31; độ lệch chuẩn = căn của 31 = 5,57%. Chia cho N thay vì N - 1 cho 4,98%; 31,00% là phương sai.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-021",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Thị trường hiệu quả và tài chính hành vi",
+    "level": 1,
+    "q": "Theo Fama (1970), thị trường được gọi là hiệu quả khi nào?",
+    "o": [
+      "Giá chứng khoán luôn phản ánh đầy đủ mọi thông tin sẵn có",
+      "Chi phí giao dịch của mọi nhà đầu tư đều bằng không",
+      "Giá chứng khoán luôn đúng bằng giá trị sổ sách của doanh nghiệp",
+      "Mọi nhà đầu tư đều thu được cùng một mức sinh lời"
+    ],
+    "a": 0,
+    "e": "Fama (1970) định nghĩa thị trường hiệu quả là thị trường mà giá cả luôn phản ánh đầy đủ mọi thông tin sẵn có.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-022",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Thị trường hiệu quả và tài chính hành vi",
+    "level": 2,
+    "q": "Nội dung nào sau đây KHÔNG nằm trong cơ sở lý luận của giả thuyết thị trường hiệu quả?",
+    "o": [
+      "Nhà đầu tư lý trí, định giá dựa trên kỳ vọng hợp lý",
+      "Nhà nước thường xuyên can thiệp để bình ổn giá chứng khoán",
+      "Sai lệch giữa các nhà đầu tư không tương quan nên triệt tiêu lẫn nhau",
+      "Kinh doanh chênh lệch giá không bị giới hạn nên loại bỏ sai lệch giá"
+    ],
+    "a": 1,
+    "e": "Giả thuyết dựa trên ba trụ cột: nhà đầu tư lý trí; sai lệch giữa các nhà đầu tư không tương quan; kinh doanh chênh lệch giá không giới hạn. Sự can thiệp của Nhà nước không phải trụ cột.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-023",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Thị trường hiệu quả và tài chính hành vi",
+    "level": 2,
+    "q": "Phương pháp nào sau đây KHÔNG dùng để kiểm định giả thuyết thị trường hiệu quả dạng yếu?",
+    "o": [
+      "Kiểm định chuỗi (runs test)",
+      "Kiểm định tương quan chuỗi của mức sinh lời",
+      "Nghiên cứu sự kiện (event study)",
+      "Kiểm định các quy tắc giao dịch dựa trên giá quá khứ"
+    ],
+    "a": 2,
+    "e": "Kiểm định dạng yếu gồm runs test, tương quan chuỗi, kiểm định phân phối chuẩn, kiểm định quy tắc giao dịch. Nghiên cứu sự kiện dùng để kiểm định dạng vừa (phản ứng của giá với thông tin công bố).",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-024",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Thị trường hiệu quả và tài chính hành vi",
+    "level": 2,
+    "q": "Hiệu ứng quán tính giá (momentum effect) mô tả điều gì?",
+    "o": [
+      "Cổ phiếu tăng mạnh nhiều năm liền thường đảo chiều giảm trong dài hạn",
+      "Cổ phiếu có P/E thấp đạt mức sinh lời điều chỉnh rủi ro vượt trội",
+      "Cổ phiếu công ty nhỏ có mức sinh lời cao hơn mức tương xứng với rủi ro",
+      "Mức sinh lời cao (thấp) giai đoạn trước có xu hướng tiếp diễn trong ngắn hạn"
+    ],
+    "a": 3,
+    "e": "Momentum: mức sinh lời cao (thấp) ở giai đoạn trước tiếp tục khác thường ở giai đoạn ngắn hạn kế tiếp. Đảo chiều trong dài hạn là hiệu ứng đảo chiều.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-025",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Thị trường hiệu quả và tài chính hành vi",
+    "level": 2,
+    "q": "Hiệu ứng tháng Giêng và hiệu ứng ngày thứ Hai thường được nêu là ngoại lệ khi kiểm định giả thuyết thị trường hiệu quả dạng nào?",
+    "o": [
+      "Dạng vừa, vì dựa vào báo cáo tài chính đã công bố",
+      "Dạng yếu, vì chỉ dựa vào quy luật của giá theo thời gian",
+      "Dạng mạnh, vì dựa vào thông tin nội bộ",
+      "Cả ba dạng như nhau, vì dựa vào mọi loại thông tin"
+    ],
+    "a": 1,
+    "e": "Các hiệu ứng mùa vụ (tháng Giêng, thứ Hai...) khai thác quy luật giá theo thời điểm nên là ngoại lệ trong kiểm định dạng yếu.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-026",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Thị trường hiệu quả và tài chính hành vi",
+    "level": 2,
+    "q": "Hiệu ứng doanh nghiệp nhỏ (small firm effect) là gì?",
+    "o": [
+      "Cổ phiếu công ty nhỏ có rủi ro thấp hơn cổ phiếu công ty lớn cùng ngành",
+      "Cổ phiếu công ty nhỏ luôn có P/E cao hơn cổ phiếu công ty lớn",
+      "Cổ phiếu công ty nhỏ có thanh khoản cao nên giá ít biến động hơn",
+      "Cổ phiếu công ty vốn hóa nhỏ có mức sinh lời cao hơn mức tương xứng với rủi ro của chúng"
+    ],
+    "a": 3,
+    "e": "Small firm effect: cổ phiếu công ty nhỏ cho mức sinh lời cao hơn mức phù hợp với rủi ro, được nêu là ngoại lệ khi kiểm định dạng vừa.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-027",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Thị trường hiệu quả và tài chính hành vi",
+    "level": 2,
+    "q": "Nhận định nào sau đây phản ánh đúng kết quả kiểm định thực nghiệm giả thuyết thị trường hiệu quả?",
+    "o": [
+      "Dạng vừa thường không bị bác bỏ ở thị trường phát triển, có thể bị bác bỏ ở thị trường mới nổi",
+      "Dạng yếu bị bác bỏ hoàn toàn trong mọi kiểm định, không có ngoại lệ nào",
+      "Dạng mạnh không bị bác bỏ ở hầu hết các thị trường trên thế giới",
+      "Dạng vừa luôn bị bác bỏ ngay cả ở các thị trường phát triển nhất"
+    ],
+    "a": 0,
+    "e": "Dạng yếu: đa số kiểm định không bác bỏ được nhưng có ngoại lệ. Dạng vừa: không bác bỏ ở thị trường phát triển, có thể bác bỏ ở thị trường mới nổi. Dạng mạnh: có thể bị bác bỏ (người nắm thông tin nội bộ vẫn thu lợi vượt trội).",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-028",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Thị trường hiệu quả và tài chính hành vi",
+    "level": 2,
+    "q": "Một nhà quản lý quỹ tin rằng thị trường hiệu quả ở dạng mạnh. Chiến lược nào phù hợp nhất với niềm tin này?",
+    "o": [
+      "Quản lý chủ động, liên tục tìm cổ phiếu bị định giá sai bằng phân tích cơ bản",
+      "Quản lý thụ động, nắm giữ danh mục mô phỏng chỉ số thị trường",
+      "Giao dịch thường xuyên theo tín hiệu giao cắt của các đường trung bình động",
+      "Dồn phần lớn vốn vào vài cổ phiếu có hệ số P/E thấp nhất thị trường"
+    ],
+    "a": 1,
+    "e": "Nếu giá phản ánh mọi thông tin kể cả nội bộ, không phương pháp phân tích nào tạo được lợi nhuận vượt trội sau chi phí, nên đầu tư thụ động theo chỉ số là hợp lý.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-029",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Thị trường hiệu quả và tài chính hành vi",
+    "level": 3,
+    "q": "Thị trường có số doanh nghiệp tốt và xấu bằng nhau. Giá trị thực của cổ phiếu doanh nghiệp tốt là 60.000 đồng, của doanh nghiệp xấu là 30.000 đồng. Nhà đầu tư không phân biệt được và chỉ trả mức giá trung bình. Theo lý thuyết \"những quả chanh\", mức giá nhà đầu tư trả và hệ quả là:",
+    "o": [
+      "60.000 đồng; doanh nghiệp tốt bán đúng giá trị, thị trường hiệu quả",
+      "30.000 đồng; doanh nghiệp xấu rút lui, chất lượng thị trường tăng lên",
+      "45.000 đồng; doanh nghiệp tốt không muốn bán, gây lựa chọn đối nghịch",
+      "45.000 đồng; doanh nghiệp xấu rút lui vì bị định giá thấp hơn giá trị"
+    ],
+    "a": 2,
+    "e": "Giá trả = (60.000 + 30.000) / 2 = 45.000 đồng, thấp hơn giá trị doanh nghiệp tốt nên họ rút lui, chỉ còn doanh nghiệp xấu: lựa chọn đối nghịch do thông tin bất cân xứng. Doanh nghiệp xấu được trả cao hơn giá trị nên không rút lui.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-030",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Thị trường hiệu quả và tài chính hành vi",
+    "level": 3,
+    "q": "Một quy tắc giao dịch kỹ thuật cho mức sinh lời gộp 11%/năm, trong khi chiến lược mua và nắm giữ cùng mức rủi ro đạt 9%/năm. Chi phí giao dịch của quy tắc này là 4%/năm. Mức sinh lời vượt trội ròng và kết luận phù hợp là:",
+    "o": [
+      "+2%; bác bỏ được EMH dạng yếu",
+      "+7%; bác bỏ được EMH dạng yếu",
+      "-2%; chỉ bác bỏ được EMH dạng mạnh",
+      "-2%; không bác bỏ được EMH dạng yếu"
+    ],
+    "a": 3,
+    "e": "Vượt trội ròng = 11% - 4% - 9% = -2%. Sau chi phí, quy tắc dựa trên giá quá khứ không tạo lợi nhuận thặng dư nên phù hợp với EMH dạng yếu. Quên trừ chi phí cho +2%; quên trừ mức nắm giữ cho +7%.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-031",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Thị trường hiệu quả và tài chính hành vi",
+    "level": 2,
+    "q": "Giả định cốt lõi của tài chính hành vi là gì?",
+    "o": [
+      "Thị trường không phải lúc nào cũng đúng và nhà đầu tư không phải lúc nào cũng hợp lý",
+      "Nhà đầu tư luôn lý trí và chỉ cân nhắc lợi nhuận, rủi ro kỳ vọng",
+      "Nhà đầu tư phi lý chỉ chiếm tỷ lệ nhỏ và hành vi của họ mang tính ngẫu nhiên",
+      "Sai lệch giá luôn bị loại bỏ nhanh chóng nhờ kinh doanh chênh lệch giá"
+    ],
+    "a": 0,
+    "e": "Tài chính hành vi đưa tâm lý học vào tài chính, giả định thị trường không luôn đúng và nhà đầu tư không luôn hợp lý. Các giả định còn lại là của lý thuyết tài chính chuẩn tắc.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-032",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Thị trường hiệu quả và tài chính hành vi",
+    "level": 3,
+    "q": "Theo lý thuyết triển vọng, giả sử nhà đầu tư cảm nhận mỗi đồng lỗ nặng gấp 3 lần mỗi đồng lãi và đánh giá theo xác suất. Một cơ hội có 50% lãi 120 triệu đồng và 50% lỗ 50 triệu đồng. Giá trị triển vọng và quyết định của nhà đầu tư là:",
+    "o": [
+      "+35 triệu đồng; chấp nhận vì giá trị kỳ vọng dương",
+      "-15 triệu đồng; từ chối dù giá trị kỳ vọng dương",
+      "-75 triệu đồng; từ chối vì khoản lỗ quá lớn",
+      "+35 triệu đồng; từ chối vì e ngại sự mơ hồ"
+    ],
+    "a": 1,
+    "e": "Giá trị kỳ vọng = 0,5 x 120 - 0,5 x 50 = +35 triệu đồng. Giá trị triển vọng = 0,5 x 120 - 0,5 x 3 x 50 = 60 - 75 = -15 triệu đồng. Do ngại thua lỗ, nhà đầu tư từ chối dù giá trị kỳ vọng dương.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-033",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Thị trường hiệu quả và tài chính hành vi",
+    "level": 2,
+    "q": "Sau khi thua lỗ nặng, nhà đầu tư N vay thêm để mua cổ phiếu đầu cơ rủi ro rất cao với hy vọng nhanh chóng gỡ lại số tiền đã mất. Đây là biểu hiện của hiệu ứng nào?",
+    "o": [
+      "Hiệu ứng thu nhập ngoài kỳ vọng (house money effect)",
+      "Hiệu ứng coi trọng hàng hóa sở hữu (endowment effect)",
+      "Hiệu ứng hòa vốn (break-even effect)",
+      "Hiệu ứng ngược vị thế (disposition effect)"
+    ],
+    "a": 2,
+    "e": "Hiệu ứng hòa vốn: sau khi thua lỗ, con người sẵn sàng gia tăng rủi ro để gỡ lại vốn đã mất. Hiệu ứng ngược vị thế là bán sớm cổ phiếu lãi, giữ lâu cổ phiếu lỗ.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-034",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Thị trường hiệu quả và tài chính hành vi",
+    "level": 2,
+    "q": "Sau chuỗi lãi lớn, nhà đầu tư P dùng chính khoản lãi mua cổ phiếu rủi ro cao vì nghĩ \"tiền lời thì mất cũng không tiếc\". Hành vi này thể hiện:",
+    "o": [
+      "Hiệu ứng hòa vốn (break-even effect)",
+      "Neo vào điểm tham chiếu (anchoring)",
+      "Hiệu ứng ngược vị thế (disposition effect)",
+      "Hiệu ứng thu nhập ngoài kỳ vọng (house money effect)"
+    ],
+    "a": 3,
+    "e": "House money effect: sau khi thắng cược trước đó, con người chấp nhận mức rủi ro cao hơn vì coi khoản lãi không phải tiền của mình.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-035",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Thị trường hiệu quả và tài chính hành vi",
+    "level": 2,
+    "q": "Anh M định mua món đồ giá 300.000 đồng. Nếu trước khi mua làm rơi 300.000 đồng tiền mặt, anh vẫn mua; nhưng nếu đã mua rồi làm mất món đồ, anh không chịu bỏ thêm 300.000 đồng để mua lại. Hiện tượng này được giải thích bằng:",
+    "o": [
+      "Tính toán bất hợp lý (mental accounting)",
+      "Neo vào điểm tham chiếu (anchoring)",
+      "Hiệu ứng ban đầu (primacy effect)",
+      "Hiệu ứng tốt hơn trung bình (better-than-average effect)"
+    ],
+    "a": 0,
+    "e": "Mental accounting: con người chia tiền vào các \"tài khoản\" tâm lý riêng. Món đồ mất được tính vào khoản đã chi cho món đồ đó nên mua lại thấy như trả gấp đôi, còn tiền mặt mất thuộc tài khoản khác.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-036",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Thị trường hiệu quả và tài chính hành vi",
+    "level": 2,
+    "q": "Chị T được tặng một lô cổ phiếu. Chị chỉ chịu bán lô này ở mức giá cao hơn hẳn mức giá mà chính chị sẵn lòng trả để mua một lô tương tự. Đây là biểu hiện của:",
+    "o": [
+      "Hiệu ứng chắc chắn (certainty effect)",
+      "Hiệu ứng coi trọng hàng hóa sở hữu (endowment effect)",
+      "E ngại sự mơ hồ (ambiguity aversion)",
+      "Hiệu ứng hòa vốn (break-even effect)"
+    ],
+    "a": 1,
+    "e": "Endowment effect: giá trị của một thứ dường như tăng lên khi mình sở hữu nó, nên giá bán đòi hỏi cao hơn giá sẵn sàng mua.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-037",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Thị trường hiệu quả và tài chính hành vi",
+    "level": 3,
+    "q": "Phần lớn người được hỏi chọn nhận chắc chắn 45 triệu đồng thay vì một cơ hội có 60% xác suất nhận 80 triệu đồng (40% còn lại không nhận gì), dù giá trị kỳ vọng của cơ hội là 48 triệu đồng. Hiện tượng này được gọi là:",
+    "o": [
+      "Hiệu ứng thu nhập ngoài kỳ vọng (house money effect)",
+      "Tâm lý quá tự tin (overconfidence)",
+      "Hiệu ứng chắc chắn (certainty effect)",
+      "Hiệu ứng ngược vị thế (disposition effect)"
+    ],
+    "a": 2,
+    "e": "Giá trị kỳ vọng của cơ hội = 0,6 x 80 = 48 triệu đồng, lớn hơn 45 triệu đồng nhưng người ta vẫn chọn khoản chắc chắn vì đặt tỷ trọng quá cao cho kết quả chắc chắn.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-038",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Thị trường hiệu quả và tài chính hành vi",
+    "level": 2,
+    "q": "Nhà đầu tư S tin cổ phiếu một hãng xe điện mới lên sàn chắc chắn tăng mạnh vì mô hình kinh doanh \"trông giống\" một hãng xe điện từng tăng giá gấp nhiều lần. Quy tắc kinh nghiệm nào chi phối S?",
+    "o": [
+      "Dựa vào tính sẵn có (availability)",
+      "Neo vào điểm tham chiếu và điều chỉnh (anchoring and adjustment)",
+      "E ngại sự mơ hồ (ambiguity aversion)",
+      "Dựa vào tình huống điển hình (representativeness)"
+    ],
+    "a": 3,
+    "e": "Representativeness: đánh giá xác suất dựa trên mức độ giống với một trường hợp điển hình đã biết.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-039",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Thị trường hiệu quả và tài chính hành vi",
+    "level": 2,
+    "q": "Nhà đầu tư V cho rằng khả năng một cổ phiếu bị đình chỉ giao dịch là rất cao chỉ vì tuần qua đã đọc liên tiếp vài bài báo về những vụ việc như vậy. Đây là quy tắc kinh nghiệm nào?",
+    "o": [
+      "Dựa vào tính sẵn có (availability)",
+      "Dựa vào tình huống điển hình (representativeness)",
+      "Coi trọng hàng hóa sở hữu (endowment)",
+      "Hiệu ứng chắc chắn (certainty effect)"
+    ],
+    "a": 0,
+    "e": "Availability: đánh giá khả năng xảy ra của sự việc dựa vào những ví dụ dễ nhớ lại, nên các vụ việc mới và gây chú ý bị đánh giá quá cao.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-040",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Thị trường hiệu quả và tài chính hành vi",
+    "level": 2,
+    "q": "Do tâm lý quá tự tin, nhà đầu tư thường có hành vi nào sau đây?",
+    "o": [
+      "Giao dịch ít đi và ưu tiên nắm giữ trái phiếu chính phủ để bảo toàn vốn",
+      "Giao dịch nhiều hơn, ít đa dạng hóa và chấp nhận rủi ro cao hơn mức phù hợp",
+      "Giao dịch nhiều hơn nhưng luôn phân bổ vốn đều vào nhiều nhóm tài sản",
+      "Đa dạng hóa tối đa và né tránh mọi khoản đầu tư có rủi ro"
+    ],
+    "a": 1,
+    "e": "Quá tự tin khiến nhà đầu tư giao dịch nhiều hơn, không đa dạng hóa danh mục và chấp nhận rủi ro cao; ưu tiên bảo toàn vốn là hành vi của người né tránh rủi ro.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-041",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Thị trường hiệu quả và tài chính hành vi",
+    "level": 2,
+    "q": "Nhà đầu tư H mua một cổ phiếu chỉ vì thấy bạn bè và các diễn đàn đều đang mua, dù bản thân chưa phân tích và còn nghi ngờ. Đây là biểu hiện của:",
+    "o": [
+      "Tính toán bất hợp lý (mental accounting)",
+      "Hiệu ứng chắc chắn (certainty effect)",
+      "Hiệu ứng coi trọng hàng hóa sở hữu (endowment effect)",
+      "Hành vi làm theo đám đông (conformity)"
+    ],
+    "a": 3,
+    "e": "Con người khó chịu được áp lực xã hội nên thường làm theo đám đông, kể cả khi bản thân còn nghi ngờ.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-042",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Thị trường hiệu quả và tài chính hành vi",
+    "level": 2,
+    "q": "Sau khi quyết định mua cổ phiếu X, nhà đầu tư K chỉ tìm đọc các tin tích cực ủng hộ quyết định của mình và gạt bỏ những phân tích chỉ ra rủi ro của X. K đang mắc thiên kiến nào?",
+    "o": [
+      "Thiên kiến xác nhận (confirmation bias)",
+      "Thiên kiến hồi tưởng (hindsight bias)",
+      "Hiệu ứng hòa vốn (break-even effect)",
+      "Hiệu ứng tương phản (contrast effect)"
+    ],
+    "a": 0,
+    "e": "Thiên kiến xác nhận: chỉ tìm và chấp nhận những bằng chứng bảo vệ quan điểm sẵn có, bỏ qua thông tin trái chiều.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-043",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Thị trường hiệu quả và tài chính hành vi",
+    "level": 2,
+    "q": "Sau khi thị trường giảm mạnh, nhà đầu tư L khẳng định \"tôi đã biết trước thế nào cũng sập\", dù trước đó L vẫn mua thêm cổ phiếu. L đang mắc thiên kiến nào?",
+    "o": [
+      "Thiên kiến xác nhận (confirmation bias)",
+      "Thiên kiến hồi tưởng (hindsight bias)",
+      "Dựa vào tính sẵn có (availability)",
+      "Hiệu ứng tương phản (contrast effect)"
+    ],
+    "a": 1,
+    "e": "Hindsight bias: sau khi sự việc xảy ra, người ta tin kết quả là hiển nhiên và mình đã dự đoán được, trí nhớ bị điều chỉnh theo kết quả.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-044",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Thị trường hiệu quả và tài chính hành vi",
+    "level": 2,
+    "q": "Nhà đầu tư Q biết cổ phiếu đang giữ có triển vọng xấu đi nhưng không dám bán vì sợ rằng bán xong giá tăng lại thì sẽ rất tiếc nuối. Quyết định của Q chủ yếu bị chi phối bởi:",
+    "o": [
+      "Ảo tưởng kiểm soát (illusion of control)",
+      "Dựa vào tình huống điển hình (representativeness)",
+      "Tâm lý e ngại hối tiếc (regret aversion)",
+      "Hiệu ứng thu nhập ngoài kỳ vọng (house money effect)"
+    ],
+    "a": 2,
+    "e": "Regret aversion (thiên kiến cảm xúc): nỗi sợ cảm giác tiếc nuối trong tương lai làm nhà đầu tư né tránh hành động cần thiết.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-045",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Thị trường hiệu quả và tài chính hành vi",
+    "level": 2,
+    "q": "Thiên kiến nào sau đây thường được xếp vào nhóm thiên kiến cảm xúc (emotional bias) chứ không phải thiên kiến nhận thức?",
+    "o": [
+      "Neo vào điểm tham chiếu (anchoring)",
+      "Dựa vào tính sẵn có (availability)",
+      "Thiên kiến hồi tưởng (hindsight bias)",
+      "Ngại thua lỗ (loss aversion)"
+    ],
+    "a": 3,
+    "e": "Ngại thua lỗ xuất phát từ cảm xúc (nỗi đau mất mát lớn hơn niềm vui được); neo, sẵn có, hồi tưởng là lỗi xử lý thông tin nên thuộc thiên kiến nhận thức.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-046",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Thị trường hiệu quả và tài chính hành vi",
+    "level": 2,
+    "q": "Theo tài chính hành vi, vì sao giá chứng khoán có thể lệch khỏi giá trị cơ bản trong thời gian dài mà không bị loại bỏ ngay?",
+    "o": [
+      "Kinh doanh chênh lệch giá bị giới hạn bởi chi phí, rủi ro và nguồn vốn",
+      "Nhà đầu tư phi lý chiếm tỷ lệ không đáng kể và giao dịch ngẫu nhiên",
+      "Thông tin thị trường hoàn hảo và đến với mọi người như nhau",
+      "Giá chứng khoán luôn phản ánh đúng giá trị kinh tế cơ bản"
+    ],
+    "a": 0,
+    "e": "EMH giả định kinh doanh chênh lệch giá không giới hạn; thực tế nó bị giới hạn nên sai lệch giá do nhà đầu tư phi lý gây ra có thể tồn tại lâu.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-047",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 2,
+    "q": "Dự báo các biến số kinh tế vĩ mô là đầu vào quan trọng nhất cho quyết định nào sau đây?",
+    "o": [
+      "Xác định điểm mua, bán tối ưu trên đồ thị giá cổ phiếu",
+      "Phân bổ tỷ trọng giữa các nhóm tài sản trong danh mục đầu tư",
+      "Tính độ lệch chuẩn mức sinh lời của từng cổ phiếu riêng lẻ",
+      "Chọn mức phí giao dịch phù hợp tại công ty chứng khoán"
+    ],
+    "a": 1,
+    "e": "Dự báo vĩ mô là đầu vào cho việc phân bổ tài sản (tỷ trọng cổ phiếu, trái phiếu, tiền mặt...) trong danh mục.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-048",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 1,
+    "q": "Phân tích kinh tế đối với từng loại tài sản tài chính riêng lẻ được gọi là gì?",
+    "o": [
+      "Phân tích kinh tế vĩ mô",
+      "Phân tích kinh tế quốc tế",
+      "Phân tích kinh tế vi mô",
+      "Phân tích kỹ thuật"
+    ],
+    "a": 2,
+    "e": "Phân tích kỳ vọng của các nhóm tài sản khác nhau là vĩ mô; phân tích đối với từng loại tài sản riêng lẻ là vi mô.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-049",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 1,
+    "q": "Trong khung phân tích vĩ mô 7 bước phục vụ quyết định đầu tư, bước cuối cùng là gì?",
+    "o": [
+      "Thiết lập kỳ vọng và khung thời gian phân tích",
+      "Ghi chép thành văn bản các kết luận kinh tế đã rút ra",
+      "Chọn phương pháp và mô hình phân tích phù hợp",
+      "Theo dõi kết quả thực tế và đối chiếu với kỳ vọng ban đầu"
+    ],
+    "a": 3,
+    "e": "Bước 7 là theo dõi kết quả thực tế, đối chiếu với kỳ vọng để rút bài học cho các dự báo sau; ghi chép kết luận là bước 6.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-050",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 2,
+    "q": "Theo \"bộ ba bất khả thi\", một quốc gia không thể đồng thời đạt được cả ba mục tiêu nào sau đây?",
+    "o": [
+      "Tỷ giá cố định, tự do lưu chuyển vốn và chính sách tiền tệ độc lập",
+      "Tăng trưởng GDP cao, lạm phát thấp và thất nghiệp thấp",
+      "Thặng dư ngân sách, thặng dư thương mại và lãi suất thấp",
+      "Dự trữ ngoại hối lớn, nợ công thấp và tỷ giá thả nổi hoàn toàn"
+    ],
+    "a": 0,
+    "e": "Một quốc gia chỉ chọn được tối đa hai trong ba mục tiêu: tỷ giá cố định đáng tin cậy, đồng tiền tự do chuyển đổi (không hạn chế dòng vốn) và chính sách tiền tệ độc lập.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C20-051",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kinh tế trong đầu tư chứng khoán",
+    "level": 2,
+    "q": "Theo phân tích %ΔP = %ΔGDP + %Δ(E/GDP) + %Δ(P/E), yếu tố chủ yếu giải thích sự tăng trưởng của thị trường chứng khoán trong dài hạn là gì?",
+    "o": [
+      "Sự thay đổi của hệ số P/E",
+      "Tăng trưởng của GDP",
+      "Sự thay đổi của tỷ lệ lợi nhuận trên GDP",
+      "Biến động của tỷ suất cổ tức"
+    ],
+    "a": 1,
+    "e": "Ngắn và trung hạn, giá phụ thuộc cả GDP, tỷ lệ lợi nhuận trên GDP và P/E; về dài hạn, P/E và tỷ lệ lợi nhuận/GDP khó tăng mãi nên tăng trưởng GDP là yếu tố chủ yếu.",
+    "basis": "Kiến thức nền của môn phân tích và đầu tư; Giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  }
+]

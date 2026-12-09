@@ -1,0 +1,162 @@
+[
+  {
+    "id": "C30-003",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá trái phiếu",
+    "level": 3,
+    "q": "Trái phiếu zero coupon mệnh giá 1.000.000 USD, còn 15 năm đến hạn, lợi suất đáo hạn danh nghĩa 6%/năm. Theo quy ước của thị trường Mỹ (ghép lãi nửa năm một lần), giá trái phiếu xấp xỉ là:",
+    "o": [
+      "417.265 USD",
+      "641.862 USD",
+      "174.110 USD",
+      "411.987 USD"
+    ],
+    "a": 3,
+    "e": "Ghép lãi nửa năm: 30 kỳ, lợi suất mỗi kỳ 3%, giá = 1.000.000 / 1,03^30 = 411.987 USD. 417.265 USD là ghép lãi hằng năm (1,06^15); 641.862 USD dùng 15 kỳ với 3%; 174.110 USD dùng 30 kỳ với 6%.",
+    "basis": "Công thức định giá, duration và độ lồi của trái phiếu; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C30-004",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá trái phiếu",
+    "level": 3,
+    "q": "Danh mục trái phiếu có giá thị trường 60 triệu USD, lợi suất yêu cầu 10%/năm và đường cong lợi suất phẳng. Danh mục gồm hai trái phiếu zero coupon: kỳ hạn 3 năm chiếm 40% và kỳ hạn 6 năm chiếm 60% giá trị. Mệnh giá của trái phiếu 3 năm và 6 năm lần lượt là:",
+    "o": [
+      "31,9 triệu USD và 63,8 triệu USD",
+      "18,0 triệu USD và 20,3 triệu USD",
+      "31,2 triệu USD và 57,6 triệu USD",
+      "47,9 triệu USD và 42,5 triệu USD"
+    ],
+    "a": 0,
+    "e": "Giá trị thị trường: 24 triệu (3 năm) và 36 triệu (6 năm). Mệnh giá = giá × (1 + y)^n: 24 × 1,1³ = 31,9 triệu; 36 × 1,1⁶ = 63,8 triệu. 18,0 và 20,3 là chiết khấu thay vì ghép lãi; 31,2 và 57,6 là dùng lãi đơn; 47,9 và 42,5 là đảo tỷ trọng giữa hai trái phiếu.",
+    "basis": "Công thức định giá, duration và độ lồi của trái phiếu; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C30-005",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá trái phiếu",
+    "level": 2,
+    "q": "Ba trái phiếu X, Y, Z giống hệt nhau về mệnh giá, kỳ hạn, coupon và tín nhiệm, chỉ khác điều khoản: X là trái phiếu thường, Y là trái phiếu có thể được tổ chức phát hành mua lại sớm (callable), Z là trái phiếu nhà đầu tư có thể bán lại sớm cho tổ chức phát hành (putable). Quan hệ giá đúng là:",
+    "o": [
+      "Giá Y cao nhất vì được mua lại sớm theo giá định trước",
+      "Giá X, Y, Z bằng nhau vì các điều khoản khác giống hệt nhau",
+      "Giá X cao nhất vì không kèm quyền chọn nào",
+      "Giá Z cao nhất, giá Y thấp nhất"
+    ],
+    "a": 3,
+    "e": "Giá trái phiếu callable = giá trái phiếu thường − giá trị quyền mua lại (quyền thuộc về tổ chức phát hành, bất lợi cho nhà đầu tư). Giá trái phiếu putable = giá trái phiếu thường + giá trị quyền bán lại (quyền thuộc về nhà đầu tư). Do đó Z > X > Y.",
+    "basis": "Công thức định giá, duration và độ lồi của trái phiếu; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C30-006",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá trái phiếu",
+    "level": 2,
+    "q": "Về độ lồi (convexity) của trái phiếu thông thường không kèm quyền chọn, nhận định đúng là:",
+    "o": [
+      "Luôn âm, nên giá giảm nhiều hơn mức tăng khi lợi suất đổi chiều cùng biên độ",
+      "Luôn dương, nên với cùng biên độ thay đổi lợi suất giá tăng nhiều hơn mức giá giảm",
+      "Dương hay âm tùy theo coupon cao hay thấp so với lợi suất yêu cầu",
+      "Bằng 0 với mọi trái phiếu trả coupon, chỉ trái phiếu zero coupon mới có độ lồi"
+    ],
+    "a": 1,
+    "e": "Quan hệ giá – lợi suất của trái phiếu thông thường là đường cong lồi về phía gốc tọa độ nên độ lồi luôn dương: lợi suất giảm làm giá tăng nhiều hơn mức giảm khi lợi suất tăng cùng biên độ. Độ lồi âm có thể xuất hiện ở trái phiếu kèm quyền mua lại của tổ chức phát hành.",
+    "basis": "Công thức định giá, duration và độ lồi của trái phiếu; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C30-007",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá trái phiếu",
+    "level": 3,
+    "q": "Trái phiếu Chính phủ mệnh giá 100.000 đồng, coupon 8%/năm trả hằng năm, còn 3 kỳ trả lãi, lợi suất thị trường 9%/năm (năm 365 ngày). Kỳ trả lãi gần nhất cách ngày định giá 120 ngày. Giá toàn phần = giá tại kỳ trả lãi trước × (1 + 9%)^(120/365); giá sạch = giá toàn phần − lãi tích lũy. Giá sạch của trái phiếu xấp xỉ là:",
+    "o": [
+      "100.270 đồng",
+      "97.469 đồng",
+      "94.839 đồng",
+      "97.640 đồng"
+    ],
+    "a": 3,
+    "e": "Giá tại kỳ trả lãi trước = 8.000 × (1 − 1,09^−3)/0,09 + 100.000/1,09³ = 97.469 đồng. Giá toàn phần = 97.469 × 1,09^(120/365) = 100.270 đồng. Lãi tích lũy = 8.000 × 120/365 = 2.630 đồng. Giá sạch = 100.270 − 2.630 = 97.640 đồng. 100.270 là giá toàn phần; 97.469 là chưa ghép lãi theo ngày; 94.839 là trừ lãi tích lũy khỏi giá chưa ghép lãi.",
+    "basis": "Công thức định giá, duration và độ lồi của trái phiếu; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C30-008",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá trái phiếu",
+    "level": 2,
+    "q": "Ngân hàng phải trả nợ 15 triệu đồng sau 1 năm, 30 triệu đồng sau 2 năm và 45 triệu đồng sau 3 năm. Ngân hàng muốn mua danh mục từ ba loại trái phiếu hiện có (mệnh giá 100.000 đồng): trái phiếu coupon 10% kỳ hạn 1 năm, trái phiếu zero coupon kỳ hạn 2 năm, trái phiếu coupon 6% kỳ hạn 3 năm, sao cho dòng tiền thu về khớp với nghĩa vụ nợ từng năm và tổng chi phí nhỏ nhất. Bài toán cần lập là:",
+    "o": [
+      "Cực đại lợi suất bình quân của danh mục, với ràng buộc tổng giá trị danh mục bằng tổng nghĩa vụ nợ",
+      "Cực tiểu chi phí mua danh mục, với ràng buộc duration của danh mục bằng duration của nghĩa vụ nợ",
+      "Cực đại tổng dòng tiền nhận được trong 3 năm, với ràng buộc tổng chi phí không vượt tổng nghĩa vụ nợ",
+      "Cực tiểu chi phí mua danh mục, với ràng buộc dòng tiền mỗi năm không nhỏ hơn nghĩa vụ năm đó và số lượng mỗi trái phiếu không âm"
+    ],
+    "a": 3,
+    "e": "Đây là chiến lược khớp dòng tiền (cash flow matching): hàm mục tiêu là tổng giá mua nhỏ nhất, ràng buộc là dòng tiền (coupon cộng gốc) thu được mỗi năm phải đủ trả nợ năm đó và số lượng mua không âm; bài toán quy hoạch tuyến tính. Ràng buộc bằng duration là chiến lược miễn nhiễm, không phải khớp dòng tiền.",
+    "basis": "Công thức định giá, duration và độ lồi của trái phiếu; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C30-009",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích và định giá trái phiếu",
+    "level": 3,
+    "q": "Ngân hàng có tổng tài sản 160 tỷ đồng, trong đó vốn tự có 24 tỷ đồng, còn lại là vốn vay (136 tỷ) có thời gian đáo hạn bình quân 6 tháng. Toàn bộ vốn được đầu tư vào danh mục trái phiếu có thời gian đáo hạn bình quân 12 năm; lãi suất thị trường hiện tại 6%. Dùng xấp xỉ ΔP ≈ −duration/(1 + r) × P × Δr cho cả tài sản và vốn vay, mức lãi suất làm vốn tự có về 0 xấp xỉ là:",
+    "o": [
+      "7,33%",
+      "7,28%",
+      "7,43%",
+      "7,37%"
+    ],
+    "a": 3,
+    "e": "Độ nhạy của tài sản = 12 × 160/1,06 = 1.811,3 tỷ; của nợ = 0,5 × 136/1,06 = 64,2 tỷ. Vốn tự có về 0 khi 24 = (1.811,3 − 64,2) × Δr, suy ra Δr = 1,37%, lãi suất ≈ 6% + 1,37% = 7,37%. Bỏ qua phần nợ cho 7,33%; cộng thay vì trừ phần nợ cho 7,28%; coi duration nợ bằng 1 năm cho 7,43%.",
+    "basis": "Công thức định giá, duration và độ lồi của trái phiếu; giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C30-012",
+    "part": "CM",
+    "subject": "PT",
+    "topic": "Phân tích kỹ thuật",
+    "level": 1,
+    "q": "Khi giá chứng khoán vượt lên trên đường viền cổ của mô hình đầu – vai ngược (đảo chiều tại đáy), tín hiệu cho biết xu hướng giá sắp tới là:",
+    "o": [
+      "Xu hướng giảm vẫn tiếp tục, vì mô hình chưa hoàn thành",
+      "Giá đi ngang trong biên độ hẹp, không có xu hướng rõ",
+      "Xu hướng giảm đã kết thúc và giá có khả năng đảo chiều tăng",
+      "Giá giảm mạnh hơn, vì vượt đường viền cổ là tín hiệu bán"
+    ],
+    "a": 2,
+    "e": "Đầu – vai ngược là mô hình đảo chiều tại đáy: khi giá vượt đường viền cổ, mô hình được xác nhận, xu hướng giảm kết thúc và giá được dự báo chuyển sang xu hướng tăng.",
+    "basis": "Mô hình giá đảo chiều (đầu – vai ngược); giáo trình SRTC (khung chương trình)",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  }
+]
