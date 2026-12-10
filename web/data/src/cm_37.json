@@ -1,0 +1,142 @@
+[
+ {
+  "id": "C37-001",
+  "part": "CM",
+  "subject": "CB",
+  "topic": "Cổ phiếu và cổ tức",
+  "level": 3,
+  "q": "Công ty M đã phát hành 5.000.000 cổ phiếu, trong đó 250.000 là cổ phiếu quỹ; không có cổ phiếu ưu đãi. Lợi nhuận sau thuế năm là 9,12 tỷ đồng và Hội đồng quản trị quyết định chi 40% lợi nhuận này trả cổ tức bằng tiền. Cổ tức mỗi cổ phiếu được nhận là:",
+  "o": [
+   "729,6 đồng",
+   "1.824 đồng",
+   "768 đồng",
+   "694,9 đồng"
+  ],
+  "a": 2,
+  "e": "Tổng cổ tức = 40% × 9,12 tỷ = 3,648 tỷ đồng. Cổ phiếu quỹ không được nhận cổ tức nên số cổ phiếu hưởng cổ tức = 5.000.000 − 250.000 = 4.750.000. Cổ tức/cổ phiếu = 3,648 tỷ / 4,75 triệu = 768 đồng.",
+  "basis": "Cổ phiếu đang lưu hành = đã phát hành − cổ phiếu quỹ; cổ phiếu quỹ không nhận cổ tức",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C37-002",
+  "part": "CM",
+  "subject": "CB",
+  "topic": "Quản lý, giám sát thị trường chứng khoán",
+  "level": 2,
+  "q": "Một nhóm người liên quan phát tán trên mạng xã hội các tin tiêu cực không có thật về cổ phiếu K để nhà đầu tư hoảng loạn bán tháo, giá giảm mạnh; sau đó nhóm này âm thầm mua gom ở mức giá thấp. Thủ đoạn này thường được gọi là:",
+  "o": [
+   "Poop and scoop",
+   "Pump and dump",
+   "Giao dịch lô lẻ",
+   "Giao dịch thỏa thuận"
+  ],
+  "a": 0,
+  "e": "Poop and scoop: phát tán tin xấu sai sự thật để kéo giá xuống rồi mua vào giá thấp. Pump and dump thì ngược lại: thổi giá lên bằng tin tốt sai sự thật rồi bán ra giá cao.",
+  "basis": "Các thủ đoạn thao túng thị trường dựa trên thông tin sai lệch",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C37-003",
+  "part": "CM",
+  "subject": "CB",
+  "topic": "Quản lý, giám sát thị trường chứng khoán",
+  "level": 2,
+  "q": "Một nhà đầu tư liên tục đặt các lệnh mua khối lượng rất lớn ở mức giá cao hơn giá thị trường để tạo cảm giác cầu mạnh, rồi hủy ngay trước khi lệnh được khớp, trong khi cùng lúc bán ra lượng cổ phiếu đang nắm giữ. Hành vi này nhằm mục đích chủ yếu nào sau đây?",
+  "o": [
+   "Tạo cung cầu giả tạo để đánh lừa nhà đầu tư khác về xu hướng giá",
+   "Giảm chi phí giao dịch khi đặt nhiều lệnh trong cùng một phiên",
+   "Thực hiện chiến lược phòng ngừa rủi ro giá cho danh mục đang nắm giữ",
+   "Thử độ sâu của sổ lệnh để chọn mức giá mua tốt nhất cho khách hàng"
+  ],
+  "a": 0,
+  "e": "Đặt lệnh lớn không có ý định thực hiện rồi hủy (spoofing) làm sổ lệnh phản ánh cầu giả, dụ nhà đầu tư khác đẩy giá lên để người đặt lệnh bán ra có lợi. Đây là dấu hiệu thao túng thị trường.",
+  "basis": "Dấu hiệu thao túng: lệnh không nhằm thực hiện, tạo cung cầu giả",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C37-004",
+  "part": "CM",
+  "subject": "CB",
+  "topic": "Quỹ đầu tư",
+  "level": 3,
+  "q": "Quỹ A có lợi suất 13%/năm, lãi suất phi rủi ro 3%, độ lệch chuẩn của lợi suất 8%, độ lệch chuẩn của riêng các kỳ lợi suất âm (rủi ro giảm giá) là 5%. Tỷ lệ Sortino của quỹ A là:",
+  "o": [
+   "1,25",
+   "2,6",
+   "0,63",
+   "2,0"
+  ],
+  "a": 3,
+  "e": "Sortino = (Lợi suất − Lãi suất phi rủi ro) / Độ lệch chuẩn của biến động tiêu cực = (13% − 3%) / 5% = 2,0. Tỷ lệ 1,25 là Sharpe (chia cho độ lệch chuẩn tổng 8%).",
+  "basis": "Tỷ lệ Sortino chỉ phạt biến động giảm giá, khác Sharpe dùng toàn bộ độ lệch chuẩn",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C37-005",
+  "part": "CM",
+  "subject": "CB",
+  "topic": "Quản lý, giám sát thị trường chứng khoán",
+  "level": 2,
+  "q": "Theo các mục tiêu quản lý, giám sát thị trường chứng khoán của IOSCO, nội dung nào sau đây KHÔNG phải là mục tiêu?",
+  "o": [
+   "Bảo đảm thị trường vận hành công bằng, hiệu quả và minh bạch",
+   "Hạn chế rủi ro hệ thống làm lan truyền khủng hoảng",
+   "Bảo đảm nhà đầu tư luôn có lợi nhuận khi đầu tư dài hạn",
+   "Bảo vệ nhà đầu tư trước gian lận và hành vi thao túng"
+  ],
+  "a": 2,
+  "e": "Cơ quan quản lý bảo vệ nhà đầu tư khỏi gian lận, thao túng, thông tin sai lệch; không thể và không có mục tiêu bảo đảm lợi nhuận, vì rủi ro đầu tư do nhà đầu tư tự chịu.",
+  "basis": "Ba mục tiêu của IOSCO về quản lý, giám sát thị trường chứng khoán",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C37-006",
+  "part": "CM",
+  "subject": "CB",
+  "topic": "Quản lý, giám sát thị trường chứng khoán",
+  "level": 2,
+  "q": "Trong mô hình giám sát thị trường chứng khoán ba cấp (Ủy ban Chứng khoán Nhà nước, Sở giao dịch chứng khoán, công ty chứng khoán), cấp nào trực tiếp theo dõi từng lệnh và từng tài khoản của khách hàng của mình đầu tiên, trước khi giao dịch bị phát hiện ở các cấp trên?",
+  "o": [
+   "Ủy ban Chứng khoán Nhà nước",
+   "Công ty chứng khoán",
+   "Sở giao dịch chứng khoán",
+   "Bộ Tài chính"
+  ],
+  "a": 1,
+  "e": "Công ty chứng khoán là cấp gần khách hàng nhất, tiếp nhận và chuyển lệnh nên có trách nhiệm giám sát nội bộ giao dịch của khách hàng; Sở giao dịch giám sát toàn thị trường, Ủy ban Chứng khoán giám sát ở cấp quản lý nhà nước.",
+  "basis": "Mô hình giám sát thị trường chứng khoán nhiều cấp",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C37-007",
+  "part": "CM",
+  "subject": "CB",
+  "topic": "Quỹ đầu tư",
+  "level": 2,
+  "q": "Một quỹ mở có NAV trên mỗi chứng chỉ quỹ là 12.000 đồng. Một nhà đầu tư mới nộp tiền mua thêm 1 tỷ đồng chứng chỉ quỹ theo đúng giá NAV tại ngày giao dịch (bỏ qua mọi loại phí). Ngay sau giao dịch, điều gì xảy ra?",
+  "o": [
+   "NAV trên mỗi chứng chỉ quỹ giảm vì số chứng chỉ quỹ tăng lên",
+   "NAV trên mỗi chứng chỉ quỹ vẫn là 12.000 đồng, tổng NAV và số chứng chỉ quỹ cùng tăng",
+   "NAV trên mỗi chứng chỉ quỹ tăng vì quỹ có thêm tiền mặt",
+   "Tổng NAV của quỹ không đổi vì tiền nộp vào chưa được đầu tư"
+  ],
+  "a": 1,
+  "e": "Quỹ phát hành thêm chứng chỉ ở đúng giá NAV: tài sản ròng tăng thêm 1 tỷ và số chứng chỉ quỹ tăng thêm 1 tỷ/12.000 ≈ 83.333 đơn vị, nên NAV/CCQ không đổi (12.000 đồng).",
+  "basis": "Phát hành/mua lại chứng chỉ quỹ mở theo NAV không làm thay đổi NAV trên mỗi chứng chỉ quỹ",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ }
+]

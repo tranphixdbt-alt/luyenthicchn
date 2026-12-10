@@ -1,6 +1,6 @@
 # BT-INVEST – Luyện thi chứng chỉ hành nghề chứng khoán (CCHN) Việt Nam
 
-> Trang luyện thi miễn phí, không cần tài khoản, cho kỳ thi sát hạch chứng chỉ hành nghề chứng khoán của Ủy ban Chứng khoán Nhà nước (môi giới, phân tích tài chính, quản lý quỹ) và các môn chứng chỉ chuyên môn của SRTC. 1400 câu hỏi trắc nghiệm 8 môn, mỗi câu có đáp án, giải thích và căn cứ pháp lý theo văn bản hiện hành (cập nhật 12/2026).
+> Trang luyện thi miễn phí, không cần tài khoản, cho kỳ thi sát hạch chứng chỉ hành nghề chứng khoán của Ủy ban Chứng khoán Nhà nước (môi giới, phân tích tài chính, quản lý quỹ) và các môn chứng chỉ chuyên môn của SRTC. 1459 câu hỏi trắc nghiệm 8 môn, mỗi câu có đáp án, giải thích và căn cứ pháp lý theo văn bản hiện hành (cập nhật 12/2026).
 
 Tính năng: thi thử tính giờ theo cấu trúc từng chứng chỉ (phần Pháp luật và phần Chuyên môn, đạt từ 60% mỗi phần), thi thử từng môn chuyên môn, ôn theo chủ đề, ôn lặp lại câu sai, thẻ ghi nhớ số liệu, máy tính công thức, thư viện văn bản luật. Không phải trang chính thức của UBCKNN.
 

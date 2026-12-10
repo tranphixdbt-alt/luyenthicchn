@@ -1,0 +1,362 @@
+[
+  {
+    "id": "C38-001",
+    "part": "CM",
+    "subject": "PS",
+    "topic": "Lãi lỗ hợp đồng tương lai",
+    "level": 3,
+    "q": "Nhà đầu tư mua 10 hợp đồng tương lai kỳ hạn gần ở 1.500 điểm và bán 6 hợp đồng kỳ hạn xa ở 1.540 điểm (hệ số nhân 100.000 đồng/điểm). Sau đó đóng cả hai vị thế ở 1.520 điểm (kỳ hạn gần) và 1.570 điểm (kỳ hạn xa). Tổng kết quả là:",
+    "o": [
+      "Lãi 2 triệu đồng",
+      "Lãi 38 triệu đồng",
+      "Lỗ 2 triệu đồng",
+      "Lãi 20 triệu đồng"
+    ],
+    "a": 0,
+    "e": "Vị thế mua: 10 x (1.520 - 1.500) x 100.000 = +20.000.000. Vị thế bán: 6 x (1.540 - 1.570) x 100.000 = -18.000.000. Tổng = +2.000.000 đồng.",
+    "basis": "Giáo trình SRTC, phần chứng khoán phái sinh",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C38-002",
+    "part": "CM",
+    "subject": "PS",
+    "topic": "Đòn bẩy hợp đồng tương lai",
+    "level": 3,
+    "q": "Nhà đầu tư mua hợp đồng tương lai chỉ số với ký quỹ ban đầu bằng 8% giá trị hợp đồng. Nếu chỉ số hợp đồng giảm 2%, lãi/lỗ so với khoản ký quỹ ban đầu là:",
+    "o": [
+      "Lỗ 2%",
+      "Lỗ 16%",
+      "Lỗ 25%",
+      "Lỗ 4%"
+    ],
+    "a": 2,
+    "e": "Lỗ 2% giá trị hợp đồng so với ký quỹ 8% giá trị hợp đồng: 2% / 8% = 25%. Đòn bẩy khuếch đại cả lãi lẫn lỗ.",
+    "basis": "Giáo trình SRTC, phần chứng khoán phái sinh",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C38-003",
+    "part": "CM",
+    "subject": "PS",
+    "topic": "Định giá quyền chọn mô hình nhị thức",
+    "level": 3,
+    "q": "Cổ phiếu giá 50.000 đồng, sau 3 tháng có thể lên 55.000 hoặc xuống 46.000 đồng. Lãi suất phi rủi ro tích gộp liên tục 6%/năm. Theo mô hình nhị thức một giai đoạn (trung lập rủi ro), giá quyền chọn mua kiểu châu Âu, giá thực hiện 50.000 đồng, đáo hạn sau 3 tháng, xấp xỉ:",
+    "o": [
+      "2.642 đồng",
+      "2.463 đồng",
+      "2.603 đồng",
+      "5.000 đồng"
+    ],
+    "a": 2,
+    "e": "p = (50.000 x e^(0,06 x 0,25) - 46.000) / (55.000 - 46.000) = 0,5284. Giá trị khi lên = 5.000, khi xuống = 0. Giá = e^(-0,015) x 0,5284 x 5.000 = 2.603 đồng. Bỏ chiết khấu sẽ ra 2.642; dùng p = 0,5 ra 2.463.",
+    "basis": "Giáo trình SRTC, phần chứng khoán phái sinh",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C38-004",
+    "part": "CM",
+    "subject": "PS",
+    "topic": "Định giá quyền chọn mô hình nhị thức",
+    "level": 3,
+    "q": "Cổ phiếu giá 50.000 đồng, sau 3 tháng có thể lên 55.000 hoặc xuống 46.000 đồng. Để phòng ngừa một quyền chọn mua bán ra (giá thực hiện 50.000 đồng) bằng cổ phiếu cơ sở theo mô hình nhị thức một giai đoạn, số cổ phiếu cần nắm giữ cho mỗi quyền chọn là:",
+    "o": [
+      "0,528",
+      "0,556",
+      "0,500",
+      "1,800"
+    ],
+    "a": 1,
+    "e": "Delta = (fu - fd) / (Su - Sd) = (5.000 - 0) / (55.000 - 46.000) = 0,556 cổ phiếu mỗi quyền chọn. 0,528 là xác suất trung lập rủi ro p, không phải tỷ lệ phòng ngừa; 1,8 là nghịch đảo.",
+    "basis": "Giáo trình SRTC, phần chứng khoán phái sinh",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C38-005",
+    "part": "CM",
+    "subject": "PS",
+    "topic": "Hợp đồng kỳ hạn lãi suất (FRA)",
+    "level": 3,
+    "q": "Nhà đầu tư mua FRA kỳ hạn 90 ngày, lãi suất cố định 6%/năm, giá trị danh nghĩa 20 tỷ đồng. Lãi suất tham chiếu khi thanh toán là 6,8%/năm. Quy ước 360 ngày/năm; khoản chênh lệch được chiết khấu về đầu kỳ theo lãi suất tham chiếu. Số tiền nhà đầu tư nhận được xấp xỉ:",
+    "o": [
+      "40.000.000 đồng",
+      "39.408.867 đồng",
+      "39.331.367 đồng",
+      "160.000.000 đồng"
+    ],
+    "a": 2,
+    "e": "Chênh lệch cuối kỳ = (6,8% - 6%) x 20 tỷ x 90/360 = 40.000.000. Chiết khấu: 40.000.000 / (1 + 6,8% x 90/360) = 39.331.367 đồng. 40.000.000 là chưa chiết khấu; 39.408.867 chiết khấu nhầm theo lãi suất cố định.",
+    "basis": "Giáo trình SRTC, phần chứng khoán phái sinh",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C38-006",
+    "part": "CM",
+    "subject": "PS",
+    "topic": "Rủi ro cơ sở",
+    "level": 3,
+    "q": "Nhà đầu tư mua trái phiếu chính phủ mệnh giá 100 triệu đồng ở giá 96,5 và bán 1 hợp đồng tương lai (quy mô 100 triệu đồng) ở giá 96,0. Khi đóng cả hai vị thế, giá trái phiếu giao ngay là 97,2 và giá hợp đồng tương lai là 96,5. Kết quả chung là:",
+    "o": [
+      "Lãi 700.000 đồng",
+      "Lỗ 200.000 đồng",
+      "Lãi 1.200.000 đồng",
+      "Lãi 200.000 đồng"
+    ],
+    "a": 3,
+    "e": "Trái phiếu: (97,2 - 96,5)% x 100 triệu = +700.000. Hợp đồng tương lai bán: (96,0 - 96,5)% x 100 triệu = -500.000. Tổng +200.000 đồng. Phòng ngừa không bù trừ hoàn toàn vì chênh lệch giá giao ngay - tương lai (cơ sở) đã thay đổi.",
+    "basis": "Giáo trình SRTC, phần chứng khoán phái sinh",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C38-007",
+    "part": "CM",
+    "subject": "PS",
+    "topic": "Cận dưới giá quyền chọn mua",
+    "level": 3,
+    "q": "Cổ phiếu giá 45 USD, sẽ trả cổ tức 1 USD sau 3 tháng. Quyền chọn mua kiểu châu Âu giá thực hiện 42 USD, đáo hạn sau 6 tháng, lãi suất phi rủi ro tích gộp liên tục 6%/năm. Cận dưới lý thuyết của giá quyền chọn mua này xấp xỉ:",
+    "o": [
+      "2,00 USD",
+      "3,26 USD",
+      "4,24 USD",
+      "3,00 USD"
+    ],
+    "a": 1,
+    "e": "c >= S - D x e^(-r t) - K x e^(-rT) = 45 - 1 x e^(-0,06 x 0,25) - 42 x e^(-0,06 x 0,5) = 45 - 0,985 - 40,759 = 3,26 USD. Bỏ chiết khấu sẽ ra 2,00; bỏ qua cổ tức sẽ ra 4,24.",
+    "basis": "Giáo trình SRTC, phần chứng khoán phái sinh",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C38-008",
+    "part": "CM",
+    "subject": "PS",
+    "topic": "Chỉ số Greeks của quyền chọn",
+    "level": 2,
+    "q": "Quyền chọn mua và quyền chọn bán kiểu châu Âu cùng tài sản cơ sở (không trả cổ tức), cùng giá thực hiện và cùng ngày đáo hạn. Nếu delta của quyền chọn mua là 0,64 thì delta của quyền chọn bán là:",
+    "o": [
+      "-0,36",
+      "0,36",
+      "-0,64",
+      "-1,64"
+    ],
+    "a": 0,
+    "e": "Delta quyền chọn bán = delta quyền chọn mua - 1 = 0,64 - 1 = -0,36 (nằm trong khoảng từ -1 đến 0).",
+    "basis": "Giáo trình SRTC, phần chứng khoán phái sinh",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C38-009",
+    "part": "CM",
+    "subject": "PS",
+    "topic": "Các yếu tố ảnh hưởng giá quyền chọn",
+    "level": 2,
+    "q": "Với các yếu tố khác không đổi, việc tài sản cơ sở dự kiến chia cổ tức tiền mặt trong thời hạn của quyền chọn có xu hướng làm:",
+    "o": [
+      "Giảm giá quyền chọn mua và tăng giá quyền chọn bán",
+      "Tăng giá quyền chọn mua và giảm giá quyền chọn bán",
+      "Giảm giá cả quyền chọn mua lẫn quyền chọn bán",
+      "Không ảnh hưởng đến giá của cả hai loại"
+    ],
+    "a": 0,
+    "e": "Cổ tức làm giá cổ phiếu hạ khi chốt quyền, bất lợi cho người nắm quyền chọn mua, có lợi cho người nắm quyền chọn bán nên giá quyền chọn mua giảm, giá quyền chọn bán tăng.",
+    "basis": "Giáo trình SRTC, phần chứng khoán phái sinh",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C38-010",
+    "part": "CM",
+    "subject": "PS",
+    "topic": "Mô hình Black-Scholes",
+    "level": 2,
+    "q": "Giả định nào sau đây KHÔNG thuộc mô hình Black-Scholes chuẩn?",
+    "o": [
+      "Độ biến động của tài sản cơ sở là hằng số trong suốt thời hạn quyền chọn",
+      "Không có thuế và chi phí giao dịch, có thể vay và cho vay ở lãi suất phi rủi ro",
+      "Giá tài sản cơ sở có thể nhảy gián đoạn lớn và độ biến động thay đổi ngẫu nhiên theo ngày",
+      "Không có cơ hội kinh doanh chênh lệch giá không rủi ro"
+    ],
+    "a": 2,
+    "e": "Black-Scholes giả định giá tài sản cơ sở diễn biến liên tục theo phân phối lôgarit chuẩn với độ biến động không đổi; giả định về nhảy giá và biến động ngẫu nhiên thuộc các mô hình mở rộng, không thuộc mô hình chuẩn.",
+    "basis": "Giáo trình SRTC, phần chứng khoán phái sinh",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C38-011",
+    "part": "CM",
+    "subject": "PS",
+    "topic": "Ký quỹ và gọi ký quỹ bổ sung",
+    "level": 2,
+    "q": "Trên thị trường hợp đồng tương lai, khi số dư tài khoản ký quỹ giảm xuống dưới mức ký quỹ duy trì, nhà đầu tư nhận lệnh gọi ký quỹ bổ sung. Theo thông lệ, số tiền phải nộp là khoản đưa số dư về:",
+    "o": [
+      "Đúng mức ký quỹ duy trì",
+      "Mức ký quỹ ban đầu",
+      "Mức bằng phần lỗ phát sinh trong ngày",
+      "Mức gấp đôi ký quỹ duy trì"
+    ],
+    "a": 1,
+    "e": "Khi số dư thấp hơn mức duy trì, nhà đầu tư phải nộp đủ để số dư trở lại mức ký quỹ ban đầu, không chỉ bù tới mức duy trì.",
+    "basis": "Giáo trình SRTC, phần chứng khoán phái sinh",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C38-012",
+    "part": "CM",
+    "subject": "PS",
+    "topic": "Lãi lỗ quyền chọn",
+    "level": 3,
+    "q": "Nhà đầu tư bán 5 hợp đồng quyền chọn mua, giá thực hiện 60.000 đồng, thu phí 3.500 đồng/cổ phiếu, mỗi hợp đồng 100 cổ phiếu. Khi đáo hạn giá cổ phiếu là 66.000 đồng và quyền chọn bị thực hiện. Kết quả của bên bán là:",
+    "o": [
+      "Lãi 1.750.000 đồng",
+      "Lỗ 1.250.000 đồng",
+      "Lỗ 3.000.000 đồng",
+      "Lỗ 1.750.000 đồng"
+    ],
+    "a": 1,
+    "e": "Bên bán phải bán cổ phiếu giá 60.000 trong khi giá thị trường 66.000: lỗ 6.000 x 500 = 3.000.000. Được thu phí 3.500 x 500 = 1.750.000. Kết quả ròng = -1.250.000 đồng.",
+    "basis": "Giáo trình SRTC, phần chứng khoán phái sinh",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C38-013",
+    "part": "CM",
+    "subject": "PS",
+    "topic": "Lãi lỗ quyền chọn",
+    "level": 3,
+    "q": "Nhà đầu tư bán 1 hợp đồng quyền chọn bán (100 cổ phiếu), giá thực hiện 50.000 đồng, thu phí 4.000 đồng/cổ phiếu. Khoản lỗ tối đa của bên bán là:",
+    "o": [
+      "400.000 đồng",
+      "5.000.000 đồng",
+      "4.600.000 đồng",
+      "Không giới hạn"
+    ],
+    "a": 2,
+    "e": "Lỗ lớn nhất khi giá cổ phiếu về 0: phải mua ở 50.000 nhưng cổ phiếu vô giá trị, lỗ 50.000 - 4.000 = 46.000 đồng/cổ phiếu, tức 4.600.000 đồng/hợp đồng. Khác với bên bán quyền chọn mua, khoản lỗ này có giới hạn.",
+    "basis": "Giáo trình SRTC, phần chứng khoán phái sinh",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C38-014",
+    "part": "CM",
+    "subject": "PS",
+    "topic": "Bù trừ, thanh toán và ký quỹ phái sinh",
+    "level": 2,
+    "q": "Chức năng nào sau đây KHÔNG thuộc về trung tâm bù trừ trên thị trường hợp đồng tương lai?",
+    "o": [
+      "Trở thành bên bán đối với mọi bên mua và bên mua đối với mọi bên bán",
+      "Thanh toán lãi lỗ hằng ngày trên tài khoản của thành viên bù trừ",
+      "Thu và quản lý các khoản ký quỹ",
+      "Khớp lệnh mua và lệnh bán để hình thành giá hợp đồng"
+    ],
+    "a": 3,
+    "e": "Khớp lệnh và hình thành giá do hệ thống giao dịch của Sở giao dịch thực hiện. Trung tâm bù trừ làm đối tác trung tâm, thanh toán lãi lỗ hằng ngày và quản lý ký quỹ.",
+    "basis": "Giáo trình SRTC, phần chứng khoán phái sinh",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C38-015",
+    "part": "CM",
+    "subject": "PS",
+    "topic": "Phòng ngừa rủi ro bằng hợp đồng tương lai",
+    "level": 2,
+    "q": "Nhà đầu tư đang nắm giữ cổ phiếu và bán hợp đồng tương lai trên cổ phiếu đó cùng quy mô. Hệ quả của vị thế này là:",
+    "o": [
+      "Cố định giá trị vị thế, không hưởng lợi khi giá cổ phiếu tăng",
+      "Hưởng toàn bộ lợi nhuận khi giá tăng và chỉ lỗ khi giá giảm mạnh",
+      "Tăng gấp đôi mức lãi lỗ so với chỉ giữ cổ phiếu",
+      "Chỉ có hiệu lực nếu nhà đầu tư giữ đến ngày đáo hạn và giao nhận thực tế"
+    ],
+    "a": 0,
+    "e": "Lãi hoặc lỗ ở cổ phiếu được bù bởi vị thế bán hợp đồng tương lai nên giá trị gần như cố định; phòng ngừa bằng hợp đồng tương lai khác với mua quyền chọn bán ở chỗ mất luôn cơ hội hưởng lợi khi giá tăng.",
+    "basis": "Giáo trình SRTC, phần chứng khoán phái sinh",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C38-016",
+    "part": "CM",
+    "subject": "PS",
+    "topic": "Quản lý rủi ro phái sinh tại tổ chức",
+    "level": 2,
+    "q": "Trong hệ thống hạn mức vị thế phái sinh của một tổ chức, khi vị thế vượt \"hạn mức cứng\" thì:",
+    "o": [
+      "Chỉ cần báo cáo và phân tích thêm rồi tiếp tục giữ vị thế",
+      "Phải giảm hoặc đóng vị thế để đưa về trong hạn mức",
+      "Hạn mức được tự động nâng lên cho kỳ tiếp theo",
+      "Trung tâm bù trừ tự động hạ tỷ lệ ký quỹ"
+    ],
+    "a": 1,
+    "e": "Hạn mức mềm khi bị vượt chỉ kích hoạt việc phân tích, đánh giá; hạn mức cứng khi bị vượt đòi hỏi tất toán hoặc giảm vị thế để tuân thủ.",
+    "basis": "Giáo trình SRTC, phần chứng khoán phái sinh",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C38-017",
+    "part": "CM",
+    "subject": "PS",
+    "topic": "Quản lý rủi ro phái sinh tại tổ chức",
+    "level": 2,
+    "q": "Để hạn chế rủi ro hoạt động trong kinh doanh phái sinh, thù lao của bộ phận kiểm soát (middle office) và hậu cần (back office) nên:",
+    "o": [
+      "Tính theo tỷ lệ lợi nhuận của bộ phận giao dịch",
+      "Không phụ thuộc vào lợi nhuận do bộ phận giao dịch tạo ra",
+      "Do trưởng bộ phận giao dịch quyết định hằng năm",
+      "Tăng theo khối lượng hợp đồng bộ phận giao dịch thực hiện"
+    ],
+    "a": 1,
+    "e": "Bộ phận kiểm soát và hậu cần phải độc lập; nếu thù lao gắn với lợi nhuận của bộ phận giao dịch sẽ phát sinh xung đột lợi ích.",
+    "basis": "Giáo trình SRTC, phần chứng khoán phái sinh",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "C38-018",
+    "part": "CM",
+    "subject": "PS",
+    "topic": "Rủi ro trong giao dịch phái sinh",
+    "level": 2,
+    "q": "Biện pháp nào KHÔNG phải là cách thông dụng để quản lý rủi ro tín dụng đối tác khi dùng phái sinh OTC?",
+    "o": [
+      "Ký hợp đồng bù trừ khung giữa hai bên",
+      "Yêu cầu tài sản thế chấp từ đối tác",
+      "Đặt hạn mức tín dụng cho từng đối tác",
+      "Tăng khối lượng hợp đồng để tận dụng đòn bẩy cao hơn"
+    ],
+    "a": 3,
+    "e": "Hợp đồng bù trừ khung, tài sản thế chấp, bảo đảm của bên thứ ba và hạn mức tín dụng là các công cụ giảm rủi ro đối tác; tăng đòn bẩy làm rủi ro lớn hơn.",
+    "basis": "Giáo trình SRTC, phần chứng khoán phái sinh",
+    "quote": "",
+    "src": "Giáo trình SRTC (khung chương trình)",
+    "as_of": "2026-12"
+  }
+]

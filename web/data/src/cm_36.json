@@ -1,0 +1,182 @@
+[
+ {
+  "id": "C36-001",
+  "part": "CM",
+  "subject": "CB",
+  "topic": "Thị trường sơ cấp",
+  "level": 3,
+  "q": "Đợt đấu thầu trái phiếu Chính phủ khối lượng 300 tỷ đồng, trong đó 20% dành cho đấu thầu không cạnh tranh, áp dụng lãi suất thống nhất (mọi thành viên trúng thầu cùng hưởng một mức lãi suất). Các phiếu đặt thầu cạnh tranh (khối lượng, lãi suất): P 50 tỷ - 7,2%; Q 70 tỷ - 7,3%; R 60 tỷ - 7,4%; S 80 tỷ - 7,5%; T 40 tỷ - 7,8%. Lãi suất trúng thầu là:",
+  "o": [
+   "7,4%",
+   "7,8%",
+   "7,5%",
+   "7,3%"
+  ],
+  "a": 2,
+  "e": "Phần cạnh tranh = 300 x 80% = 240 tỷ. Xếp lãi suất từ thấp lên cao, cộng dồn khối lượng: 50 (7,2%), 120 (7,3%), 180 (7,4%), 260 (7,5%). Đến mức 7,5% cộng dồn vượt 240 nên đây là mức lãi suất cao nhất cần dùng để bán hết; mọi bên trúng thầu hưởng 7,5%.",
+  "basis": "Đấu thầu trái phiếu theo lãi suất thống nhất",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C36-002",
+  "part": "CM",
+  "subject": "CB",
+  "topic": "Thị trường thứ cấp",
+  "level": 2,
+  "q": "Một sở giao dịch chứng khoán vốn do các công ty thành viên cùng sở hữu và điều hành như một tổ chức phi lợi nhuận, nay chuyển thành công ty cổ phần có thể phân phối lợi nhuận cho cổ đông. Quá trình này được gọi là gì?",
+  "o": [
+   "Hợp nhất sở giao dịch (consolidation)",
+   "Phi tập trung hóa giao dịch (decentralization)",
+   "Quốc hữu hóa sở giao dịch (nationalization)",
+   "Cổ phần hóa sở hữu thành viên (demutualization)"
+  ],
+  "a": 3,
+  "e": "Demutualization là quá trình sở giao dịch chuyển từ mô hình sở hữu chung của các thành viên (phi lợi nhuận) sang mô hình công ty cổ phần vì lợi nhuận, tách quyền sở hữu khỏi quyền giao dịch.",
+  "basis": "Xu hướng phát triển của sở giao dịch chứng khoán",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C36-003",
+  "part": "CM",
+  "subject": "CB",
+  "topic": "Thị trường sơ cấp",
+  "level": 2,
+  "q": "Một nhóm cổ đông sáng lập bán 3 triệu cổ phiếu đang sở hữu cho công chúng trong đợt IPO, công ty không phát hành thêm cổ phiếu mới. Về phía công ty phát hành, đợt chào bán này có đặc điểm nào sau đây?",
+  "o": [
+   "Công ty nhận được toàn bộ số tiền thu về từ đợt bán",
+   "Công ty không nhận được khoản vốn mới nào từ đợt bán",
+   "Vốn điều lệ của công ty tăng thêm tương ứng 3 triệu cổ phiếu",
+   "Công ty phải trả lại tiền cho nhà đầu tư nếu giá thị trường giảm"
+  ],
+  "a": 1,
+  "e": "Đây là chào bán cổ phần hiện hữu (IPO thứ cấp, secondary offering): tiền thu về thuộc cổ đông bán, số cổ phiếu lưu hành và vốn điều lệ không đổi nên công ty không huy động được vốn mới. Muốn tăng vốn, công ty phải phát hành mới (primary offering).",
+  "basis": "Phân biệt phát hành sơ cấp và thứ cấp khi IPO",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C36-004",
+  "part": "CM",
+  "subject": "CB",
+  "topic": "Thị trường sơ cấp",
+  "level": 2,
+  "q": "Công ty đại chúng chào bán thêm cổ phiếu cho cổ đông hiện hữu theo quyền mua nhưng lo cổ đông không mua hết. Tổ chức bảo lãnh cam kết mua toàn bộ phần cổ phiếu cổ đông không đăng ký mua. Đây là phương thức bảo lãnh nào?",
+  "o": [
+   "Bảo lãnh dự phòng (stand-by)",
+   "Bảo lãnh cố gắng cao nhất (best efforts)",
+   "Bảo lãnh tối thiểu - tối đa",
+   "Bảo lãnh tất cả hoặc không (all-or-none)"
+  ],
+  "a": 0,
+  "e": "Bảo lãnh dự phòng thường dùng khi chào bán cho cổ đông hiện hữu: tổ chức bảo lãnh cam kết mua phần còn lại chưa được cổ đông mua. Best efforts không cam kết mua; hai loại còn lại gắn với ngưỡng bán tối thiểu hoặc hủy cả đợt.",
+  "basis": "Các phương thức bảo lãnh phát hành",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C36-005",
+  "part": "CM",
+  "subject": "CB",
+  "topic": "Thị trường sơ cấp",
+  "level": 2,
+  "q": "Hai mô hình quản lý nhà nước đối với thị trường chứng khoán sơ cấp là quản lý theo chất lượng (merit regulation) và quản lý theo công bố thông tin đầy đủ (full disclosure). Điểm khác biệt cốt lõi giữa hai mô hình là gì?",
+  "o": [
+   "Mô hình công bố đầy đủ do tổ chức tự điều hành, mô hình chất lượng do doanh nghiệp quản lý",
+   "Mô hình chất lượng chỉ áp dụng cho trái phiếu, mô hình công bố đầy đủ chỉ áp dụng cho cổ phiếu",
+   "Mô hình chất lượng cho cơ quan quản lý xét chất lượng chứng khoán, mô hình công bố đầy đủ chỉ yêu cầu thông tin trung thực",
+   "Mô hình công bố đầy đủ cho phép cơ quan quản lý ấn định giá phát hành, mô hình chất lượng thì không"
+  ],
+  "a": 2,
+  "e": "Theo quản lý chất lượng, cơ quan quản lý thẩm định chất lượng, triển vọng của chứng khoán trước khi cho phát hành. Theo công bố đầy đủ, cơ quan quản lý không đánh giá chất lượng mà chỉ bảo đảm thông tin được công bố đầy đủ, chính xác để nhà đầu tư tự quyết định.",
+  "basis": "Chế độ quản lý nhà nước trên thị trường sơ cấp",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C36-006",
+  "part": "CM",
+  "subject": "CB",
+  "topic": "Công cụ tài chính",
+  "level": 3,
+  "q": "Công ty có 5 triệu cổ phiếu đang lưu hành, mệnh giá 10.000 đồng, giá thị trường 120.000 đồng/cổ phiếu. Công ty tách cổ phiếu, mỗi cổ phiếu cũ đổi lấy 4 cổ phiếu mới. Giả sử vốn hóa không đổi, sau khi tách số cổ phiếu và giá lý thuyết của mỗi cổ phiếu là:",
+  "o": [
+   "20 triệu cổ phiếu; 30.000 đồng",
+   "20 triệu cổ phiếu; 120.000 đồng",
+   "5 triệu cổ phiếu; 30.000 đồng",
+   "20 triệu cổ phiếu; 480.000 đồng"
+  ],
+  "a": 0,
+  "e": "Số cổ phiếu mới = 5 x 4 = 20 triệu. Vốn hóa trước tách = 5 triệu x 120.000 = 600 tỷ đồng, giữ nguyên nên giá lý thuyết = 600 tỷ / 20 triệu = 30.000 đồng (= 120.000 / 4).",
+  "basis": "Tách cổ phiếu không làm thay đổi vốn hóa",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C36-007",
+  "part": "CM",
+  "subject": "CB",
+  "topic": "Công cụ tài chính",
+  "level": 3,
+  "q": "Ngày 10/03, doanh nghiệp A ký hợp đồng kỳ hạn mua 20.000 USD của ngân hàng vào ngày 10/09 với giá 25.500 đồng/USD. Đến ngày 10/09, tỷ giá trên thị trường chỉ còn 24.800 đồng/USD. Doanh nghiệp A phải thực hiện hợp đồng, so với mua theo giá thị trường thì A chịu thiệt:",
+  "o": [
+   "14.000.000 đồng",
+   "7.000.000 đồng",
+   "510.000.000 đồng",
+   "Không thiệt vì được quyền hủy hợp đồng"
+  ],
+  "a": 0,
+  "e": "Hợp đồng kỳ hạn là nghĩa vụ bắt buộc đối với cả hai bên, không có quyền từ chối. Chênh lệch = 25.500 - 24.800 = 700 đồng/USD; 700 x 20.000 = 14.000.000 đồng.",
+  "basis": "Đặc điểm hợp đồng kỳ hạn (nghĩa vụ bắt buộc)",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C36-008",
+  "part": "CM",
+  "subject": "CB",
+  "topic": "Thị trường sơ cấp",
+  "level": 3,
+  "q": "Cổ đông lớn M sở hữu 4 triệu trong tổng số 10 triệu cổ phiếu có quyền biểu quyết của công ty. Công ty phát hành thêm 5 triệu cổ phiếu ra công chúng, M mua thêm 1 triệu cổ phiếu trong đợt này. Tỷ lệ sở hữu của M sau đợt phát hành là:",
+  "o": [
+   "26,67%",
+   "30,00%",
+   "40,00%",
+   "33,33%"
+  ],
+  "a": 3,
+  "e": "Sau phát hành tổng cổ phiếu = 10 + 5 = 15 triệu. M nắm 4 + 1 = 5 triệu. Tỷ lệ = 5 / 15 = 33,33% (giảm so với 40% ban đầu; nếu M không mua thêm chỉ còn 4/15 = 26,67%).",
+  "basis": "Pha loãng tỷ lệ sở hữu khi phát hành thêm",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ },
+ {
+  "id": "C36-009",
+  "part": "CM",
+  "subject": "CB",
+  "topic": "Công ty chứng khoán",
+  "level": 2,
+  "q": "Trong quy trình quản lý rủi ro của công ty chứng khoán, bộ phận quản trị rủi ro đã nhận diện rủi ro thanh khoản và ước lượng được mức tổn thất có thể xảy ra. Bước tiếp theo là so sánh kết quả với tiêu chí chấp nhận rủi ro để xếp thứ tự ưu tiên xử lý. Bước này gọi là:",
+  "o": [
+   "Đánh giá rủi ro",
+   "Xác định rủi ro",
+   "Thiết lập khung quản lý rủi ro",
+   "Xử lý rủi ro"
+  ],
+  "a": 0,
+  "e": "Trình tự: thiết lập khung - xác định - phân tích (ước lượng khả năng, mức tổn thất) - đánh giá (so sánh với tiêu chí, xếp ưu tiên) - xử lý rủi ro. Việc so sánh và xếp thứ tự ưu tiên thuộc bước đánh giá.",
+  "basis": "Quy trình quản lý rủi ro trong công ty chứng khoán",
+  "quote": "",
+  "src": "Giáo trình SRTC (khung chương trình)",
+  "as_of": "2026-12"
+ }
+]

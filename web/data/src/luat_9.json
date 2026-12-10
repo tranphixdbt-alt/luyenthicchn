@@ -1,0 +1,502 @@
+[
+  {
+    "id": "L9-001",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "Chào bán chứng khoán ra công chúng",
+    "level": 3,
+    "q": "Công ty cổ phần K kết thúc đợt chào bán cổ phiếu ra công chúng vào ngày 20/10/2026. Theo khoản 2 Điều 29 Luật Chứng khoán (văn bản hợp nhất 2026), K phải hoàn thiện hồ sơ đăng ký niêm yết hoặc đăng ký giao dịch chậm nhất vào ngày nào?",
+    "o": [
+      "Ngày 04/11/2026",
+      "Ngày 19/11/2026",
+      "Ngày 19/12/2026",
+      "Ngày 18/01/2027"
+    ],
+    "a": 1,
+    "e": "Hạn hoàn thiện hồ sơ niêm yết hoặc đăng ký giao dịch là 30 ngày kể từ ngày kết thúc đợt chào bán: 20/10/2026 cộng 30 ngày là 19/11/2026. Các mốc 15 ngày (04/11), 60 ngày (19/12) và 90 ngày (18/01/2027) đều không phải quy định này.",
+    "basis": "Điều 29 khoản 2 Luật Chứng khoán 2019 (văn bản hợp nhất)",
+    "quote": "Tổ chức phát hành đã thực hiện chào bán chứng khoán ra công chúng phải hoàn thiện hồ sơ đăng ký niêm yết hoặc đăng ký giao dịch chứng khoán trong thời hạn 30 ngày kể từ ngày kết thúc đợt chào bán.",
+    "src": "VBHN_102_VBHN-VPQH_2026_Luat_Chung_khoan_hop_nhat.txt",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "L9-002",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "Công ty đại chúng",
+    "level": 3,
+    "q": "Ngày 05/3/2026, Ủy ban Chứng khoán Nhà nước xác nhận hoàn tất việc đăng ký công ty đại chúng cho công ty Q. Đến ngày 20/02/2027, Q vẫn chưa đăng ký cổ phiếu tại Tổng công ty lưu ký và bù trừ chứng khoán Việt Nam, cũng chưa đăng ký niêm yết hay đăng ký giao dịch. Theo điểm d khoản 1 Điều 38 Luật Chứng khoán (văn bản hợp nhất 2026), tình trạng của Q là gì?",
+    "o": [
+      "Q đã thuộc trường hợp bị hủy tư cách công ty đại chúng, vì đã quá 06 tháng kể từ ngày được xác nhận đăng ký",
+      "Q đã thuộc trường hợp bị hủy tư cách công ty đại chúng, vì chỉ có 30 ngày kể từ ngày được xác nhận để đăng ký",
+      "Q chưa thuộc trường hợp này, vì thời hạn 01 năm kể từ ngày được xác nhận đăng ký công ty đại chúng chưa kết thúc",
+      "Q chưa thuộc trường hợp này, vì chỉ bị hủy tư cách khi không công bố thông tin trong 02 năm liên tục"
+    ],
+    "a": 2,
+    "e": "Công ty đại chúng bị hủy tư cách nếu trong 01 năm kể từ ngày được xác nhận hoàn tất đăng ký (hoặc kể từ ngày kết thúc đợt chào bán ra công chúng) mà không đăng ký cổ phiếu tại VSDC hoặc không đăng ký niêm yết, đăng ký giao dịch. Mốc 01 năm của Q hết vào 05/3/2027 nên đến 20/02/2027 Q chưa rơi vào trường hợp này. Việc không công bố thông tin 02 năm liên tục là một căn cứ hủy khác, không phải điều kiện bắt buộc.",
+    "basis": "Điều 38 khoản 1 điểm d Luật Chứng khoán 2019 (văn bản hợp nhất)",
+    "quote": "Trong 01 năm kể từ ngày Ủy ban Chứng khoán Nhà nước xác nhận hoàn tất việc đăng ký công ty đại chúng hoặc kể từ ngày kết thúc đợt chào bán ra công chúng, công ty không thực hiện đăng ký cổ phiếu tại Tổng công ty lưu ký và bù trừ chứng khoán Việt Nam",
+    "src": "VBHN_102_VBHN-VPQH_2026_Luat_Chung_khoan_hop_nhat.txt",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "L9-003",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "Công ty đại chúng",
+    "level": 2,
+    "q": "Công ty đại chúng P đã được Đại hội đồng cổ đông thông qua phương án mua lại cổ phiếu của chính mình để giảm vốn điều lệ. P dự kiến mua theo phương thức thỏa thuận, không qua khớp lệnh, không theo tỷ lệ sở hữu và không theo bản án của Tòa án. Theo khoản 4 Điều 36 Luật Chứng khoán (văn bản hợp nhất 2026), P KHÔNG được mua lại cổ phiếu của cổ đông nào sau đây?",
+    "o": [
+      "Cổ đông cá nhân sở hữu 0,4% số cổ phiếu có quyền biểu quyết, cổ phiếu chuyển nhượng tự do",
+      "Cổ đông tổ chức sở hữu 7% số cổ phiếu có quyền biểu quyết của P",
+      "Quỹ đầu tư chứng khoán đại chúng sở hữu 2% số cổ phiếu có quyền biểu quyết của P",
+      "Nhà đầu tư nước ngoài sở hữu 3% số cổ phiếu có quyền biểu quyết của P"
+    ],
+    "a": 1,
+    "e": "Ngoài các trường hợp khớp lệnh, theo tỷ lệ sở hữu hoặc theo bản án, công ty đại chúng không được mua lại cổ phiếu của người nội bộ và người có liên quan, người nắm cổ phiếu hạn chế chuyển nhượng, và cổ đông lớn. Cổ đông lớn là cổ đông sở hữu từ 5% trở lên số cổ phiếu có quyền biểu quyết nên cổ đông 7% bị loại; các cổ đông dưới 5% không thuộc nhóm bị cấm.",
+    "basis": "Điều 36 khoản 4 và khoản 18 Điều 4 Luật Chứng khoán 2019 (văn bản hợp nhất)",
+    "quote": "công ty không được mua lại cổ phiếu của các đối tượng sau đây: a) Người nội bộ và người có liên quan của người nội bộ theo quy định của Luật này; b) Người sở hữu cổ phiếu có hạn chế chuyển nhượng theo quy định của pháp luật và Điều lệ công ty; c) Cổ đông lớn theo quy định của Luật này.",
+    "src": "VBHN_102_VBHN-VPQH_2026_Luat_Chung_khoan_hop_nhat.txt",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "L9-004",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "Công ty đại chúng",
+    "level": 2,
+    "q": "Công ty đại chúng M mua lại cổ phiếu của chính mình theo phương án được Đại hội đồng cổ đông thông qua để giảm vốn điều lệ. Theo khoản 5 Điều 36 Luật Chứng khoán (văn bản hợp nhất 2026), M phải làm thủ tục giảm vốn điều lệ tương ứng với giá trị nào và trong thời hạn bao lâu?",
+    "o": [
+      "Tổng giá trị theo giá mua lại thực tế, trong 30 ngày kể từ ngày báo cáo kết quả mua lại",
+      "Tổng giá trị theo mệnh giá số cổ phiếu đã mua lại, trong 10 ngày kể từ ngày hoàn thành việc thanh toán mua lại",
+      "Phần chênh lệch giữa giá mua lại và mệnh giá, trong 10 ngày kể từ ngày hoàn thành việc thanh toán mua lại",
+      "Tổng giá trị theo mệnh giá số cổ phiếu đã mua lại, trong 30 ngày kể từ ngày Đại hội đồng cổ đông thông qua"
+    ],
+    "a": 1,
+    "e": "Vốn điều lệ phải giảm tương ứng với tổng giá trị tính theo mệnh giá của số cổ phiếu đã mua lại, không tính theo giá mua thực tế. Thời hạn làm thủ tục giảm vốn là 10 ngày kể từ ngày hoàn thành việc thanh toán mua lại. Riêng cổ phiếu mua lại của người lao động theo quy chế phát hành cho người lao động thì không phải giảm vốn.",
+    "basis": "Điều 36 khoản 5 Luật Chứng khoán 2019 (văn bản hợp nhất)",
+    "quote": "phải làm thủ tục giảm vốn điều lệ tương ứng với tổng giá trị tính theo mệnh giá số cổ phiếu được công ty mua lại trong thời hạn 10 ngày kể từ ngày hoàn thành việc thanh toán mua lại cổ phiếu.",
+    "src": "VBHN_102_VBHN-VPQH_2026_Luat_Chung_khoan_hop_nhat.txt",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "L9-005",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "Chào mua công khai",
+    "level": 3,
+    "q": "Công ty mẹ T chuyển nhượng 28% số cổ phiếu có quyền biểu quyết của công ty đại chúng V cho công ty con S. T và S cùng thuộc một tập đoàn kinh tế, việc chuyển nhượng không dẫn đến sở hữu chéo theo Luật Doanh nghiệp. Sau giao dịch, S nắm 28% cổ phiếu của V. Theo Điều 35 Luật Chứng khoán (văn bản hợp nhất 2026), S có phải chào mua công khai không?",
+    "o": [
+      "Có, vì S dự kiến sở hữu từ 25% trở lên số cổ phiếu có quyền biểu quyết của V",
+      "Có, nhưng chỉ đối với phần cổ phiếu vượt quá mức 25%",
+      "Không, vì đây là chuyển nhượng giữa các công ty trong nhóm công ty và không dẫn đến sở hữu chéo",
+      "Không, nhưng chỉ khi Đại hội đồng cổ đông của T đã thông qua việc chuyển nhượng"
+    ],
+    "a": 2,
+    "e": "Điều 35 khoản 2 miễn chào mua công khai đối với việc chuyển nhượng cổ phiếu giữa các công ty hoạt động theo nhóm công ty (tập đoàn kinh tế, tổng công ty, công ty mẹ, công ty con) nếu không dẫn đến sở hữu chéo. Vì vậy dù S đạt trên 25% vẫn không phải chào mua. Điều kiện Đại hội đồng cổ đông thông qua là một trường hợp miễn trừ khác, không phải điều kiện của trường hợp này.",
+    "basis": "Điều 35 khoản 2 điểm c Luật Chứng khoán 2019 (văn bản hợp nhất)",
+    "quote": "Chuyển nhượng cổ phiếu giữa các công ty hoạt động theo nhóm công ty bao gồm tập đoàn kinh tế, tổng công ty, công ty mẹ, công ty con và không dẫn đến trường hợp sở hữu chéo theo quy định của Luật Doanh nghiệp;",
+    "src": "VBHN_102_VBHN-VPQH_2026_Luat_Chung_khoan_hop_nhat.txt",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "L9-006",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "CTCK & CTQLQ",
+    "level": 3,
+    "q": "Nhóm cổ đông sáng lập đề nghị cấp Giấy phép thành lập công ty chứng khoán dưới hình thức công ty cổ phần. Cơ cấu vốn điều lệ nào sau đây đáp ứng điều kiện về cơ cấu cổ đông theo điểm b khoản 3 Điều 74 Luật Chứng khoán (văn bản hợp nhất 2026)?",
+    "o": [
+      "Các tổ chức góp tổng cộng 60% vốn điều lệ, trong đó ngân hàng thương mại và doanh nghiệp bảo hiểm góp tổng cộng 35%",
+      "Các tổ chức góp tổng cộng 70% vốn điều lệ, trong đó ngân hàng thương mại và doanh nghiệp bảo hiểm góp tổng cộng 20%",
+      "Các tổ chức góp tổng cộng 70% vốn điều lệ, trong đó ngân hàng thương mại và doanh nghiệp bảo hiểm góp tổng cộng 30%",
+      "Các tổ chức góp tổng cộng 65% vốn điều lệ, trong đó ngân hàng thương mại và doanh nghiệp bảo hiểm không góp vốn"
+    ],
+    "a": 2,
+    "e": "Tổng tỷ lệ vốn góp của các tổ chức phải tối thiểu 65% vốn điều lệ, trong đó ngân hàng thương mại và doanh nghiệp bảo hiểm sở hữu tối thiểu 30%. Phương án 60% tổ chức thiếu mức 65%; phương án 20% thiếu mức 30%; phương án ngân hàng và bảo hiểm không góp vốn cũng không đạt mức 30%.",
+    "basis": "Điều 74 khoản 3 điểm b Luật Chứng khoán 2019 (văn bản hợp nhất)",
+    "quote": "Tổng tỷ lệ vốn góp của các tổ chức tối thiểu là 65% vốn điều lệ, trong đó các tổ chức là doanh nghiệp bảo hiểm, ngân hàng thương mại sở hữu tối thiểu là 30% vốn điều lệ.",
+    "src": "VBHN_102_VBHN-VPQH_2026_Luat_Chung_khoan_hop_nhat.txt",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "L9-007",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "CTCK & CTQLQ",
+    "level": 2,
+    "q": "Một công ty chứng khoán dự kiến tổ chức dưới hình thức công ty trách nhiệm hữu hạn một thành viên. Theo điểm a khoản 3 Điều 74 Luật Chứng khoán (văn bản hợp nhất 2026), chủ sở hữu của công ty phải là đối tượng nào sau đây?",
+    "o": [
+      "Doanh nghiệp bảo hiểm, ngân hàng thương mại hoặc tổ chức nước ngoài đáp ứng điều kiện tại khoản 2 Điều 77",
+      "Bất kỳ doanh nghiệp nhà nước nào có vốn chủ sở hữu từ 1.000 tỷ đồng trở lên",
+      "Cá nhân là nhà đầu tư chứng khoán chuyên nghiệp có chứng chỉ hành nghề phân tích tài chính",
+      "Công ty quản lý quỹ đầu tư chứng khoán đã hoạt động liên tục từ 02 năm trở lên"
+    ],
+    "a": 0,
+    "e": "Với công ty chứng khoán là công ty TNHH một thành viên, chủ sở hữu chỉ có thể là doanh nghiệp bảo hiểm, ngân hàng thương mại hoặc tổ chức nước ngoài đáp ứng điều kiện sở hữu 100% vốn điều lệ theo khoản 2 Điều 77. Cá nhân, doanh nghiệp nhà nước nói chung hay công ty quản lý quỹ không thuộc nhóm này.",
+    "basis": "Điều 74 khoản 3 điểm a Luật Chứng khoán 2019 (văn bản hợp nhất)",
+    "quote": "chủ sở hữu phải là doanh nghiệp bảo hiểm hoặc ngân hàng thương mại hoặc tổ chức nước ngoài đáp ứng quy định tại khoản 2 Điều 77 của Luật này;",
+    "src": "VBHN_102_VBHN-VPQH_2026_Luat_Chung_khoan_hop_nhat.txt",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "L9-008",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "Sở hữu nước ngoài",
+    "level": 3,
+    "q": "Ngân hàng nước ngoài W được cấp phép và hoạt động liên tục trong lĩnh vực ngân hàng được 14 tháng. W muốn mua cổ phần công ty chứng khoán Việt Nam; nước nguyên xứ của W đã có thỏa thuận hợp tác với Ủy ban Chứng khoán Nhà nước, W hoạt động có lãi và báo cáo tài chính năm gần nhất được kiểm toán chấp nhận toàn phần. Theo Điều 77 Luật Chứng khoán (văn bản hợp nhất 2026), W cùng người có liên quan được sở hữu tối đa bao nhiêu vốn điều lệ của công ty chứng khoán đó?",
+    "o": [
+      "49% vốn điều lệ, vì W chưa đủ 02 năm hoạt động liên tục trong lĩnh vực ngân hàng liền trước năm góp vốn",
+      "65% vốn điều lệ, vì W là tổ chức tài chính nước ngoài hoạt động có lãi",
+      "51% vốn điều lệ, vì W phải nhường quyền chi phối cho cổ đông trong nước",
+      "100% vốn điều lệ, vì W đã đáp ứng được thỏa thuận hợp tác và điều kiện về lãi, kiểm toán"
+    ],
+    "a": 0,
+    "e": "Tổ chức nước ngoài chỉ được sở hữu đến 100% vốn điều lệ công ty chứng khoán khi đáp ứng đủ ba điều kiện: có thời gian hoạt động liên tục từ 02 năm trong lĩnh vực ngân hàng, chứng khoán hoặc bảo hiểm liền trước năm góp vốn; có thỏa thuận hợp tác giữa cơ quan cấp phép nước nguyên xứ và Ủy ban Chứng khoán Nhà nước; có lãi 02 năm liền trước và báo cáo tài chính kiểm toán chấp nhận toàn phần. W mới hoạt động 14 tháng nên thiếu điều kiện đầu tiên, chỉ được sở hữu đến 49%.",
+    "basis": "Điều 77 khoản 1 điểm a và khoản 2 Luật Chứng khoán 2019 (văn bản hợp nhất)",
+    "quote": "Trường hợp không đáp ứng quy định tại khoản 2 Điều này, nhà đầu tư nước ngoài là tổ chức và người có liên quan chỉ được sở hữu đến 49% vốn điều lệ của công ty chứng khoán, công ty quản lý quỹ đầu tư chứng khoán;",
+    "src": "VBHN_102_VBHN-VPQH_2026_Luat_Chung_khoan_hop_nhat.txt",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "L9-009",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "Sở hữu nước ngoài",
+    "level": 2,
+    "q": "Tổ chức nước ngoài muốn sở hữu 100% vốn điều lệ của công ty chứng khoán tại Việt Nam phải đáp ứng các điều kiện tại khoản 2 Điều 77 Luật Chứng khoán (văn bản hợp nhất 2026). Điều kiện nào sau đây KHÔNG nằm trong số đó?",
+    "o": [
+      "Có vốn chủ sở hữu tối thiểu 1.000 tỷ đồng theo báo cáo tài chính hợp nhất của tập đoàn mẹ",
+      "Cơ quan cấp phép nước nguyên xứ và Ủy ban Chứng khoán Nhà nước đã ký thỏa thuận hợp tác trao đổi thông tin, giám sát",
+      "Hoạt động kinh doanh có lãi trong 02 năm liền trước năm góp vốn, báo cáo tài chính năm gần nhất được kiểm toán chấp nhận toàn phần",
+      "Được cấp phép và hoạt động liên tục 02 năm trong lĩnh vực ngân hàng, chứng khoán hoặc bảo hiểm liền trước năm góp vốn"
+    ],
+    "a": 0,
+    "e": "Điều 77 khoản 2 chỉ đặt ba nhóm điều kiện: thời gian hoạt động liên tục 02 năm trong lĩnh vực ngân hàng, chứng khoán, bảo hiểm; thỏa thuận hợp tác giữa cơ quan cấp phép nước nguyên xứ và Ủy ban Chứng khoán Nhà nước; kinh doanh có lãi 02 năm và báo cáo tài chính kiểm toán chấp nhận toàn phần. Mức vốn chủ sở hữu tối thiểu 1.000 tỷ đồng không có trong khoản này.",
+    "basis": "Điều 77 khoản 2 Luật Chứng khoán 2019 (văn bản hợp nhất)",
+    "quote": "Hoạt động kinh doanh có lãi trong 02 năm liền trước năm tham gia góp vốn thành lập, mua cổ phần, phần vốn góp và báo cáo tài chính năm gần nhất phải được kiểm toán với ý kiến chấp nhận toàn phần.",
+    "src": "VBHN_102_VBHN-VPQH_2026_Luat_Chung_khoan_hop_nhat.txt",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "L9-010",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "Tổ chức & hoạt động CTCK",
+    "level": 3,
+    "q": "Công ty chứng khoán S được cấp Giấy phép thành lập và hoạt động ngày 10/3/2026 và dự kiến chính thức hoạt động ngày 20/6/2026. Theo khoản 5 Điều 84 Luật Chứng khoán (văn bản hợp nhất 2026), chậm nhất ngày nào S phải thông báo cho Ủy ban Chứng khoán Nhà nước việc đã đáp ứng các điều kiện để chính thức hoạt động?",
+    "o": [
+      "Ngày 21/5/2026",
+      "Ngày 05/6/2026",
+      "Ngày 10/6/2026",
+      "Ngày 13/6/2026"
+    ],
+    "a": 1,
+    "e": "Công ty phải thông báo cho Ủy ban Chứng khoán Nhà nước ít nhất 15 ngày trước ngày chính thức hoạt động. Lùi 15 ngày từ 20/6/2026 được ngày 05/6/2026. Các mốc 30 ngày (21/5), 10 ngày (10/6) và 07 ngày (13/6) không đúng quy định. Công ty cũng phải chính thức hoạt động trong 12 tháng kể từ ngày được cấp phép.",
+    "basis": "Điều 84 khoản 5 Luật Chứng khoán 2019 (văn bản hợp nhất)",
+    "quote": "phải thông báo cho Ủy ban Chứng khoán Nhà nước về việc đáp ứng quy định tại khoản 3 và khoản 4 Điều này ít nhất là 15 ngày trước ngày chính thức hoạt động.",
+    "src": "VBHN_102_VBHN-VPQH_2026_Luat_Chung_khoan_hop_nhat.txt",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "L9-011",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "CTCK & CTQLQ",
+    "level": 3,
+    "q": "Công ty chứng khoán A và công ty chứng khoán B nộp hồ sơ đầy đủ, hợp lệ đề nghị chấp thuận việc hợp nhất; Ủy ban Chứng khoán Nhà nước nhận hồ sơ ngày 05/11/2026. Theo khoản 1 Điều 93 Luật Chứng khoán (văn bản hợp nhất 2026), Ủy ban phải chấp thuận việc tổ chức lại trong thời hạn nào?",
+    "o": [
+      "Chậm nhất ngày 20/11/2026",
+      "Chậm nhất ngày 05/12/2026",
+      "Chậm nhất ngày 19/12/2026",
+      "Chậm nhất ngày 04/01/2027"
+    ],
+    "a": 1,
+    "e": "Việc tổ chức lại công ty chứng khoán phải được Ủy ban Chứng khoán Nhà nước chấp thuận trước khi thực hiện, trong thời hạn 30 ngày kể từ ngày nhận hồ sơ đầy đủ và hợp lệ: 05/11/2026 cộng 30 ngày là 05/12/2026. Trường hợp từ chối, Ủy ban phải trả lời bằng văn bản và nêu rõ lý do.",
+    "basis": "Điều 93 khoản 1 Luật Chứng khoán 2019 (văn bản hợp nhất)",
+    "quote": "Trong thời hạn 30 ngày kể từ ngày nhận được hồ sơ đầy đủ và hợp lệ, Ủy ban Chứng khoán Nhà nước chấp thuận việc tổ chức lại công ty chứng khoán, công ty quản lý quỹ đầu tư chứng khoán.",
+    "src": "VBHN_102_VBHN-VPQH_2026_Luat_Chung_khoan_hop_nhat.txt",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "L9-012",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "CTCK & CTQLQ",
+    "level": 3,
+    "q": "Công ty chứng khoán X bị Ủy ban Chứng khoán Nhà nước đình chỉ nghiệp vụ tự doanh. Theo điểm c khoản 3 Điều 94 Luật Chứng khoán (văn bản hợp nhất 2026), trong thời gian bị đình chỉ, X được xử lý danh mục tự doanh như thế nào?",
+    "o": [
+      "Chỉ được bán, không được tăng thêm các khoản đầu tư, trừ khi buộc mua để sửa lỗi giao dịch, giao dịch lô lẻ hoặc thực hiện quyền liên quan đến chứng khoán đang nắm giữ",
+      "Được tiếp tục mua bán bình thường nhưng phải báo cáo Ủy ban Chứng khoán Nhà nước mỗi ngày giao dịch",
+      "Phải bán toàn bộ danh mục tự doanh trong vòng 30 ngày kể từ ngày bị đình chỉ, kể cả khi lỗ",
+      "Được mua thêm tối đa 10% giá trị danh mục hiện có nếu đã thông qua phương án khắc phục"
+    ],
+    "a": 0,
+    "e": "Khi bị đình chỉ nghiệp vụ tự doanh, công ty chứng khoán chỉ được bán, không được tăng thêm các khoản đầu tư kinh doanh. Ngoại lệ là buộc mua để sửa lỗi giao dịch, giao dịch lô lẻ, hoặc thực hiện các quyền liên quan đến chứng khoán đang nắm giữ.",
+    "basis": "Điều 94 khoản 3 điểm c Luật Chứng khoán 2019 (văn bản hợp nhất)",
+    "quote": "Trường hợp bị đình chỉ nghiệp vụ tự doanh, công ty chứng khoán chỉ được bán, không được tăng thêm các khoản đầu tư kinh doanh, trừ trường hợp buộc mua để sửa lỗi giao dịch, giao dịch lô lẻ",
+    "src": "VBHN_102_VBHN-VPQH_2026_Luat_Chung_khoan_hop_nhat.txt",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "L9-013",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "CTCK & CTQLQ",
+    "level": 3,
+    "q": "Công ty chứng khoán Y bị Ủy ban Chứng khoán Nhà nước đình chỉ hoạt động vì hoạt động không đúng nội dung quy định trong giấy phép (điểm c khoản 1 Điều 94). Theo điểm d khoản 1 Điều 95 Luật Chứng khoán (văn bản hợp nhất 2026), nếu Y không khắc phục được vi phạm này, Giấy phép thành lập và hoạt động của Y bị thu hồi khi nào?",
+    "o": [
+      "Sau 30 ngày kể từ ngày bị đình chỉ hoạt động",
+      "Sau 60 ngày kể từ ngày bị đình chỉ hoạt động",
+      "Sau 06 tháng kể từ ngày bị đình chỉ hoạt động",
+      "Sau 12 tháng kể từ ngày bị đình chỉ hoạt động"
+    ],
+    "a": 1,
+    "e": "Vi phạm tại điểm a và điểm c khoản 1 Điều 94 (hồ sơ có thông tin sai sự thật, hoạt động sai mục đích hoặc không đúng giấy phép) mà không khắc phục trong 60 ngày kể từ ngày bị đình chỉ thì bị thu hồi giấy phép. Mốc 06 tháng áp dụng cho trường hợp không khắc phục được các tình trạng ở điểm b, d (an toàn tài chính, điều kiện cấp phép, vốn chủ sở hữu).",
+    "basis": "Điều 95 khoản 1 điểm d Luật Chứng khoán 2019 (văn bản hợp nhất)",
+    "quote": "Không khắc phục được các vi phạm quy định tại điểm a, điểm c khoản 1 Điều 94 của Luật này trong thời hạn 60 ngày kể từ ngày bị đình chỉ hoạt động;",
+    "src": "VBHN_102_VBHN-VPQH_2026_Luat_Chung_khoan_hop_nhat.txt",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "L9-014",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "SGDCK & VSDC",
+    "level": 1,
+    "q": "Việc ban hành, sửa đổi, bổ sung Điều lệ của Sở giao dịch chứng khoán Việt Nam được thực hiện theo trình tự nào theo khoản 1 Điều 45 Luật Chứng khoán (văn bản hợp nhất 2026)?",
+    "o": [
+      "Chủ tịch Ủy ban Chứng khoán Nhà nước phê chuẩn theo đề nghị của Hội đồng thành viên hoặc Hội đồng quản trị Sở",
+      "Thủ tướng Chính phủ phê chuẩn theo đề nghị của Bộ trưởng Bộ Tài chính và Chủ tịch Ủy ban Chứng khoán Nhà nước",
+      "Hội đồng thành viên hoặc Hội đồng quản trị Sở tự ban hành sau khi được Ủy ban Chứng khoán Nhà nước chấp thuận",
+      "Bộ trưởng Bộ Tài chính phê chuẩn hoặc ban hành, theo đề nghị của Hội đồng thành viên hoặc Hội đồng quản trị Sở và ý kiến của Chủ tịch Ủy ban Chứng khoán Nhà nước"
+    ],
+    "a": 3,
+    "e": "Điều lệ Sở giao dịch chứng khoán Việt Nam do Bộ trưởng Bộ Tài chính phê chuẩn hoặc ban hành, sửa đổi, bổ sung, theo đề nghị của Hội đồng thành viên hoặc Hội đồng quản trị Sở và có ý kiến của Chủ tịch Ủy ban Chứng khoán Nhà nước. Chủ tịch Ủy ban chỉ cho ý kiến, không phải người phê chuẩn.",
+    "basis": "Điều 45 khoản 1 Luật Chứng khoán 2019 (văn bản hợp nhất)",
+    "quote": "Điều lệ Sở giao dịch chứng khoán Việt Nam được Bộ trưởng Bộ Tài chính phê chuẩn hoặc ban hành, sửa đổi, bổ sung theo đề nghị của Hội đồng thành viên hoặc Hội đồng quản trị Sở giao dịch chứng khoán Việt Nam và ý kiến của Chủ tịch Ủy ban Chứng khoán Nhà nước.",
+    "src": "VBHN_102_VBHN-VPQH_2026_Luat_Chung_khoan_hop_nhat.txt",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "L9-015",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "Hạn chế tài chính CTCK",
+    "level": 3,
+    "q": "Ngày 05/8/2026, vốn chủ sở hữu của công ty chứng khoán R thấp hơn vốn điều lệ tối thiểu theo quy định. R đang trong thời gian thực hiện phương án khắc phục đã báo cáo Ủy ban Chứng khoán Nhà nước. Theo điểm a khoản 3 Điều 85 Luật Chứng khoán (văn bản hợp nhất 2026), R được làm việc nào sau đây trong thời gian này?",
+    "o": [
+      "Chia lợi nhuận cho cổ đông từ lợi nhuận sau thuế chưa phân phối",
+      "Mở rộng hoạt động kinh doanh sang nghiệp vụ bảo lãnh phát hành chứng khoán",
+      "Mua lại cổ phiếu của người lao động theo quy chế phát hành cổ phiếu cho người lao động của R",
+      "Mua lại cổ phiếu quỹ theo đề nghị của cổ đông lớn để giảm áp lực bán trên sàn"
+    ],
+    "a": 2,
+    "e": "Trong thời gian khắc phục, công ty chứng khoán không được mở rộng hoạt động kinh doanh, không được chia lợi nhuận, không được mua lại cổ phiếu. Ngoại lệ duy nhất về mua lại là mua lại cổ phiếu của người lao động theo quy chế phát hành cổ phiếu cho người lao động hoặc để sửa lỗi giao dịch.",
+    "basis": "Điều 85 khoản 3 điểm a Luật Chứng khoán 2019 (văn bản hợp nhất)",
+    "quote": "Công ty chứng khoán không được mở rộng hoạt động kinh doanh; không được chia lợi nhuận; không được mua lại cổ phiếu, trừ việc mua lại cổ phiếu của người lao động theo quy chế phát hành cổ phiếu cho người lao động hoặc do sửa lỗi giao dịch;",
+    "src": "VBHN_102_VBHN-VPQH_2026_Luat_Chung_khoan_hop_nhat.txt",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "L9-016",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "Công bố thông tin",
+    "level": 3,
+    "q": "Ông B là thành viên Hội đồng quản trị của công ty đại chúng Z, dự kiến bán mỗi ngày 4.000 cổ phiếu Z (mệnh giá 10.000 đồng) trong 6 ngày giao dịch của tháng 12/2026; thị giá cao hơn mệnh giá nhiều lần. Theo khoản 1 Điều 33 Thông tư 96/2020/TT-BTC, ông B có phải công bố thông tin trước khi giao dịch không?",
+    "o": [
+      "Không, vì mỗi ngày giá trị dự kiến theo mệnh giá chỉ 40 triệu đồng, dưới mức 50 triệu đồng",
+      "Có, vì giá trị dự kiến trong tháng theo mệnh giá là 240 triệu đồng, từ 200 triệu đồng trở lên",
+      "Không, vì chỉ phải công bố khi tính theo thị giá có giá trị từ 200 triệu đồng trở lên",
+      "Có, nhưng chỉ phải báo cáo sau khi hoàn tất giao dịch, không phải công bố trước"
+    ],
+    "a": 1,
+    "e": "Người nội bộ phải công bố thông tin trước và sau giao dịch khi giá trị dự kiến trong ngày từ 50 triệu đồng hoặc trong từng tháng từ 200 triệu đồng, tính theo mệnh giá. Mỗi ngày 40 triệu đồng chưa đạt, nhưng 6 ngày cộng lại là 240 triệu đồng, đạt ngưỡng tháng nên phải công bố trước ít nhất 03 ngày làm việc. Thị giá không dùng để tính ngưỡng này.",
+    "basis": "Điều 33 khoản 1 Thông tư 96/2020/TT-BTC",
+    "quote": "khi giá trị giao dịch dự kiến trong ngày từ 50 triệu đồng trở lên hoặc giá trị giao dịch dự kiến trong từng tháng từ 200 triệu đồng trở lên tính theo mệnh giá",
+    "src": "TT_96_2020_TT-BTC_Cong_bao.txt",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "L9-017",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "Công bố thông tin",
+    "level": 2,
+    "q": "Theo Điều 5 Thông tư 96/2020/TT-BTC, ngôn ngữ thông tin công bố trên thị trường chứng khoán là tiếng Việt. Tổ chức nào sau đây được quy định công bố thông tin bằng cả tiếng Việt và tiếng Anh?",
+    "o": [
+      "Công ty niêm yết có tỷ lệ sở hữu nước ngoài trên 49%",
+      "Công ty chứng khoán có cổ đông là tổ chức nước ngoài",
+      "Sở giao dịch chứng khoán và Tổng công ty lưu ký và bù trừ chứng khoán Việt Nam",
+      "Quỹ đầu tư chứng khoán có nhà đầu tư nước ngoài tham gia"
+    ],
+    "a": 2,
+    "e": "Thông tin công bố trên thị trường chứng khoán dùng tiếng Việt; riêng Sở giao dịch chứng khoán và Tổng công ty lưu ký và bù trừ chứng khoán Việt Nam công bố bằng cả tiếng Việt và tiếng Anh. Tổ chức niêm yết hay công ty có vốn nước ngoài vẫn công bố bằng tiếng Việt.",
+    "basis": "Điều 5 Thông tư 96/2020/TT-BTC",
+    "quote": "Sở giao dịch chứng khoán, Tổng công ty lưu ký và bù trừ chứng khoán Việt",
+    "src": "TT_96_2020_TT-BTC_Cong_bao.txt",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "L9-018",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "Chào bán trái phiếu",
+    "level": 2,
+    "q": "Tổ chức nào sau đây KHÔNG được làm Đại diện người sở hữu trái phiếu của đợt chào bán trái phiếu ra công chúng theo khoản 2 Điều 24 Nghị định 155/2020/NĐ-CP?",
+    "o": [
+      "Công ty chứng khoán là thành viên lưu ký, không phải người có liên quan của tổ chức phát hành",
+      "Công ty quản lý quỹ đầu tư chứng khoán không phải là cổ đông lớn của tổ chức phát hành",
+      "Ngân hàng thương mại là thành viên lưu ký, đồng thời là tổ chức bảo lãnh thanh toán trái phiếu cho tổ chức phát hành",
+      "Ngân hàng thương mại là thành viên lưu ký, không nắm tài sản bảo đảm và không phải người có liên quan của tổ chức phát hành"
+    ],
+    "a": 2,
+    "e": "Đại diện người sở hữu trái phiếu do tổ chức phát hành chỉ định trước khi phát hành, là thành viên lưu ký hoặc công ty quản lý quỹ, nhưng không được là tổ chức bảo lãnh thanh toán của tổ chức phát hành, bên sở hữu tài sản bảo đảm của trái phiếu, cổ đông lớn hoặc người có liên quan của tổ chức phát hành.",
+    "basis": "Điều 24 khoản 2 Nghị định 155/2020/NĐ-CP",
+    "quote": "Đại diện người sở hữu trái phiếu không phải tổ chức bảo lãnh thanh toán của tổ chức phát hành, bên sở hữu tài sản bảo đảm của trái phiếu hoặc cổ đông lớn hoặc người có liên quan của tổ chức phát hành.",
+    "src": "ND_155_2020_ND-CP_Cong_bao_so_45-56_2021.txt",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "L9-019",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "CK phái sinh",
+    "level": 3,
+    "q": "Công ty chứng khoán H có giấy chứng nhận đăng ký hoạt động lưu ký, được phép môi giới chứng khoán phái sinh, vốn điều lệ và vốn chủ sở hữu đều 1.000 tỷ đồng, không lỗ trong 02 năm gần nhất, báo cáo tài chính được kiểm toán chấp nhận toàn phần, nhưng tỷ lệ vốn khả dụng liên tục 12 tháng gần nhất chỉ đạt 240%. H đề nghị cấp Giấy chứng nhận đủ điều kiện làm thành viên bù trừ trực tiếp chứng khoán phái sinh. Kết quả là gì theo Nghị định 158/2020/NĐ-CP (văn bản hợp nhất 2026)?",
+    "o": [
+      "Đủ điều kiện, vì vốn điều lệ và vốn chủ sở hữu đều từ 900 tỷ đồng trở lên",
+      "Chưa đủ điều kiện, vì tỷ lệ vốn khả dụng phải đạt tối thiểu 260% liên tục trong 12 tháng gần nhất",
+      "Chưa đủ điều kiện, vì vốn chủ sở hữu phải từ 1.200 tỷ đồng trở lên",
+      "Đủ điều kiện, vì tỷ lệ vốn khả dụng chỉ cần đạt tối thiểu 180% theo quy định chung của công ty chứng khoán"
+    ],
+    "a": 1,
+    "e": "Để làm thành viên bù trừ phái sinh, công ty chứng khoán phải có vốn điều lệ, vốn chủ sở hữu từ 900 tỷ đồng (bù trừ trực tiếp) hoặc 1.200 tỷ đồng (bù trừ chung) và tỷ lệ vốn khả dụng tối thiểu 260% liên tục trong 12 tháng gần nhất. H đủ vốn cho thành viên bù trừ trực tiếp nhưng 240% chưa đạt 260% nên chưa đủ điều kiện.",
+    "basis": "Điều 8 khoản 2 Nghị định 158/2020/NĐ-CP (sửa đổi bởi Nghị định 306/2025/NĐ-CP, văn bản hợp nhất 16/VBHN-BTC)",
+    "quote": "Tỷ lệ vốn khả dụng đạt tối thiểu 260% liên tục trong 12 tháng gần nhất;",
+    "src": "VBHN_16_VBHN-BTC_2026_ND158_306_phai_sinh_hop_nhat.txt",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "L9-020",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "CK phái sinh",
+    "level": 2,
+    "q": "Công ty chứng khoán C được Ủy ban Chứng khoán Nhà nước cấp Giấy chứng nhận đủ điều kiện kinh doanh chứng khoán phái sinh (hoạt động môi giới). Theo Nghị định 158/2020/NĐ-CP (văn bản hợp nhất 2026), C phải hoàn tất việc gì trong bao lâu và nếu không làm thì hậu quả ra sao?",
+    "o": [
+      "Đăng ký thành viên giao dịch trong 12 tháng kể từ ngày được cấp Giấy chứng nhận; nếu không đăng ký thì bị thu hồi Giấy chứng nhận",
+      "Đăng ký thành viên giao dịch trong 06 tháng kể từ ngày được cấp Giấy chứng nhận; nếu không đăng ký thì bị phạt tiền và phải làm lại hồ sơ",
+      "Đăng ký thành viên bù trừ trong 12 tháng kể từ ngày được cấp Giấy chứng nhận; nếu không đăng ký thì bị đình chỉ 12 tháng",
+      "Đăng ký thành viên giao dịch trong 24 tháng kể từ ngày được cấp Giấy chứng nhận; nếu không đăng ký thì bị thu hồi Giấy phép thành lập và hoạt động"
+    ],
+    "a": 0,
+    "e": "Trong 12 tháng kể từ ngày được cấp Giấy chứng nhận đủ điều kiện kinh doanh chứng khoán phái sinh, công ty chứng khoán được môi giới phái sinh phải đăng ký thành viên giao dịch. Không đăng ký thì Ủy ban Chứng khoán Nhà nước ra quyết định thu hồi Giấy chứng nhận đó (không phải thu hồi giấy phép thành lập).",
+    "basis": "Điều 5 khoản 6 Nghị định 158/2020/NĐ-CP (văn bản hợp nhất 16/VBHN-BTC)",
+    "quote": "Trong thời hạn 12 tháng kể từ ngày được cấp Giấy chứng nhận đủ điều kiện kinh doanh chứng khoán phái sinh, công ty chứng khoán được hoạt động môi giới chứng khoán phái sinh phải thực hiện đăng ký thành viên giao dịch.",
+    "src": "VBHN_16_VBHN-BTC_2026_ND158_306_phai_sinh_hop_nhat.txt",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "L9-021",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "Chào bán ra công chúng",
+    "level": 3,
+    "q": "Công ty cổ phần G nộp hồ sơ đăng ký chào bán cổ phiếu ra công chúng đầy đủ và hợp lệ cho Ủy ban Chứng khoán Nhà nước vào ngày 05/10/2026. Báo cáo tài chính gần nhất trong hồ sơ có kỳ kế toán kết thúc ngày 30/6/2026. Theo khoản 5 Điều 20 Luật Chứng khoán (văn bản hợp nhất 2026), G phải làm gì về báo cáo tài chính?",
+    "o": [
+      "Không cần làm gì thêm, vì báo cáo tài chính gần nhất được lập trong vòng 06 tháng",
+      "Lập báo cáo tài chính bổ sung đến tháng hoặc quý gần nhất, vì kỳ kế toán kết thúc cách ngày nộp hồ sơ quá 90 ngày",
+      "Thay toàn bộ bằng báo cáo tài chính năm 2025 đã kiểm toán, vì báo cáo giữa kỳ không được dùng trong hồ sơ",
+      "Lập báo cáo tài chính bổ sung đến ngày 31/12/2026, vì phải phản ánh đến cuối năm tài chính hiện hành"
+    ],
+    "a": 1,
+    "e": "Nếu ngày kết thúc kỳ kế toán của báo cáo tài chính gần nhất cách thời điểm nộp hồ sơ đầy đủ, hợp lệ quá 90 ngày thì tổ chức phát hành phải lập báo cáo tài chính bổ sung đến tháng hoặc quý gần nhất. Từ 30/6/2026 đến 05/10/2026 là 97 ngày, vượt 90 ngày nên G phải lập báo cáo bổ sung. Nếu nộp hồ sơ ngày 15/9/2026 (77 ngày) thì chưa phải bổ sung.",
+    "basis": "Điều 20 khoản 5 Luật Chứng khoán 2019 (văn bản hợp nhất)",
+    "quote": "Trường hợp ngày kết thúc kỳ kế toán của báo cáo tài chính gần nhất cách thời điểm gửi hồ sơ đăng ký chào bán chứng khoán ra công chúng đầy đủ và hợp lệ đến Ủy ban Chứng khoán Nhà nước quá 90 ngày, tổ chức phát hành phải lập báo cáo tài chính bổ sung đến tháng hoặc quý gần nhất.",
+    "src": "VBHN_102_VBHN-VPQH_2026_Luat_Chung_khoan_hop_nhat.txt",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "L9-022",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "Chào bán ra công chúng",
+    "level": 2,
+    "q": "Báo cáo tài chính năm trong hồ sơ chào bán chứng khoán ra công chúng của công ty E có ý kiến kiểm toán ngoại trừ. Theo khoản 3 Điều 20 Luật Chứng khoán (văn bản hợp nhất 2026), điều kiện nào sau đây để khoản ngoại trừ không cản trở việc chào bán?",
+    "o": [
+      "Khoản ngoại trừ không ảnh hưởng đến điều kiện chào bán; E có tài liệu giải thích hợp lý và có xác nhận của tổ chức kiểm toán về ảnh hưởng của việc ngoại trừ",
+      "Khoản ngoại trừ có giá trị dưới 5% tổng tài sản và Hội đồng quản trị của E cam kết khắc phục trong năm sau",
+      "Khoản ngoại trừ đã được Đại hội đồng cổ đông của E chấp thuận bằng nghị quyết trước ngày nộp hồ sơ",
+      "Ý kiến ngoại trừ chỉ được chấp nhận nếu E chào bán cho cổ đông hiện hữu theo tỷ lệ sở hữu"
+    ],
+    "a": 0,
+    "e": "Luật yêu cầu ý kiến kiểm toán chấp nhận toàn phần. Trường hợp ý kiến ngoại trừ, chỉ chấp nhận khi khoản ngoại trừ không ảnh hưởng đến điều kiện chào bán, đồng thời tổ chức phát hành có tài liệu giải thích hợp lý và xác nhận của tổ chức kiểm toán về ảnh hưởng của việc ngoại trừ. Ngưỡng 5% tổng tài sản, nghị quyết của Đại hội đồng cổ đông hay đối tượng cổ đông hiện hữu không phải điều kiện luật định.",
+    "basis": "Điều 20 khoản 3 Luật Chứng khoán 2019 (văn bản hợp nhất)",
+    "quote": "trường hợp ý kiến kiểm toán là ý kiến ngoại trừ thì khoản ngoại trừ  không ảnh hưởng đến điều kiện chào bán; tổ chức phát hành phải có tài liệu giải thích hợp lý và có xác nhận của tổ chức kiểm toán về ảnh hưởng của việc ngoại trừ.",
+    "src": "VBHN_102_VBHN-VPQH_2026_Luat_Chung_khoan_hop_nhat.txt",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "L9-023",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "Giải thích từ ngữ",
+    "level": 2,
+    "q": "Theo khoản 2 Điều 21 Luật Chứng khoán (văn bản hợp nhất 2026), đối tượng nào sau đây KHÔNG thuộc đơn vị có lợi ích công chúng thuộc lĩnh vực chứng khoán?",
+    "o": [
+      "Quỹ đầu tư chứng khoán",
+      "Công ty quản lý quỹ đầu tư chứng khoán",
+      "Tổ chức đăng ký giao dịch cổ phiếu trên hệ thống giao dịch cho chứng khoán chưa niêm yết",
+      "Công ty trách nhiệm hữu hạn chỉ chào bán trái phiếu riêng lẻ, chưa là công ty đại chúng"
+    ],
+    "a": 3,
+    "e": "Đơn vị có lợi ích công chúng thuộc lĩnh vực chứng khoán gồm: công ty đại chúng, tổ chức niêm yết, tổ chức đăng ký giao dịch, tổ chức chào bán chứng khoán ra công chúng, công ty chứng khoán, công ty quản lý quỹ, công ty đầu tư chứng khoán và quỹ đầu tư chứng khoán. Công ty chỉ chào bán trái phiếu riêng lẻ mà chưa là công ty đại chúng không nằm trong danh sách.",
+    "basis": "Điều 21 khoản 2 Luật Chứng khoán 2019 (văn bản hợp nhất)",
+    "quote": "Đơn vị có lợi ích công chúng thuộc lĩnh vực chứng khoán bao gồm công ty đại chúng, tổ chức niêm yết, tổ chức đăng ký giao dịch, tổ chức chào bán chứng khoán ra công chúng, công ty chứng khoán, công ty quản lý quỹ đầu tư chứng khoán, công ty đầu tư chứng khoán, quỹ đầu tư chứng khoán.",
+    "src": "VBHN_102_VBHN-VPQH_2026_Luat_Chung_khoan_hop_nhat.txt",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "L9-024",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "Giải thích từ ngữ",
+    "level": 3,
+    "q": "Ngày 03/11/2026, tổ chức kiểm toán A (đã được Ủy ban Chứng khoán Nhà nước chấp thuận kiểm toán cho đơn vị có lợi ích công chúng thuộc lĩnh vực chứng khoán) đổi địa chỉ trụ sở chính. Theo điểm a khoản 3 Điều 21 Luật Chứng khoán (văn bản hợp nhất 2026), chậm nhất ngày nào A phải báo cáo Ủy ban về thay đổi này?",
+    "o": [
+      "Ngày 06/11/2026",
+      "Ngày 13/11/2026",
+      "Ngày 03/12/2026",
+      "Ngày 03/02/2027"
+    ],
+    "a": 1,
+    "e": "Tổ chức kiểm toán được chấp thuận phải báo cáo Ủy ban Chứng khoán Nhà nước trong thời hạn 10 ngày kể từ ngày thay đổi tên gọi, địa chỉ trụ sở chính, lĩnh vực hành nghề, danh sách kiểm toán viên hành nghề hoặc thay đổi dẫn đến không còn đủ điều kiện. 03/11/2026 cộng 10 ngày là 13/11/2026.",
+    "basis": "Điều 21 khoản 3 điểm a Luật Chứng khoán 2019 (văn bản hợp nhất)",
+    "quote": "Báo cáo Ủy ban Chứng khoán Nhà nước trong thời hạn 10 ngày kể từ ngày có thay đổi tên gọi, địa chỉ trụ sở chính, lĩnh vực hành nghề, danh sách kiểm toán viên hành nghề",
+    "src": "VBHN_102_VBHN-VPQH_2026_Luat_Chung_khoan_hop_nhat.txt",
+    "as_of": "2026-12"
+  },
+  {
+    "id": "L9-025",
+    "part": "LUAT",
+    "subject": "LU",
+    "topic": "SGDCK & VSDC",
+    "level": 2,
+    "q": "Công ty niêm yết K có cổ phiếu bị Sở giao dịch chứng khoán đưa vào diện cảnh báo, và K không có biện pháp khắc phục nguyên nhân dẫn đến việc cổ phiếu bị cảnh báo. Theo điểm d khoản 1 Điều 46 Luật Chứng khoán (văn bản hợp nhất 2026), Sở giao dịch chứng khoán có quyền xử lý như thế nào đối với cổ phiếu của K?",
+    "o": [
+      "Chỉ được kiến nghị Ủy ban Chứng khoán Nhà nước, không có quyền tự quyết định xử lý với từng cổ phiếu",
+      "Tạm ngừng, đình chỉ giao dịch đối với cổ phiếu của K",
+      "Hủy bỏ tư cách công ty đại chúng của K ngay lập tức",
+      "Chỉ được tăng biên độ giao dịch của cổ phiếu K, không được tạm ngừng giao dịch"
+    ],
+    "a": 1,
+    "e": "Sở giao dịch chứng khoán có quyền tạm ngừng, đình chỉ giao dịch đối với một hoặc một số chứng khoán khi giá, khối lượng biến động bất thường, khi tổ chức niêm yết không có biện pháp khắc phục nguyên nhân khiến chứng khoán bị đưa vào diện cảnh báo, kiểm soát, hạn chế giao dịch, hoặc khi cần bảo vệ nhà đầu tư và ổn định thị trường. Việc hủy tư cách công ty đại chúng thuộc Ủy ban Chứng khoán Nhà nước.",
+    "basis": "Điều 46 khoản 1 điểm d Luật Chứng khoán 2019 (văn bản hợp nhất)",
+    "quote": "Tạm ngừng, đình chỉ giao dịch đối với một hoặc một số chứng khoán trong trường hợp giá, khối lượng giao dịch chứng khoán có biến động bất thường, tổ chức niêm yết, tổ chức đăng ký giao dịch không có biện pháp khắc phục nguyên nhân dẫn đến việc chứng khoán bị đưa vào diện cảnh báo",
+    "src": "VBHN_102_VBHN-VPQH_2026_Luat_Chung_khoan_hop_nhat.txt",
+    "as_of": "2026-12"
+  }
+]
